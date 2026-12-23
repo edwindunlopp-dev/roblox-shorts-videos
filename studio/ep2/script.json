@@ -1,0 +1,131 @@
+[
+{
+"id": "ew",
+"who": "KYLE",
+"text": "A noob? In MY Roblox server?!",
+"gap": 0.05,
+"at": 0.05,
+"sp": 1.15
+},
+{
+"id": "out",
+"who": "KYLE",
+"text": "Get OUT!",
+"gap": 0.08,
+"at": 1.573
+},
+{
+"id": "btn",
+"who": "BEN",
+"text": "Ow. What does this button do?",
+"gap": 1.35,
+"at": 3.44
+},
+{
+"id": "tiny",
+"who": "KYLE",
+"text": "What? Why am I tiny?!",
+"gap": 1.35,
+"p": 1.5,
+"sp": 1.05,
+"at": 6.226
+},
+{
+"id": "fix",
+"who": "BEN",
+"text": "Oops. Let me fix that.",
+"gap": 0.15,
+"at": 7.466
+},
+{
+"id": "head",
+"who": "KYLE",
+"text": "My head! It's so heavy!",
+"gap": 1.3,
+"p": 0.86,
+"sp": 1.1,
+"at": 10.0
+},
+{
+"id": "maybe",
+"who": "BEN",
+"text": "Hmm. Maybe this one?",
+"gap": 1.0,
+"at": 12.154
+},
+{
+"id": "clone",
+"who": "KYLE",
+"text": "I'm Kyle! No, I'm Kyle! No, I'M Kyle!",
+"gap": 1.25,
+"crowd": 1,
+"sp": 1.3,
+"at": 14.494
+},
+{
+"id": "many",
+"who": "BEN",
+"text": "That's too many Kyles.",
+"gap": 0.1,
+"at": 16.373
+},
+{
+"id": "hack",
+"who": "KYLE",
+"text": "You're a HACKER! I'm calling the owner!",
+"gap": 2.75,
+"sp": 1.25,
+"at": 20.34
+},
+{
+"id": "who",
+"who": "LILY",
+"text": "WHO BROKE MY GAME?!",
+"gap": 1.35,
+"p": 0.8,
+"echo": 1,
+"at": 22.967
+},
+{
+"id": "him",
+"who": "KYLE",
+"text": "HIM! Ban that noob!",
+"gap": 0.15,
+"at": 24.068
+},
+{
+"id": "dad",
+"who": "LILY",
+"text": "Dad?",
+"gap": 0.75,
+"at": 25.69
+},
+{
+"id": "hi",
+"who": "BEN",
+"text": "Hi, sweetie!",
+"gap": 0.3,
+"at": 26.38
+},
+{
+"id": "again",
+"who": "LILY",
+"text": "Are you on my account AGAIN?!",
+"gap": 0.95,
+"at": 28.19
+},
+{
+"id": "log",
+"who": "BEN",
+"text": "How do I log off? This one?",
+"gap": 0.15,
+"at": 29.514
+},
+{
+"id": "no",
+"who": "LILY",
+"text": "Dad, NO!",
+"gap": 0.55,
+"at": 31.82
+}
+]

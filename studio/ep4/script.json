@@ -1,0 +1,16 @@
+[
+{"id":"last","who":"HOST","text":"Last chance, Zip. Finish your brother!","gap":0.05},
+{"id":"no","who":"ZIP","text":"No. I'm finishing YOU!","gap":0.3},
+{"id":"bad","who":"HOST","text":"Bad choice. I'm deleting the floor!","gap":1.7},
+{"id":"alone","who":"KYLE","text":"Then I'll win this alone!","gap":1.5},
+{"id":"touch","who":"GUARD","text":"Don't touch my brother!","gap":1.35},
+{"id":"back","who":"ZIP","text":"You're back!","gap":2.3},
+{"id":"slip","who":"KYLE","text":"Help! I'm slipping!","gap":0.9},
+{"id":"push","who":"MIA","text":"Let him fall! He pushed me!","gap":0.25},
+{"id":"even","who":"ZIP","text":"Nobody gets left behind. Not even him.","gap":0.35},
+{"id":"why","who":"KYLE","text":"You saved me? Then take this. End it!","gap":1.7},
+{"id":"jump","who":"ZAP","text":"Little brother! Jump!","gap":0.45},
+{"id":"look","who":"MIA","text":"Zip? Someone's inside.","gap":4.4},
+{"id":"hello","who":"DARK","text":"Hello, Zip.","gap":2.0},
+{"id":"me","who":"ZIP","text":"That's... me?!","gap":0.7}
+]

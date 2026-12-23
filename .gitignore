@@ -1,0 +1,9 @@
+node_modules/
+models/
+*.mp4
+*.wav
+*.jpg
+timing.json
+studio/ep[2-9]*/scene.js
+studio/ep1[0-9]*/scene.js
+__pycache__/

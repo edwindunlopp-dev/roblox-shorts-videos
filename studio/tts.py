@@ -1,0 +1,34 @@
+import json,sys,numpy as np,soundfile as sf,subprocess
+from kokoro_onnx import Kokoro
+ep=sys.argv[1]
+k=Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin')
+V={'ZAP':('am_adam',1.05,.94),'DARK':('am_liam',.9,.86),'ZIP':('am_liam',1.08,1.08),'MIA':('af_sky',1.12,1.08),'HOST':('bm_george',1.05,.86),'GUARD':('am_adam',.95,.74),'KYLE':('am_puck',1.2,1.06),'BEN':('am_michael',1.08,.97),'LILY':('af_bella',1.12,1.06),'MAX':('am_puck',1.12,1.10),'CAPY':('am_onyx',.92,.95),'BOSS':('am_fenrir',1.0,.74)}
+SR=48000;t=0;out=[];parts=[]
+for i,l in enumerate(json.load(open(ep+'/script.json'))):
+    v,sp,p=V[l['who']];sp=l.get('sp',sp);p=l.get('p',p)
+    a,sr=k.create(l['text'],voice=v,speed=sp/p if l['who']!='BOSS' else 1.25,lang='en-us')
+    nz=np.where(abs(a)>.012)[0];a=a[max(0,nz[0]-400):nz[-1]+1200]
+    sf.write('/tmp/a.wav',a,sr)
+    af=f'asetrate={int(sr*p)},aresample=48000'
+    if l['who']=='BOSS': af+=',bass=g=7,aecho=0.8:0.6:45:0.25'
+    if l['who']=='HOST': af+=',bass=g=5,flanger=depth=3:speed=0.6,aecho=0.8:0.6:38|75:0.3|0.18'
+    if l['who'] in('GUARD','DARK'): af+=',bass=g=6,aecho=0.8:0.6:60:0.3'
+    if l.get('echo'): af+=',bass=g=5,aecho=0.8:0.7:60|130:0.35|0.2'
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/a.wav','-af',af,'-ac','1','/tmp/b.wav'],check=True)
+    b,_=sf.read('/tmp/b.wav');b=b/abs(b).max()*.85
+    if l.get('crowd'):
+        z=np.zeros(len(b)+9000);z[:len(b)]+=b
+        for q,off in ((.86,2600),(1.18,5200),(1.4,1300),(.74,4000)):
+            c=np.interp(np.arange(0,len(b),q),np.arange(len(b)),b);m=min(len(c),len(z)-off);z[off:off+m]+=c[:m]*.33
+        b=z/abs(z).max()*.85
+    t=l['at'] if 'at' in l else t+l['gap'];l['s']=round(t,3);l['e']=round(t+len(b)/SR,3);parts.append((int(t*SR),b));t=l['e'];out.append(l)
+T=t+3.0
+tr=np.zeros(int(T*SR)+SR)
+for s,b in parts: tr[s:s+len(b)]+=b
+tr=tr[:int(T*SR)]
+sf.write(ep+'/voice.wav',tr,SR)
+n=int(T*30);env=[float(np.sqrt(np.mean(tr[int(i*1600):int(i*1600)+1600]**2)+1e-9)) for i in range(n)]
+m=max(env);env=[round(min(1,e/m*1.5),2) for e in env]
+json.dump({'T':T,'frames':n,'lines':out,'env':env},open(ep+'/timing.json','w'))
+for l in out: print(l['s'],l['e'],l['who'],l['text'])
+print(T)

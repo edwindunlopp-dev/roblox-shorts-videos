@@ -1,0 +1,17 @@
+[
+{"id":"open","who":"HOST","text":"One hundred players. One winner. Everyone else gets DELETED.","gap":0.05},
+{"id":"mia1","who":"MIA","text":"Deleted?! Zip, why are we here?","gap":0.15},
+{"id":"why","who":"ZIP","text":"They deleted my brother. I'm winning him back.","gap":0.2},
+{"id":"r1","who":"HOST","text":"Round one. Reach the gate. GO!","gap":0.35},
+{"id":"noobs","who":"KYLE","text":"Out of my way, noobs!","gap":1.5},
+{"id":"help","who":"MIA","text":"Zip! Help me!","gap":1.0},
+{"id":"leave","who":"KYLE","text":"Leave her! The gate's closing!","gap":0.2},
+{"id":"nope","who":"ZIP","text":"Nobody gets left behind.","gap":0.45},
+{"id":"r2","who":"HOST","text":"Four players left. Round two. Defeat... the Guardian.","gap":4.0},
+{"id":"first","who":"KYLE","text":"You first, hero!","gap":2.3},
+{"id":"mia2","who":"MIA","text":"Zip! Go for the mask!","gap":1.3},
+{"id":"zip2","who":"GUARD","text":"Zip?","gap":4.1},
+{"id":"bro","who":"ZIP","text":"Big brother?","gap":0.75},
+{"id":"fin","who":"HOST","text":"Finish him, Zip. Or you BOTH get deleted.","gap":0.5},
+{"id":"three","who":"HOST","text":"Three. Two.","gap":0.3}
+]

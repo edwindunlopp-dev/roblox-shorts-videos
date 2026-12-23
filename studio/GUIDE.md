@@ -1,0 +1,34 @@
+# Roblox Shorts studio: how to make one episode
+
+The owner approved the animated style of ep2, ep3 and ep4. He wants original Roblox stories with **complex plots**: competitions, heroes, rivals, twists, cliffhangers and multi-part series. He rejected a capybara lead: every cast is Roblox-style players with usernames.
+
+## Pipeline (run inside `studio/`)
+1. `bash setup.sh`
+2. Write `epN/script.json`: list of `{id, who, text, gap}` (`gap` = silence before the line; optional `at`, `p` pitch, `sp` speed, `crowd`, `echo`). Voices live in `V` in `tts.py`; add a new `who` there AND a caption colour in `COL` in `mk.py`.
+3. `python3 tts.py epN` prints each line's start/end. Leave 1-4 s gaps for action.
+4. Write `epN/body.js` (sets, cast, `CUE`, `pose(t)`), `epN/ui.js` (`under(t)`, `over(t)` 2D overlays) and `epN/mix.py` (effects + original music, timed to the same cues). Read ep4 and ep2 first and reuse their code.
+5. `python3 mk.py epN`, then `bash sheet.sh epN t1 t2 ...` with 25+ times and LOOK at `epN/sheet.jpg` (8x4 grid). Fix framing. Repeat until every shot reads.
+6. `./build.sh epN` (4-6 min; give it a 600 s timeout), then `bash check.sh epN` and LOOK at `epN/f.jpg`.
+
+## Rig
+- `kid({shirt,pants,shoe,skin,hair,pack?})` returns `{g,b,up,lg[2],ar[2],hd,ey[2],br[2],mo,soot,ex}`; attach hats to `ex`, clothes to `up`. Height about 3.4 with hair, faces +z.
+- Each frame call `rk(k,{x,y,z,ry,rx,rz,s})` first (resets pose), then `run`, `flail`, `shock`, `brow(k,a,y)` (**a>0 angry, a<0 worried**).
+- `box(w,h,d,color|material,x,y,z,parent,radius)`, `grp(parent,x,y,z)`, `M(color,emissive)`, `P(...)` particle (max 260 a frame), `burst(...)`, `look(px,py,pz,tx,ty,tz,fov)`, `shake(a,t)`, `talk(t,who)`.
+- Helpers `ss` smoothstep, `pr` clamped progress, `back` overshoot, `lerp`, `hash`.
+
+## Lessons
+- Vertical frame is narrow: two characters need the camera 8.5-11 units away at fov 46; a close-up needs 6-7 at fov 42.
+- Captions sit at y=1395: keep faces above y=1150 by aiming the camera slightly low. Keep name tags off faces. Keep particles behind faces.
+- Cut about every 1.5-2 s. First line within 0.1 s, first big action within 2-3 s. 35-55 s total.
+- Avoid "Ew" and very fast lines: the check transcript must match the script closely.
+- End on a twist, and in a series on a question.
+
+## Quality bar: skip the slot rather than publish something weak
+- New premise, new set or new colour world, new central gag or twist each time. Read `log.json` and never repeat a story, or a set in two episodes running. YouTube removes monetization from repetitive, template-style AI video.
+- Original characters only: no Roblox logo, no Roblox-owned characters or items, no characters, music or names from other games, films or shows, no real people.
+- Fine for all ages: no gore, no scary or cruel content, no begging for likes, no Robux giveaways or "free Robux".
+
+## Publish
+- `python3 slot.py` gives the next open time. `bash hosting.sh $PWD/epN/final.mp4` gives a public URL.
+- Upload with Windsor.ai: connector `youtube`, account `250947`, action `upload_video`; `category_id` "1", `made_for_kids` true, `privacy_status` "private", `publish_at` = the slot. Title under 100 characters, true to the video, ending `#Shorts #Roblox`. Never claim that no AI was used.
+- Add the episode to `log.json` and push `script.json, body.js, ui.js, mix.py`, `log.json`, `tts.py` and `mk.py` to `main`.

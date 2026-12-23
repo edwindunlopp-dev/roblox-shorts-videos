@@ -45,7 +45,7 @@ Every NEW video is written for teens and adults who grew up on Roblox, not for c
 
 ## Publish
 - **Live check first:** `python3 live.py` asks YouTube directly and beats the Windsor data, which can be hours old. If it prints STOP, upload nothing and tell the owner.
-- `python3 slot.py` gives the next open time. `bash hosting.sh $PWD/epN/final.mp4 epN` gives a public URL. Leave its `media-epN` branch alone: TikTok still needs it.
+- `python3 slot.py` gives the next open time. `bash hosting.sh $PWD/epN/final.mp4 epN` gives a public URL. Storage branches `media-0` to `media-29` are reused in turn; TikTok still needs the file, so do not touch them otherwise.
 - Upload with Windsor.ai: connector `youtube`, account `250947`, action `upload_video`; `category_id` "1", `made_for_kids` false after the audience check above, `privacy_status` "private", `publish_at` = the slot. Title under 100 characters, true to the video, ending `#Shorts #Roblox`. Never claim that no AI was used.
 - **The log entry must include `video_url`** (the hosting.sh URL) next to `video_id` and `publish_at`. A separate task posts the same video to TikTok after its YouTube time, using `tiktok.py`. Do not post to TikTok from this run.
 - Other runs also change `log.json`: `git pull --rebase` right before you push, and keep their entries.

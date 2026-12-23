@@ -1,0 +1,6 @@
+const V3=new T.Vector3();
+function under(t){x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';const n=CUE.names[shn],u=t-CUE.cut[shn];
+ if(n==='swap'||n==='empty'){const w=n==='swap';V3.set(w?.1:299.4,w?3.6:4.3,w?4.2:5).project(cam);const X=(V3.x*.5+.5)*W,Y=(.5-V3.y*.5)*H-(w?30:0);const k=back(pr(.12,.34,u));if(w&&k>0){x.save();x.translate(Math.min(X,W-215),Y);x.rotate(-.08);x.scale(k,k);x.font='96px LG';x.lineWidth=26;x.strokeStyle='#1b1030';x.strokeText('EMPTY!',0,0);x.fillStyle='#ff5a4d';x.fillText('EMPTY!',0,0);x.restore()}}
+ for(const g of tags){if(!g.n)continue;V3.set(0,g.h,0).applyMatrix4(g.k.g.matrixWorld).project(cam);if(V3.z>1)continue;const X=(V3.x*.5+.5)*W,Y=Math.max(290,(.5-V3.y*.5)*H);x.font='800 46px Montserrat';const w=x.measureText(g.n).width,cx=cl(X,w/2+20,W-w/2-20);x.lineWidth=10;x.strokeStyle='rgba(30,16,50,.8)';x.strokeText(g.n,cx,Y);x.fillStyle=g.c||'#fff';x.fillText(g.n,cx,Y)}}
+function over(t){const fl=(a,d,c='255,255,255',m=.7)=>{const q=t-a;if(q>=0&&q<d){x.fillStyle=`rgba(${c},${m*(1-q/d)})`;x.fillRect(0,0,W,H)}};
+ fl(CUE.slam1,.1);fl(CUE.kick,.08,'255,240,170',.6);fl(CUE.wake+.32,.1,'255,240,170',.6);fl(CUE.slam,.1);fl(CUE.cut[38],.14,'255,235,150',.8)}

@@ -1,0 +1,23 @@
+[
+{"id":"nine","who":"CHEF","text":"Nine drivers went to House Thirteen. Nobody came back!","gap":0.05},
+{"id":"take","who":"CHEF","text":"Deliver this pizza, and you win the golden scooter!","gap":0.35},
+{"id":"mine","who":"DASH","text":"That scooter is mine!","gap":0.2},
+{"id":"first","who":"PENNY","text":"Not if I get there first!","gap":0.15},
+{"id":"swap","who":"DASH","text":"Enjoy your empty box.","gap":0.95},
+{"id":"way","who":"DASH","text":"Oops! Now it's THAT way!","gap":3.6},
+{"id":"where","who":"DASH","text":"Wait. Where did the house go?","gap":1.65},
+{"id":"here","who":"PENNY","text":"House Thirteen? Way out here?","gap":1.75},
+{"id":"hello","who":"PENNY","text":"Hello? Pizza delivery!","gap":0.8},
+{"id":"piz","who":"HOUSE","text":"Did you say PIZZA?","gap":0.95,"sp":1.0},
+{"id":"alive","who":"PENNY","text":"The house is ALIVE!","gap":1.0},
+{"id":"give","who":"DASH","text":"Give me that! I win!","gap":0.5},
+{"id":"empty","who":"HOUSE","text":"This box is empty.","gap":0.85},
+{"id":"uhoh","who":"DASH","text":"Oh no. I took the wrong box!","gap":0.3},
+{"id":"real","who":"PENNY","text":"He was hiding the real pizza!","gap":1.95},
+{"id":"let","who":"PENNY","text":"Now let those drivers go!","gap":2.1},
+{"id":"wifi","who":"LARRY","text":"Go? No way! He has free wifi!","gap":0.8},
+{"id":"friends","who":"HOUSE","text":"I just wanted some friends.","gap":0.6,"sp":0.98},
+{"id":"asked","who":"PENNY","text":"You could have just asked!","gap":0.3},
+{"id":"hungry","who":"HOUSE","text":"Um, my friends are hungry too.","gap":1.0,"sp":1.0},
+{"id":"more","who":"PENNY","text":"I'm going to need more pizza!","gap":2.1}
+]

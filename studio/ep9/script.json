@@ -1,0 +1,157 @@
+[
+{
+"id": "two",
+"who": "HOST",
+"text": "Two Zips. One username.",
+"gap": 0.08,
+"sp": 1.14
+},
+{
+"id": "first",
+"who": "HOST",
+"text": "First to the top keeps it.",
+"gap": 0.3,
+"sp": 1.14
+},
+{
+"id": "loser",
+"who": "ZIP",
+"text": "And the loser?",
+"gap": 0.3
+},
+{
+"id": "del",
+"who": "HOST",
+"text": "Gets deleted.",
+"gap": 0.3,
+"sp": 1.14
+},
+{
+"id": "built",
+"who": "REAL",
+"text": "I built this tower in 2009.",
+"gap": 1.0,
+"sp": 1.07
+},
+{
+"id": "every",
+"who": "ZIP",
+"text": "I climb it every single day.",
+"gap": 0.25
+},
+{
+"id": "job",
+"who": "REAL",
+"text": "Every day? I have a job.",
+"gap": 0.3,
+"sp": 1.07
+},
+{
+"id": "why",
+"who": "REAL",
+"text": "Why would you save me?",
+"gap": 3.45,
+"sp": 1.07
+},
+{
+"id": "nob",
+"who": "ZIP",
+"text": "Nobody gets left behind.",
+"gap": 0.3
+},
+{
+"id": "sorry",
+"who": "REAL",
+"text": "Sorry, kid. I already sold the name.",
+"gap": 1.45,
+"sp": 1.07
+},
+{
+"id": "forty",
+"who": "REAL",
+"text": "Forty bucks.",
+"gap": 0.35,
+"sp": 1.07
+},
+{
+"id": "win",
+"who": "HOST",
+"text": "Race over. Deleting the copy.",
+"gap": 0.8,
+"sp": 1.14
+},
+{
+"id": "no",
+"who": "ZAP",
+"text": "No! That's my little brother!",
+"gap": 0.7
+},
+{
+"id": "quit",
+"who": "REAL",
+"text": "My brother quit years ago. He has a mortgage.",
+"gap": 0.35,
+"sp": 1.07
+},
+{
+"id": "who",
+"who": "REAL",
+"text": "So who are you?",
+"gap": 0.35,
+"sp": 1.07
+},
+{
+"id": "wait",
+"who": "ZAP",
+"text": "I'm Zap. I waited for you.",
+"gap": 0.4
+},
+{
+"id": "glow",
+"who": "REAL",
+"text": "Then why do you glow like a copy?",
+"gap": 0.35,
+"sp": 1.07
+},
+{
+"id": "made",
+"who": "ZAP",
+"text": "Then who made me?",
+"gap": 1.1
+},
+{
+"id": "did",
+"who": "HOST",
+"text": "I did.",
+"gap": 1.45,
+"sp": 1.14
+},
+{
+"id": "brb",
+"who": "HOST",
+"text": "You both said you'd be right back.",
+"gap": 0.35,
+"sp": 1.14
+},
+{
+"id": "out",
+"who": "REAL",
+"text": "I'm logging out. The account is sold.",
+"gap": 0.35,
+"sp": 1.07
+},
+{
+"id": "know",
+"who": "HOST",
+"text": "I know. I bought it.",
+"gap": 0.45,
+"sp": 1.14
+},
+{
+"id": "end",
+"who": "HOST",
+"text": "Nobody gets left behind.",
+"gap": 1.45,
+"sp": 1.0
+}
+]

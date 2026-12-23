@@ -8,7 +8,7 @@ rig=cut('const rk=','// CAPY').replace("k.soot.visible=false}","k.soot.visible=f
 part=cut('// particles','const smoke=');cam=cut('const look=','const CUE=')
 capt=s[s.index('// captions'):]
 new=open(EP+'/body.js').read();ui=open(EP+'/ui.js').read()
-capt=capt.replace("const COL={MAX:'#ffd23f',CAPY:'#8dffb0',BOSS:'#ff9b6b'}","const COL={ZAP:'#8fb4ff',DARK:'#ff5a6a',ZIP:'#7df3ff',MIA:'#ffd23f',HOST:'#ff5a6a',GUARD:'#7df3ff',KYLE:'#ff9a4d',BEN:'#7dff9a',LILY:'#ffb3f5'}").replace("x.drawImage(r.domElement,0,0);","x.drawImage(r.domElement,0,0);under(t);").replace("const f=t-(CUE.bonk);if(f>=0&&f<.07){x.fillStyle='rgba(255,255,255,.55)';x.fillRect(0,0,W,H)}","over(t);")
+capt=capt.replace("const COL={MAX:'#ffd23f',CAPY:'#8dffb0',BOSS:'#ff9b6b'}","const COL={JUNO:'#ff9be8',DOT:'#c6ff5a',BLAZE:'#ff8a3d',FINN:'#8fd8ff',ZAP:'#8fb4ff',DARK:'#ff5a6a',ZIP:'#7df3ff',MIA:'#ffd23f',HOST:'#ff5a6a',GUARD:'#7df3ff',KYLE:'#ff9a4d',BEN:'#7dff9a',LILY:'#ffb3f5'}").replace("x.drawImage(r.domElement,0,0);","x.drawImage(r.domElement,0,0);under(t);").replace("const f=t-(CUE.bonk);if(f>=0&&f<.07){x.fillStyle='rgba(255,255,255,.55)';x.fillRect(0,0,W,H)}","over(t);")
 capt=capt.replace("function draw(t)",ui+"\nfunction draw(t)")
 capt=capt.replace("window.ready=document.fonts.load('80px LG')","window.ready=Promise.all([document.fonts.load('80px LG'),document.fonts.load('800 60px Montserrat')])")
 open(EP+'/scene.js','w').write(head+kid+rig+part+cam+new+capt)

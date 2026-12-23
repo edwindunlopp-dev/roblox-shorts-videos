@@ -2,7 +2,7 @@ import json,sys,numpy as np,soundfile as sf,subprocess
 from kokoro_onnx import Kokoro
 ep=sys.argv[1]
 k=Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin')
-V={'ZAP':('am_adam',1.05,.94),'DARK':('am_liam',.9,.86),'ZIP':('am_liam',1.08,1.08),'MIA':('af_sky',1.12,1.08),'HOST':('bm_george',1.05,.86),'GUARD':('am_adam',.95,.74),'KYLE':('am_puck',1.2,1.06),'BEN':('am_michael',1.08,.97),'LILY':('af_bella',1.12,1.06),'MAX':('am_puck',1.12,1.10),'CAPY':('am_onyx',.92,.95),'BOSS':('am_fenrir',1.0,.74)}
+V={'JUNO':('af_heart',1.12,1.03),'DOT':('af_sky',1.1,1.2),'BLAZE':('am_fenrir',1.12,1.04),'FINN':('am_michael',1.12,1.08),'ZAP':('am_adam',1.05,.94),'DARK':('am_liam',.9,.86),'ZIP':('am_liam',1.08,1.08),'MIA':('af_sky',1.12,1.08),'HOST':('bm_george',1.05,.86),'GUARD':('am_adam',.95,.74),'KYLE':('am_puck',1.2,1.06),'BEN':('am_michael',1.08,.97),'LILY':('af_bella',1.12,1.06),'MAX':('am_puck',1.12,1.10),'CAPY':('am_onyx',.92,.95),'BOSS':('am_fenrir',1.0,.74)}
 SR=48000;t=0;out=[];parts=[]
 for i,l in enumerate(json.load(open(ep+'/script.json'))):
     v,sp,p=V[l['who']];sp=l.get('sp',sp);p=l.get('p',p)

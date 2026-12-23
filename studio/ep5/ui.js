@@ -1,0 +1,7 @@
+const V3=new T.Vector3();const rr=(X,Y,w,h,q)=>{x.beginPath();x.roundRect(X,Y,w,h,q)};
+function under(t){x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';
+ for(const g of tags){V3.set(0,g.h,0).applyMatrix4(g.k.g.matrixWorld).project(cam);if(V3.z>1)continue;const X=(V3.x*.5+.5)*W,Y=Math.max(300,(.5-V3.y*.5)*H);x.font='800 46px Montserrat';const w=x.measureText(g.n).width,cx=cl(X,w/2+20,W-w/2-20);x.lineWidth=10;x.strokeStyle='rgba(20,28,60,.75)';x.strokeText(g.n,cx,Y);x.fillStyle=g.c||'#fff';x.fillText(g.n,cx,Y)}
+ const d=t-CUE.go-.7;if(d>0&&d<1.1){const k=back(pr(0,.2,d));x.save();x.translate(W/2,430);x.scale(k,k);x.rotate(-.05);x.font='210px LG';x.lineWidth=40;x.strokeStyle='#22386e';x.strokeText('GO!',0,0);x.fillStyle='#ffe14d';x.fillText('GO!',0,0);x.restore()}}
+function over(t){const fl=(a,d,c='255,255,255',m=.8)=>{const q=t-a;if(q>=0&&q<d){x.fillStyle=`rgba(${c},${m*(1-q/d)})`;x.fillRect(0,0,W,H)}};
+ fl(CUE.go+.1,.12);fl(CUE.snap,.1);fl(CUE.hit,.16,'255,255,255',.9);fl(CUE.burst,.3,'190,235,255',1);fl(CUE.win+.34,.3,'255,250,220',1);
+ if(t>=CUE.black){const k=back(pr(CUE.black,CUE.black+.25,t));x.save();x.translate(W/2,430);x.scale(k,k);x.lineWidth=34;x.strokeStyle='#22386e';x.font='128px LG';x.strokeText('WOULD YOU',0,-70);x.fillStyle='#fff';x.fillText('WOULD YOU',0,-70);x.strokeText('TOUCH IT?',0,72);x.fillStyle='#ffe14d';x.fillText('TOUCH IT?',0,72);x.restore()}}

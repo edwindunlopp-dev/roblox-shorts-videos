@@ -23,6 +23,17 @@ The owner approved the animated style of ep2, ep3 and ep4. He wants original Rob
 - Avoid "Ew" and very fast lines: the check transcript must match the script closely.
 - End on a twist, and in a series on a question.
 
+## Audience: teens and adults (owner's decision, 2026-12-23)
+Every NEW video is written for teens and adults who grew up on Roblox, not for children. ep2 to ep7 were made in the older kid-friendly style: reuse their code, not their tone or palette.
+- **Stories:** betrayal, mystery, moral choices, unreliable narrators, slow-burn dread, twists that reward a second watch. Trust the viewer; do not explain the joke or the lesson.
+- **Humor:** dry, ironic, nostalgic. 2008-2016 servers, trading scams, abandoned games, friends who went offline in 2014, power-hungry admins, grinding, group drama, adult life creeping in (jobs, rent, exams). No slapstick for its own sake, no baby talk, no "yay we learned something".
+- **Look:** cinematic. Low key light, one strong accent color, fog, silhouettes, rain, night, neon or sunset. Avoid toy-bright primary palettes, big cute eyes and candy sets. Slower holds are fine when tension needs them.
+- **Voices:** natural adult deliveries. Avoid squeaky or cartoonish pitch (`p` above 1.12).
+- **Titles:** intriguing and grown-up, at most one emoji.
+- **Still within limits:** tense is fine; no gore, sexual content, slurs, self-harm, real people or shock for its own sake.
+- **Audience check, every upload:** `made_for_kids` must be TRUE to the finished video. Ask: do its subject, characters, language and look aim at children under 13? If no, upload with `made_for_kids` false. If it still plays like a kids' cartoon, rework it; if it cannot be reworked, upload it with `made_for_kids` true and say so in the report. Never mark a kids' video as not for kids to get comments or better ads.
+- A short, natural question at the end is fine now that comments are on. No begging for likes.
+
 ## Story choice
 - Run `python3 slot.py` BEFORE choosing the story. A series part may only take a slot after the previous part's publish time; slot.py says whether it is allowed. This overrides any instruction that a part is due.
 - The owner wants 8 a day from 2026-12-23. That day: 9:00, 14:00 and 17:00 were made by hand; the runs fill 10:00, 12:30, 15:30, 18:30 and 20:00.
@@ -30,10 +41,10 @@ The owner approved the animated style of ep2, ep3 and ep4. He wants original Rob
 ## Quality bar: skip the slot rather than publish something weak
 - New premise, new set or new colour world, new central gag or twist each time. Read `log.json` and never repeat a story, or a set in two episodes running. YouTube removes monetization from repetitive, template-style AI video.
 - Original characters only: no Roblox logo, no Roblox-owned characters or items, no characters, music or names from other games, films or shows, no real people.
-- Fine for all ages: no gore, no scary or cruel content, no begging for likes, no Robux giveaways or "free Robux".
+- No gore or cruelty for its own sake, no begging for likes, no Robux giveaways or "free Robux".
 
 ## Publish
 - **Live check first:** `python3 live.py` asks YouTube directly and beats the Windsor data, which can be hours old. If it prints STOP, upload nothing and tell the owner.
 - `python3 slot.py` gives the next open time. `bash hosting.sh $PWD/epN/final.mp4` gives a public URL.
-- Upload with Windsor.ai: connector `youtube`, account `250947`, action `upload_video`; `category_id` "1", `made_for_kids` true, `privacy_status` "private", `publish_at` = the slot. Title under 100 characters, true to the video, ending `#Shorts #Roblox`. Never claim that no AI was used.
+- Upload with Windsor.ai: connector `youtube`, account `250947`, action `upload_video`; `category_id` "1", `made_for_kids` false after the audience check above, `privacy_status` "private", `publish_at` = the slot. Title under 100 characters, true to the video, ending `#Shorts #Roblox`. Never claim that no AI was used.
 - Add the episode to `log.json` and push `script.json, body.js, ui.js, mix.py`, `log.json`, `tts.py` and `mk.py` to `main`.

@@ -1,0 +1,21 @@
+[
+{"id": "found", "who": "VEX", "text": "Found you! Found you! FOUND YOU!", "gap": 0.05},
+{"id": "four", "who": "NORI", "text": "Only four hiders left! Last one wins the crown.", "gap": 0.45},
+{"id": "two", "who": "TUCK", "text": "Four? I only see two of us.", "gap": 0.2},
+{"id": "vase", "who": "VEX", "text": "I see you, vase boy!", "gap": 0.95},
+{"id": "walls", "who": "TUCK", "text": "He can see through walls!", "gap": 0.4},
+{"id": "cheat", "who": "NORI", "text": "X-ray goggles? That's cheating!", "gap": 1.3},
+{"id": "call", "who": "VEX", "text": "I call it winning!", "gap": 0.2},
+{"id": "this", "who": "NORI", "text": "Then see through THIS!", "gap": 1.9},
+{"id": "gog", "who": "VEX", "text": "My goggles! Where did she go?", "gap": 1.3},
+{"id": "prints", "who": "VEX", "text": "Oh. Nice footprints.", "gap": 1.6},
+{"id": "iwin", "who": "VEX", "text": "I win! I found everybody!", "gap": 1.7},
+{"id": "says", "who": "TUCK", "text": "Then why does it say two left?", "gap": 1.0},
+{"id": "sneeze", "who": "NORI", "text": "Did that statue just sneeze?", "gap": 2.1},
+{"id": "close", "who": "GUS", "text": "Aw, man! I was so close!", "gap": 1.45},
+{"id": "long", "who": "NORI", "text": "How long were you in there?", "gap": 0.3},
+{"id": "year", "who": "GUS", "text": "What year is it?", "gap": 0.45},
+{"id": "okay", "who": "VEX", "text": "Okay. You win.", "gap": 0.7},
+{"id": "wait", "who": "TUCK", "text": "Wait. It still says one left.", "gap": 1.6},
+{"id": "tell", "who": "MOON", "text": "Don't tell them.", "gap": 2.6}
+]

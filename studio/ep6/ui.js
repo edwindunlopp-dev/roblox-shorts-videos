@@ -1,0 +1,12 @@
+const V3=new T.Vector3();const rr=(X,Y,w,h,q)=>{x.beginPath();x.roundRect(X,Y,w,h,q)};
+function under(t){x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';const n=CUE.names[shn],u=t-CUE.cut[shn];
+ if(n==='xray'){x.save();x.globalCompositeOperation='multiply';x.fillStyle='#4dffa0';x.fillRect(0,0,W,H);x.restore();x.fillStyle='rgba(120,255,190,.12)';for(let y=(t*120)%14;y<H;y+=14)x.fillRect(0,y,W,4);
+  V3.set(0,2.0,0).applyMatrix4(TU.g.matrixWorld).project(cam);const X=(V3.x*.5+.5)*W,Y=(.5-V3.y*.5)*H,k=lerp(1.7,1,back(pr(0,.3,u)))*400;x.strokeStyle='#eafff3';x.lineWidth=16;for(const a of[-1,1])for(const b of[-1,1]){x.beginPath();x.moveTo(X+a*k*.8,Y+b*k*.75);x.lineTo(X+a*k*.8,Y+b*k);x.lineTo(X+a*k*.5,Y+b*k);x.stroke()}
+  if((t*7%1)<.7){x.font='92px LG';x.lineWidth=22;x.strokeStyle='#06381f';x.strokeText('X-RAY: FOUND!',W/2,330);x.fillStyle='#eafff3';x.fillText('X-RAY: FOUND!',W/2,330)}
+  x.strokeStyle='#0d0a1f';x.lineWidth=120;rr(-10,-10,W+20,H+20,260);x.stroke()}
+ for(const g of tags){if(!g.n)continue;V3.set(0,g.h,0).applyMatrix4(g.k.g.matrixWorld).project(cam);if(V3.z>1)continue;const X=(V3.x*.5+.5)*W,Y=Math.max(300,(.5-V3.y*.5)*H);x.font='800 46px Montserrat';const w=x.measureText(g.n).width,cx=cl(X,w/2+20,W-w/2-20);x.lineWidth=10;x.strokeStyle='rgba(20,16,60,.8)';x.strokeText(g.n,cx,Y);x.fillStyle=g.c||'#fff';x.fillText(g.n,cx,Y)}
+ // paint on the lens
+ const d=t-CUE.spl;if(d>0&&d<.95){const a=1-pr(.6,.95,d);x.fillStyle=`rgba(255,79,163,${a})`;for(let i=0;i<13;i++){const an=i/13*6.28,R=520+hash(i)*330,X=W/2+Math.cos(an)*R*.9,Y=880+Math.sin(an)*R*1.45+d*60,s=(60+hash(i+5)*120)*back(pr(0,.12,d));x.beginPath();x.arc(X,Y,s,0,7);x.fill();x.fillRect(X-s*.22,Y,s*.44,s*1.2+d*260*hash(i))}}}
+function over(t){const fl=(a,d,c='255,255,255',m=.8)=>{const q=t-a;if(q>=0&&q<d){x.fillStyle=`rgba(${c},${m*(1-q/d)})`;x.fillRect(0,0,W,H)}};
+ fl(CUE.p1,.08,'190,245,255',.45);fl(CUE.p2,.08,'190,245,255',.45);fl(CUE.p3,.08,'190,245,255',.45);fl(CUE.tb,.1,'190,245,255',.5);fl(CUE.nb,.1,'190,245,255',.5);fl(CUE.spl,.1,'255,160,210',.7);fl(CUE.b2,.12,'255,90,106',.4);fl(CUE.snz,.12,'255,240,190',.6);fl(CUE.brk,.28,'255,235,170',.95);fl(CUE.crown,.15);
+ if(t>=CUE.end+.1){const k=back(pr(CUE.end+.1,CUE.end+.35,t));x.save();x.translate(W/2,1330);x.scale(k,k);x.lineWidth=34;x.strokeStyle='#1b1030';x.font='124px LG';x.strokeText('DID YOU',0,-68);x.fillStyle='#fff';x.fillText('DID YOU',0,-68);x.strokeText('SPOT HIM?',0,70);x.fillStyle='#ffd23f';x.fillText('SPOT HIM?',0,70);x.restore()}}

@@ -29,6 +29,7 @@ The owner approved the animated style of ep2, ep3 and ep4. He wants original Rob
 - Fine for all ages: no gore, no scary or cruel content, no begging for likes, no Robux giveaways or "free Robux".
 
 ## Publish
+- **Live check first:** `python3 live.py` asks YouTube directly and beats the Windsor data, which can be hours old. If it prints STOP, upload nothing and tell the owner.
 - `python3 slot.py` gives the next open time. `bash hosting.sh $PWD/epN/final.mp4` gives a public URL.
 - Upload with Windsor.ai: connector `youtube`, account `250947`, action `upload_video`; `category_id` "1", `made_for_kids` true, `privacy_status` "private", `publish_at` = the slot. Title under 100 characters, true to the video, ending `#Shorts #Roblox`. Never claim that no AI was used.
 - Add the episode to `log.json` and push `script.json, body.js, ui.js, mix.py`, `log.json`, `tts.py` and `mk.py` to `main`.

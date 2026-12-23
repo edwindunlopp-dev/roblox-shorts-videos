@@ -1,0 +1,12 @@
+const V3=new T.Vector3();const rr=(X,Y,w,h,q)=>{x.beginPath();x.roundRect(X,Y,w,h,q)};
+const toast=(t,a,d,l1,l2,c)=>{const k=ss(a,a+.18,t)*(1-ss(d-.18,d,t));if(k<=0)return;x.save();x.globalAlpha=k;x.translate(W/2,300-(1-k)*50);rr(-430,-74,860,148,18);x.fillStyle='rgba(8,12,18,.88)';x.fill();x.fillStyle=c;x.fillRect(-430,-52,8,104);x.textAlign='left';x.textBaseline='middle';x.fillStyle='#9fb2c2';x.font='800 34px Montserrat';x.fillText(l1,-390,-30);x.fillStyle='#fff';x.font='800 50px Montserrat';x.fillText(l2,-390,28);x.restore()};
+function under(t){
+ const g=x.createRadialGradient(W/2,H*.45,H*.28,W/2,H*.45,H*.68);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.72)');x.fillStyle=g;x.fillRect(0,0,W,H);
+ x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';if(t>=CUE.black)return;
+ for(const g of tags){V3.set(0,g.h,0).applyMatrix4(g.k.g.matrixWorld).project(cam);if(V3.z>1)continue;const X=(V3.x*.5+.5)*W,Y=Math.max((t<2.6||(t>L.dup.s&&t<L.dup.e+.1)||(t>CUE.join&&t<CUE.door+1.6))?440:190,(.5-V3.y*.5)*H);x.font='800 42px Montserrat';const w=x.measureText(g.n).width,cx=cl(X,w/2+20,W-w/2-20);x.lineWidth=9;x.strokeStyle='rgba(0,0,0,.7)';x.strokeText(g.n,cx,Y);x.fillStyle=g.c||'#fff';x.fillText(g.n,cx,Y)}
+ if(t<2.6){x.save();x.globalAlpha=1-ss(2.3,2.6,t);x.translate(W/2,250);x.font='800 44px Montserrat';x.fillStyle='#ff4a58';x.fillText('PART 3',0,-32);x.fillStyle='#fff';x.font='800 56px Montserrat';x.fillText('THE LAST PLAYER',0,32);x.restore()}
+ toast(t,L.dup.s,L.dup.e,'SERVER','2 players named zip_x','#ff3a4a');toast(t,CUE.join,CUE.door+1.5,'SERVER','zip_x has joined the game','#ffd9a0');toast(t,L.dup2.s,CUE.black,'SERVER','2 players named zip_x','#ff3a4a');}
+function over(t){const fl=(a,d,c='255,255,255',m=.6)=>{const q=t-a;if(q>=0&&q<d){x.fillStyle=`rgba(${c},${m*(1-q/d)})`;x.fillRect(0,0,W,H)}};
+ fl(0,.1);fl(CUE.f1,.1);fl(CUE.kick,.07,'255,255,255',.35);fl(CUE.snap,.14,'255,60,80',.5);fl(CUE.eyes,.16,'255,30,50',.35);
+ if(t>=CUE.black){const u=t-CUE.black;x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';const k=ss(.1,.45,u);x.save();x.globalAlpha=k;x.fillStyle='#fff';x.font='800 60px Montserrat';x.fillText('ONE USERNAME. TWO ZIPS.',W/2,330);x.fillStyle='#ff4a58';x.font='800 104px Montserrat';x.globalAlpha=ss(.55,.85,u);x.fillText('WHO STAYS?',W/2,1450);x.restore()}
+ const e=ss(TM.T-.3,TM.T,t);if(e>0){x.fillStyle=`rgba(0,0,0,${e})`;x.fillRect(0,0,W,H)}}

@@ -1,0 +1,20 @@
+[
+{"id":"not","who":"DARK","text":"You're not Zip.","gap":0.1},
+{"id":"copy","who":"DARK","text":"You're copy number one hundred.","gap":0.25},
+{"id":"liar","who":"ZIP","text":"Liar. I remember my brother.","gap":0.3},
+{"id":"they","who":"DARK","text":"So do they.","gap":0.35},
+{"id":"dup","who":"HOST","text":"Duplicate username. One of you will be deleted.","gap":3.3},
+{"id":"stop","who":"ZAP","text":"Stop! I can tell them apart.","gap":3.5},
+{"id":"last","who":"ZAP","text":"What was the last thing you ever said to me?","gap":0.35},
+{"id":"want","who":"DARK","text":"You don't want that answer.","gap":0.45},
+{"id":"brb","who":"ZIP","text":"I said... I'll be right back.","gap":0.7},
+{"id":"him","who":"ZAP","text":"That's him.","gap":0.7},
+{"id":"ask","who":"DARK","text":"Ask him who never came back.","gap":0.9},
+{"id":"made","who":"ZIP","text":"You made us.","gap":3.0},
+{"id":"twelve","who":"ZAP","text":"He said he'd be right back. That was twelve years ago.","gap":0.5},
+{"id":"nobody","who":"ZIP","text":"But I always say it. Nobody gets left behind.","gap":0.5},
+{"id":"wrote","who":"ZAP","text":"I wrote that line. Because he left me.","gap":0.5},
+{"id":"join","who":"HOST","text":"Zip has joined the game.","gap":1.0},
+{"id":"hey","who":"REAL","text":"Hey, big brother. Sorry I'm late.","gap":2.0},
+{"id":"dup2","who":"HOST","text":"Duplicate username.","gap":1.5}
+]

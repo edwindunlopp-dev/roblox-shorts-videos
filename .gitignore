@@ -7,3 +7,4 @@ timing.json
 studio/ep[2-9]*/scene.js
 studio/ep1[0-9]*/scene.js
 __pycache__/
+studio/ep*/l.txt

@@ -23,6 +23,10 @@ The owner approved the animated style of ep2, ep3 and ep4. He wants original Rob
 - Avoid "Ew" and very fast lines: the check transcript must match the script closely.
 - End on a twist, and in a series on a question.
 
+## Story choice
+- Run `python3 slot.py` BEFORE choosing the story. A series part may only take a slot after the previous part's publish time; slot.py says whether it is allowed. This overrides any instruction that a part is due.
+- The owner wants 8 a day from 2026-12-23. That day: 9:00, 14:00 and 17:00 were made by hand; the runs fill 10:00, 12:30, 15:30, 18:30 and 20:00.
+
 ## Quality bar: skip the slot rather than publish something weak
 - New premise, new set or new colour world, new central gag or twist each time. Read `log.json` and never repeat a story, or a set in two episodes running. YouTube removes monetization from repetitive, template-style AI video.
 - Original characters only: no Roblox logo, no Roblox-owned characters or items, no characters, music or names from other games, films or shows, no real people.

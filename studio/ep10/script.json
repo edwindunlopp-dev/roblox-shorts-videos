@@ -1,0 +1,113 @@
+[
+ {
+  "id": "shut",
+  "who": "HOST",
+  "text": "Server shutdown in forty seconds.",
+  "gap": 0.08,
+  "sp": 1.14
+ },
+ {
+  "id": "bro",
+  "who": "OUT",
+  "text": "Zip? It's your brother. The real one.",
+  "gap": 3.2
+ },
+ {
+  "id": "pw",
+  "who": "REAL",
+  "text": "You still have the password?",
+  "gap": 0.4,
+  "sp": 1.07
+ },
+ {
+  "id": "plug",
+  "who": "OUT",
+  "text": "I'm pulling the plug. Get on the train.",
+  "gap": 0.25
+ },
+ {
+  "id": "seat",
+  "who": "HOST",
+  "text": "One username. One seat.",
+  "gap": 2.1,
+  "sp": 1.14
+ },
+ {
+  "id": "rest",
+  "who": "ZIP",
+  "text": "What about the rest of us?",
+  "gap": 0.35
+ },
+ {
+  "id": "who",
+  "who": "OUT",
+  "text": "The rest of who?",
+  "gap": 0.4
+ },
+ {
+  "id": "gate",
+  "who": "ZAP",
+  "text": "The gate won't stay open. Somebody has to hold it.",
+  "gap": 0.9,
+  "sp": 1.03
+ },
+ {
+  "id": "nob",
+  "who": "ZIP",
+  "text": "Nobody gets left behind.",
+  "gap": 0.9
+ },
+ {
+  "id": "go",
+  "who": "ZAP",
+  "text": "Go. I'm good at waiting.",
+  "gap": 0.35
+ },
+ {
+  "id": "come",
+  "who": "REAL",
+  "text": "You caught me once. Come on!",
+  "gap": 2.5,
+  "sp": 1.12
+ },
+ {
+  "id": "one",
+  "who": "ZIP",
+  "text": "There's only one seat.",
+  "gap": 2.9
+ },
+ {
+  "id": "share",
+  "who": "REAL",
+  "text": "So we share it.",
+  "gap": 0.3,
+  "sp": 1.07
+ },
+ {
+  "id": "sold",
+  "who": "ZIP",
+  "text": "You sold my name for forty bucks.",
+  "gap": 0.45,
+  "sp": 1.0
+ },
+ {
+  "id": "out",
+  "who": "OUT",
+  "text": "Zip? Did you get out?",
+  "gap": 3.0
+ },
+ {
+  "id": "yeah",
+  "who": "REAL",
+  "text": "Yeah. Nobody gets left behind.",
+  "gap": 0.55,
+  "sp": 1.04
+ },
+ {
+  "id": "never",
+  "who": "OUT",
+  "text": "You never used to say that.",
+  "gap": 0.8,
+  "tail": 5.0
+ }
+]

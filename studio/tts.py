@@ -2,7 +2,7 @@ import json,sys,numpy as np,soundfile as sf,subprocess
 from kokoro_onnx import Kokoro
 ep=sys.argv[1]
 k=Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin')
-V={'REAL':('am_liam',1.0,.95),'PENNY':('af_sarah',1.14,1.1),'DASH':('am_eric',1.14,1.06),'CHEF':('bm_lewis',1.14,1.02),'HOUSE':('am_onyx',1.0,.74),'LARRY':('am_echo',1.15,1.12),'NORI':('af_nova',1.12,1.08),'TUCK':('am_puck',1.12,1.24),'VEX':('bm_fable',1.12,1.0),'GUS':('am_echo',1.0,.9),'MOON':('bm_george',.92,.8),'JUNO':('af_heart',1.12,1.03),'DOT':('af_sky',1.1,1.2),'BLAZE':('am_fenrir',1.12,1.04),'FINN':('am_michael',1.12,1.08),'ZAP':('am_adam',1.05,.94),'DARK':('am_liam',.9,.86),'ZIP':('am_liam',1.08,1.08),'MIA':('af_sky',1.12,1.08),'HOST':('bm_george',1.05,.86),'GUARD':('am_adam',.95,.74),'KYLE':('am_puck',1.2,1.06),'BEN':('am_michael',1.08,.97),'LILY':('af_bella',1.12,1.06),'MAX':('am_puck',1.12,1.10),'CAPY':('am_onyx',.92,.95),'BOSS':('am_fenrir',1.0,.74)}
+V={'OUT':('am_adam',.98,.95),'REAL':('am_liam',1.0,.95),'PENNY':('af_sarah',1.14,1.1),'DASH':('am_eric',1.14,1.06),'CHEF':('bm_lewis',1.14,1.02),'HOUSE':('am_onyx',1.0,.74),'LARRY':('am_echo',1.15,1.12),'NORI':('af_nova',1.12,1.08),'TUCK':('am_puck',1.12,1.24),'VEX':('bm_fable',1.12,1.0),'GUS':('am_echo',1.0,.9),'MOON':('bm_george',.92,.8),'JUNO':('af_heart',1.12,1.03),'DOT':('af_sky',1.1,1.2),'BLAZE':('am_fenrir',1.12,1.04),'FINN':('am_michael',1.12,1.08),'ZAP':('am_adam',1.05,.94),'DARK':('am_liam',.9,.86),'ZIP':('am_liam',1.08,1.08),'MIA':('af_sky',1.12,1.08),'HOST':('bm_george',1.05,.86),'GUARD':('am_adam',.95,.74),'KYLE':('am_puck',1.2,1.06),'BEN':('am_michael',1.08,.97),'LILY':('af_bella',1.12,1.06),'MAX':('am_puck',1.12,1.10),'CAPY':('am_onyx',.92,.95),'BOSS':('am_fenrir',1.0,.74)}
 SR=48000;t=0;out=[];parts=[]
 for i,l in enumerate(json.load(open(ep+'/script.json'))):
     v,sp,p=V[l['who']];sp=l.get('sp',sp);p=l.get('p',p)
@@ -13,6 +13,7 @@ for i,l in enumerate(json.load(open(ep+'/script.json'))):
     if l['who']=='BOSS': af+=',bass=g=7,aecho=0.8:0.6:45:0.25'
     if l['who']=='HOST': af+=',bass=g=5,flanger=depth=3:speed=0.6,aecho=0.8:0.6:38|75:0.3|0.18'
     if l['who'] in('GUARD','DARK','MOON','HOUSE'): af+=',bass=g=6,aecho=0.8:0.6:60:0.3'
+    if l['who']=='OUT': af+=',highpass=f=320,lowpass=f=3300,acompressor=threshold=0.1:ratio=4,volume=1.4'
     if l.get('echo'): af+=',bass=g=5,aecho=0.8:0.7:60|130:0.35|0.2'
     subprocess.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/a.wav','-af',af,'-ac','1','/tmp/b.wav'],check=True)
     b,_=sf.read('/tmp/b.wav');b=b/abs(b).max()*.85
@@ -22,7 +23,7 @@ for i,l in enumerate(json.load(open(ep+'/script.json'))):
             c=np.interp(np.arange(0,len(b),q),np.arange(len(b)),b);m=min(len(c),len(z)-off);z[off:off+m]+=c[:m]*.33
         b=z/abs(z).max()*.85
     t=l['at'] if 'at' in l else t+l['gap'];l['s']=round(t,3);l['e']=round(t+len(b)/SR,3);parts.append((int(t*SR),b));t=l['e'];out.append(l)
-T=t+3.0
+T=t+out[-1].get('tail',3.0)
 tr=np.zeros(int(T*SR)+SR)
 for s,b in parts: tr[s:s+len(b)]+=b
 tr=tr[:int(T*SR)]

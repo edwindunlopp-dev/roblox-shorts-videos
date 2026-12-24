@@ -1,0 +1,293 @@
+[
+{
+"id": "rule",
+"who": "BEA",
+"text": "In this town, nobody is allowed to finish anything.",
+"gap": 0.05
+},
+{
+"id": "ad1",
+"who": "TOWN",
+"text": "Almost done!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "race",
+"who": "BEA",
+"text": "Our marathon stopped one inch before the finish line.",
+"gap": 0.15
+},
+{
+"id": "race2",
+"who": "BEA",
+"text": "In 2016.",
+"gap": 0.2
+},
+{
+"id": "film",
+"who": "BEA",
+"text": "The movie theater cuts off every ending.",
+"gap": 0.25
+},
+{
+"id": "butl",
+"who": "BEA",
+"text": "So we arrested the butler, just in case.",
+"gap": 0.15
+},
+{
+"id": "wed",
+"who": "BEA",
+"text": "And my parents' wedding started thirty five years ago.",
+"gap": 0.3
+},
+{
+"id": "born",
+"who": "BEA",
+"text": "I was born during it.",
+"gap": 0.2
+},
+{
+"id": "dad1",
+"who": "DAD",
+"text": "I...",
+"gap": 0.45
+},
+{
+"id": "bea",
+"who": "BEA",
+"text": "I'm Bea. I'm 34. I bought a puzzle at a yard sale.",
+"gap": 0.7
+},
+{
+"id": "one",
+"who": "BEA",
+"text": "And I have one piece left.",
+"gap": 0.25
+},
+{
+"id": "try",
+"who": "BEA",
+"text": "First, I just tried to put it in.",
+"gap": 0.3
+},
+{
+"id": "tabl",
+"who": "BEA",
+"text": "They took the table.",
+"gap": 0.35
+},
+{
+"id": "ad2",
+"who": "TOWN",
+"text": "Almost done!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "sand",
+"who": "BEA",
+"text": "So I practiced on a sandwich. One bite left.",
+"gap": 0.25
+},
+{
+"id": "nego",
+"who": "BEA",
+"text": "They sent a negotiator.",
+"gap": 0.2
+},
+{
+"id": "crust",
+"who": "NEGO",
+"text": "Put down the crust.",
+"gap": 0.3
+},
+{
+"id": "run",
+"who": "BEA",
+"text": "So I ran for the finish line.",
+"gap": 0.4
+},
+{
+"id": "move",
+"who": "BEA",
+"text": "They moved it.",
+"gap": 0.35
+},
+{
+"id": "ocean",
+"who": "BEA",
+"text": "I've seen two deserts.",
+"gap": 0.35
+},
+{
+"id": "ad3",
+"who": "TOWN",
+"text": "Almost done!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "night",
+"who": "BEA",
+"text": "I got home at midnight, and I heard hammering.",
+"gap": 0.7
+},
+{
+"id": "walt",
+"who": "BEA",
+"text": "Walt has been building the same house for forty years.",
+"gap": 0.25
+},
+{
+"id": "nail",
+"who": "BEA",
+"text": "I watched him hammer in the very last nail.",
+"gap": 0.3
+},
+{
+"id": "pull",
+"who": "BEA",
+"text": "And then he pulled it out.",
+"gap": 0.9
+},
+{
+"id": "why",
+"who": "BEA",
+"text": "I asked him why.",
+"gap": 0.7
+},
+{
+"id": "sick",
+"who": "WALT",
+"text": "My wife got sick.",
+"gap": 0.4
+},
+{
+"id": "wint",
+"who": "BEA",
+"text": "The doctor gave her one winter.",
+"gap": 0.35
+},
+{
+"id": "see",
+"who": "WALT",
+"text": "She said, I just want to see the house finished.",
+"gap": 0.35
+},
+{
+"id": "slow",
+"who": "BEA",
+"text": "So Walt slowed down.",
+"gap": 0.6
+},
+{
+"id": "all",
+"who": "BEA",
+"text": "And the whole town slowed down with him.",
+"gap": 0.35
+},
+{
+"id": "ago",
+"who": "BEA",
+"text": "That was forty winters ago.",
+"gap": 0.6
+},
+{
+"id": "isit",
+"who": "ANN",
+"text": "Walt? Is it done yet?",
+"gap": 1.0
+},
+{
+"id": "ad4",
+"who": "WALT",
+"text": "Almost done!",
+"gap": 0.45,
+"shout": 1
+},
+{
+"id": "hear",
+"who": "ANN",
+"text": "Walt. I can hear you pulling the nails out.",
+"gap": 1.0
+},
+{
+"id": "every",
+"who": "ANN",
+"text": "Every night.",
+"gap": 0.7
+},
+{
+"id": "stay",
+"who": "ANN",
+"text": "I was never staying for the house.",
+"gap": 1.0
+},
+{
+"id": "ham",
+"who": "BEA",
+"text": "So he finished it.",
+"gap": 1.3
+},
+{
+"id": "dad2",
+"who": "DAD",
+"text": "Do.",
+"gap": 2.2
+},
+{
+"id": "mom",
+"who": "BEA",
+"text": "My mom said she'd think about it.",
+"gap": 0.35
+},
+{
+"id": "rec",
+"who": "BEA",
+"text": "The marathon set a new record. Ten years, four minutes.",
+"gap": 0.3
+},
+{
+"id": "not",
+"who": "BEA",
+"text": "And it wasn't the butler.",
+"gap": 0.3
+},
+{
+"id": "piec",
+"who": "BEA",
+"text": "And I put in my last piece.",
+"gap": 0.45
+},
+{
+"id": "door",
+"who": "BEA",
+"text": "It was their front door.",
+"gap": 0.5
+},
+{
+"id": "gar",
+"who": "ANN",
+"text": "Lovely. Now, the garage.",
+"gap": 0.7
+},
+{
+"id": "ad5",
+"who": "WALT",
+"text": "Almost done!",
+"gap": 0.4,
+"shout": 1
+},
+{
+"id": "end",
+"who": "BEA",
+"text": "And that is how our whole town finally learned to finish every single",
+"gap": 0.45,
+"tail": 0.12
+}
+]

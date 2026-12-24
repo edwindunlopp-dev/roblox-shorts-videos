@@ -1,0 +1,283 @@
+[
+{
+"id": "rule",
+"who": "JUNE",
+"text": "In this town, nobody is allowed to ask for help.",
+"gap": 0.05
+},
+{
+"id": "got1",
+"who": "TOWN",
+"text": "You got this!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "couch",
+"who": "JUNE",
+"text": "My neighbor has been carrying a couch upstairs since March.",
+"gap": 0.15
+},
+{
+"id": "mayor",
+"who": "JUNE",
+"text": "The mayor's been stuck in a revolving door for six years.",
+"gap": 0.2
+},
+{
+"id": "elect",
+"who": "JUNE",
+"text": "He got re-elected.",
+"gap": 0.2
+},
+{
+"id": "fire",
+"who": "JUNE",
+"text": "And when my kitchen caught fire, the fire department came.",
+"gap": 0.25
+},
+{
+"id": "clap",
+"who": "JUNE",
+"text": "They clapped.",
+"gap": 0.45
+},
+{
+"id": "chief",
+"who": "CHIEF",
+"text": "You got this.",
+"gap": 0.45
+},
+{
+"id": "bell",
+"who": "JUNE",
+"text": "We do have an emergency bell. Nobody has rung it since the big snow.",
+"gap": 0.45
+},
+{
+"id": "june",
+"who": "JUNE",
+"text": "I'm June. I'm 34. And I can't open this jar.",
+"gap": 0.25
+},
+{
+"id": "hint",
+"who": "JUNE",
+"text": "First, I hinted.",
+"gap": 0.25
+},
+{
+"id": "chairs",
+"who": "JUNE",
+"text": "People brought chairs.",
+"gap": 0.9
+},
+{
+"id": "got2",
+"who": "TOWN",
+"text": "You got this!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "drop",
+"who": "JUNE",
+"text": "So I dropped it off the bank.",
+"gap": 0.2
+},
+{
+"id": "pond",
+"who": "JUNE",
+"text": "The jar's fine. We have a pond now.",
+"gap": 1.0
+},
+{
+"id": "note",
+"who": "JUNE",
+"text": "So I wrote an anonymous note.",
+"gap": 0.35
+},
+{
+"id": "statue",
+"who": "JUNE",
+"text": "They built me a statue.",
+"gap": 0.2
+},
+{
+"id": "got3",
+"who": "TOWN",
+"text": "You got this!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "open",
+"who": "JUNE",
+"text": "In the statue, it's open.",
+"gap": 0.35
+},
+{
+"id": "night",
+"who": "JUNE",
+"text": "That night, I walked up to the old bell.",
+"gap": 0.6
+},
+{
+"id": "ida",
+"who": "JUNE",
+"text": "Ida was there, polishing it. She does that every night.",
+"gap": 0.15
+},
+{
+"id": "ask",
+"who": "JUNE",
+"text": "I asked her who rang it last.",
+"gap": 0.25
+},
+{
+"id": "me",
+"who": "IDA",
+"text": "I did.",
+"gap": 0.5
+},
+{
+"id": "snow",
+"who": "JUNE",
+"text": "The night of the big snow, her roof came down.",
+"gap": 0.45
+},
+{
+"id": "rang",
+"who": "JUNE",
+"text": "She rang that bell until morning.",
+"gap": 0.15
+},
+{
+"id": "nobody",
+"who": "IDA",
+"text": "Nobody came.",
+"gap": 0.6
+},
+{
+"id": "wrote",
+"who": "JUNE",
+"text": "So she wrote the rule.",
+"gap": 0.45
+},
+{
+"id": "never",
+"who": "IDA",
+"text": "If you never ask, you never find out that nobody's coming.",
+"gap": 0.3
+},
+{
+"id": "ten",
+"who": "JUNE",
+"text": "I was ten that night. I heard the bell.",
+"gap": 0.8
+},
+{
+"id": "boots",
+"who": "JUNE",
+"text": "I even put my boots on.",
+"gap": 0.25
+},
+{
+"id": "dad",
+"who": "JUNE",
+"text": "But my dad said, go back to bed. Somebody's got this.",
+"gap": 0.25
+},
+{
+"id": "every",
+"who": "JUNE",
+"text": "Everybody's dad said that.",
+"gap": 0.6
+},
+{
+"id": "awake",
+"who": "JUNE",
+"text": "We were all awake, Ida. We all thought it was somebody else.",
+"gap": 0.45
+},
+{
+"id": "rope",
+"who": "JUNE",
+"text": "She was quiet for a long time. Then she gave me the rope.",
+"gap": 0.9
+},
+{
+"id": "rang2",
+"who": "JUNE",
+"text": "So I rang it.",
+"gap": 0.35
+},
+{
+"id": "one",
+"who": "JUNE",
+"text": "One light came on.",
+"gap": 3.0
+},
+{
+"id": "all",
+"who": "JUNE",
+"text": "Then all of them.",
+"gap": 0.45
+},
+{
+"id": "late",
+"who": "JUNE",
+"text": "Twenty four years late. In their boots.",
+"gap": 0.6
+},
+{
+"id": "got4",
+"who": "TOWN",
+"text": "We got this!",
+"gap": 0.35,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "couch2",
+"who": "JUNE",
+"text": "Nine people got the couch upstairs. Wrong building.",
+"gap": 0.3
+},
+{
+"id": "push",
+"who": "JUNE",
+"text": "The mayor's door needed one push.",
+"gap": 0.2
+},
+{
+"id": "hose",
+"who": "JUNE",
+"text": "The fire department found out what the hose does.",
+"gap": 0.25
+},
+{
+"id": "jar",
+"who": "JUNE",
+"text": "And the jar? That took all of us.",
+"gap": 0.3
+},
+{
+"id": "lid",
+"who": "JUNE",
+"text": "Then somebody put the lid back on.",
+"gap": 1.5
+},
+{
+"id": "got5",
+"who": "TOWN",
+"text": "You got this!",
+"gap": 0.4,
+"crowd": 1,
+"shout": 1,
+"tail": 1.3
+}
+]

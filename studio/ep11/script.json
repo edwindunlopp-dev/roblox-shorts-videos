@@ -1,0 +1,144 @@
+[
+ {
+  "id": "hat",
+  "who": "BIG",
+  "text": "Take off the hat.",
+  "gap": 0.1
+ },
+ {
+  "id": "cold",
+  "who": "COPY",
+  "text": "It's cold in here.",
+  "gap": 0.45
+ },
+ {
+  "id": "q",
+  "who": "BIG",
+  "text": "What's the last thing my brother ever said to me?",
+  "gap": 0.5
+ },
+ {
+  "id": "brb",
+  "who": "COPY",
+  "text": "I'll be right back.",
+  "gap": 0.45
+ },
+ {
+  "id": "typed",
+  "who": "BIG",
+  "text": "That's what he typed.",
+  "gap": 0.6
+ },
+ {
+  "id": "call",
+  "who": "BIG",
+  "text": "Then he called me.",
+  "gap": 0.45
+ },
+ {
+  "id": "long",
+  "who": "COPY",
+  "text": "How long have you known?",
+  "gap": 1.6
+ },
+ {
+  "id": "tue",
+  "who": "BIG",
+  "text": "Since Tuesday. You did the dishes.",
+  "gap": 0.4
+ },
+ {
+  "id": "on",
+  "who": "BIG",
+  "text": "So I turned the server back on.",
+  "gap": 0.4
+ },
+ {
+  "id": "swap",
+  "who": "HOST",
+  "text": "Swap them back? The copy will be deleted.",
+  "gap": 0.85,
+  "sp": 1.14
+ },
+ {
+  "id": "del",
+  "who": "COPY",
+  "text": "You'd really delete me?",
+  "gap": 0.45
+ },
+ {
+  "id": "him",
+  "who": "BIG",
+  "text": "He's my brother.",
+  "gap": 0.4
+ },
+ {
+  "id": "nob",
+  "who": "COPY",
+  "text": "Nobody gets left behind.",
+  "gap": 0.7
+ },
+ {
+  "id": "seat",
+  "who": "HOST",
+  "text": "Zip. Your seat is open.",
+  "gap": 1.85,
+  "sp": 1.14
+ },
+ {
+  "id": "good",
+  "who": "ZAP",
+  "text": "Go. I'm good at waiting.",
+  "gap": 0.5
+ },
+ {
+  "id": "know",
+  "who": "REAL",
+  "text": "I know. That's the problem.",
+  "gap": 0.45
+ },
+ {
+  "id": "job",
+  "who": "REAL",
+  "text": "He can keep the job.",
+  "gap": 1.9
+ },
+ {
+  "id": "decl",
+  "who": "HOST",
+  "text": "Swap declined.",
+  "gap": 1.05,
+  "sp": 1.14
+ },
+ {
+  "id": "said",
+  "who": "BIG",
+  "text": "That's what he said. On the phone.",
+  "gap": 2.0
+ },
+ {
+  "id": "me",
+  "who": "COPY",
+  "text": "So what happens to me?",
+  "gap": 0.55
+ },
+ {
+  "id": "do",
+  "who": "BIG",
+  "text": "You do the dishes.",
+  "gap": 0.5
+ },
+ {
+  "id": "three",
+  "who": "COPY",
+  "text": "Why does it say three?",
+  "gap": 1.0
+ },
+ {
+  "id": "room",
+  "who": "DARK",
+  "text": "Room for one more?",
+  "gap": 1.4,
+  "tail": 2.3
+ }
+]

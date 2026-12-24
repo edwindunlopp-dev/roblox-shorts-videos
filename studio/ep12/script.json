@@ -1,0 +1,141 @@
+[
+ {
+  "id": "you",
+  "who": "DARK",
+  "text": "You can't delete me.",
+  "gap": 0.08
+ },
+ {
+  "id": "all",
+  "who": "DARK",
+  "text": "I'm everything he deleted.",
+  "gap": 0.35
+ },
+ {
+  "id": "place",
+  "who": "ZAP",
+  "text": "What is this place?",
+  "gap": 2.6
+ },
+ {
+  "id": "typed",
+  "who": "DARK",
+  "text": "Every message he typed, and never sent.",
+  "gap": 0.6
+ },
+ {
+  "id": "out",
+  "who": "DARK",
+  "text": "One way out. The truth holds.",
+  "gap": 0.6
+ },
+ {
+  "id": "lies",
+  "who": "DARK",
+  "text": "Lies don't.",
+  "gap": 0.3
+ },
+ {
+  "id": "busy",
+  "who": "REAL",
+  "text": "I was busy.",
+  "gap": 0.8
+ },
+ {
+  "id": "tw",
+  "who": "ZAP",
+  "text": "For twelve years?",
+  "gap": 1.8
+ },
+ {
+  "id": "emb",
+  "who": "REAL",
+  "text": "Fine. I was embarrassed.",
+  "gap": 0.6
+ },
+ {
+  "id": "sold",
+  "who": "REAL",
+  "text": "I sold the account.",
+  "gap": 1.3
+ },
+ {
+  "id": "know",
+  "who": "ZAP",
+  "text": "Everybody knows.",
+  "gap": 0.35
+ },
+ {
+  "id": "one",
+  "who": "DARK",
+  "text": "One more.",
+  "gap": 0.5
+ },
+ {
+  "id": "back",
+  "who": "REAL",
+  "text": "I came back. Once.",
+  "gap": 0.6
+ },
+ {
+  "id": "seen",
+  "who": "ZAP",
+  "text": "No. I would have seen you.",
+  "gap": 0.4
+ },
+ {
+  "id": "wave",
+  "who": "REAL",
+  "text": "You did. You waved at me.",
+  "gap": 0.6
+ },
+ {
+  "id": "hour",
+  "who": "ZAP",
+  "text": "That was you? You were typing for an hour.",
+  "gap": 1.2
+ },
+ {
+  "id": "del",
+  "who": "REAL",
+  "text": "Then I deleted it.",
+  "gap": 0.5
+ },
+ {
+  "id": "me",
+  "who": "DARK",
+  "text": "You deleted me.",
+  "gap": 0.6
+ },
+ {
+  "id": "sent",
+  "who": "HOST",
+  "text": "Message sent.",
+  "gap": 1.9
+ },
+ {
+  "id": "took",
+  "who": "DARK",
+  "text": "Took you long enough.",
+  "gap": 2.2
+ },
+ {
+  "id": "fine",
+  "who": "ZAP",
+  "text": "I would have said it's fine.",
+  "gap": 1.4
+ },
+ {
+  "id": "blue",
+  "who": "ZAP",
+  "text": "Then whose are the blue ones?",
+  "gap": 1.3
+ },
+ {
+  "id": "mine",
+  "who": "DZ",
+  "text": "Mine.",
+  "gap": 1.5,
+  "tail": 2.2
+ }
+]

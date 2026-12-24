@@ -1,1 +1,1 @@
-e=$1;shift; rm -f $e/s_*; node render.mjs $e stills "$@" | grep -v '^[0-9.]* [0-9]*$'; (cd $e; ffmpeg -y -loglevel error -pattern_type glob -i 's_*.jpg' -vf "scale=300:-1,tile=8x4" -frames:v 1 sheet.jpg)
+e=$1;shift; rm -f $e/s_*; node render.mjs $e stills "$@" | grep -v '^[0-9.]* [0-9]*$'; (cd $e; ffmpeg -y -loglevel error -pattern_type glob -i 's_*.jpg' -vf "scale=250:-1,tile=8x5" -frames:v 1 sheet.jpg)

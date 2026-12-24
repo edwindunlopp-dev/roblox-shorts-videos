@@ -1,0 +1,45 @@
+import os;exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../town/sound.py')).read())
+for i in ('bus','dent','call','sign','otis','sneak','lawn','tun','fake','night','left','mayor','letgo','hung','got'):add(fx,max(0,S(i)-.15),whoosh(.24,12),.16)
+for i in ('omt1','omt2','omt3'):add(fx,S(i)-.02,crowdm(1.0),.5);add(fx,S(i),pop(420),.35)
+for t in (.6,1.7,5,24.2,38.1):add(fx,t,bird(3000+R.random()*600),.05);add(fx,t+.2,bird(3400),.04)
+add(fx,S('bus'),engine(2.3),.28)
+for i in range(6):add(fx,S('bus')+i*.36,tick(),.12)
+add(fx,S('dent'),slide(900,1000,2.1),.035);add(fx,S('dent2')+.1,pop(260),.3)
+add(fx,E('call2')+.25,tick(),.25)
+for i in range(4):add(fx,E('call2')+.1+i*.55,tick(),.3)
+add(fx,20.05,ding(1319),.2);add(fx,20.02,bonk(),.35);add(fx,23.6,pop(600),.4);add(fx,24.6,ding(1568),.12)
+for i in range(5):add(fx,S('sneak')+.75+i*.36,step(),.3)
+add(fx,S('sneak')+.05,slide(180,320,.45),.12)
+for t in (26.8,27.7,41.2,42.4,44.5,46.2,48.8,51.2,58.4,64,67.1,75.0):add(fx,t,cricket(),.05)
+add(fx,S('lawn')+.02,bonk(),.6);add(fx,S('lawn'),crowdm(1.8),.3)
+for i in range(4):add(fx,S('tun')+i*.28,lp(R.normal(size=9000),16)*np.exp(-tt(9000/SR)*18),1.4)
+add(fx,S('line')-.25,pop(230),.45);add(fx,E('line')+.02,ding(988)[:16000]*np.linspace(1,0,16000),.12)
+for n,t in ((48,0),(48,.55),(48,.95),(48,1.1)):add(fx,S('fake')+t,piano(n,1.2),.28);add(fx,S('fake')+t,piano(n+7,1.2),.14)
+add(fx,S('still')+.35,pop(700),.4);add(fx,S('still')+.7,slide(500,560,.3),.05)
+add(fx,S('left')+1.5,engine(2.2,52),.4);add(fx,S('left')+.1,ding(1760),.08)
+add(fx,S('mayor')+.1,crowdm(2.1),.55);add(fx,S('mayor'),boom(.6),.25)
+add(fx,68.7,slide(260,170,.5),.12);add(fx,69.1,bonk(),.2);add(fx,S('two')-.1,ding(1175),.13)
+add(fx,S('supp')-.1,engine(1.5,52),.22)
+f=S('zero')+.3
+for i in range(10):add(fx,f-.62+i*.06,tick(),.35)
+add(fx,f,boom(1.4),.8);[add(fx,f+i*.08,ding(q),.2) for i,q in enumerate((784,988,1175,1568,1976))];add(fx,f+.1,crowdm(1.0),.6)
+add(fx,S('letgo')+.6,pop(300),.6);add(fx,S('hung')+1.0,bonk(),.35);add(fx,S('hung')+2.15,ring(),.18)
+add(fx,S('got')-.1,engine(5,44),.22);add(fx,S('got')+.3,ding(1568),.12);add(fx,S('omt5')-.05,pop(420),.4)
+bounce(0,E('call2')+.05);bounce(S('sign')-.1,S('sneak')-.1)
+t=S('sneak')
+while t<S('lawn')-.1:add(mu,t,pizz(48+(int((t-S('sneak'))/.24)%4)*3),.22);t+=.24
+bounce(S('tun')-.05,S('line')-.35,.9,150)
+q=[(0,(57,60,64),76),(2.4,(53,57,60),72),(4.8,(48,55,64),79),(7.2,(55,59,62),74)]
+t=S('night')-.1;k=0
+while t<S('bye')-1.4:
+    if not(S('mayor')-.1<t<E('mayor')):
+        _,c,h=q[k%4]
+        for j,n in enumerate(c):add(mu,t+j*.3,piano(n),.15)
+        add(mu,t+1.2,piano(h),.13);add(mu,t+1.8,piano(h-2 if k%2 else h+3),.09)
+        for n in c:add(mu,t,pad(n-12,2.6),.035)
+    k+=1;t+=2.4
+for n in (48,55,60,64):add(mu,f,pad(n,2),.05)
+bounce(f+.2,S('omt4')-.15);bounce(S('got')-.1,S('omt5')-.2,1,120)
+for j,n in enumerate((60,64,67,72)):add(mu,E('omt5')+.35+j*.09,pizz(n),.3)
+add(mu,E('omt5')+.8,tuba(36,.35),.4)
+finish()

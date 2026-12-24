@@ -1,0 +1,251 @@
+[
+{
+"id": "rule",
+"who": "NARR",
+"text": "In this town, nobody is allowed to say goodbye.",
+"gap": 0.05
+},
+{
+"id": "omt1",
+"who": "TOWN",
+"text": "One more thing!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "bus",
+"who": "NARR",
+"text": "The bus driver has been waving since Tuesday.",
+"gap": 0.15
+},
+{
+"id": "dent",
+"who": "NARR",
+"text": "My dentist finished in 2019.",
+"gap": 0.12,
+"caption": "My dentist finished in 2019."
+},
+{
+"id": "dent2",
+"who": "NARR",
+"text": "I'm still in the chair.",
+"gap": 0.05
+},
+{
+"id": "call",
+"who": "NARR",
+"text": "And two grandmas have been on the same phone call for eleven years.",
+"gap": 0.15
+},
+{
+"id": "call2",
+"who": "NARR",
+"text": "They ran out of things to say in the first one.",
+"gap": 0.05
+},
+{
+"id": "so1",
+"who": "GRAN",
+"text": "So.",
+"gap": 0.45
+},
+{
+"id": "so2",
+"who": "GRANB",
+"text": "So.",
+"gap": 0.4
+},
+{
+"id": "sign",
+"who": "NARR",
+"text": "The last goodbye was twenty five years ago. We have a sign.",
+"gap": 0.35
+},
+{
+"id": "otis",
+"who": "NARR",
+"text": "I'm Otis. I'm 34. I got a job in another town, and it starts tomorrow.",
+"gap": 0.2
+},
+{
+"id": "sneak",
+"who": "NARR",
+"text": "First, I snuck out at three in the morning.",
+"gap": 0.2
+},
+{
+"id": "lawn",
+"who": "NARR",
+"text": "Everybody was already on my lawn.",
+"gap": 0.1
+},
+{
+"id": "omt2",
+"who": "TOWN",
+"text": "One more thing!",
+"gap": 0.1,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "tun",
+"who": "NARR",
+"text": "So I dug a tunnel.",
+"gap": 0.15
+},
+{
+"id": "line",
+"who": "NARR",
+"text": "There was a line.",
+"gap": 0.45
+},
+{
+"id": "fake",
+"who": "NARR",
+"text": "So I faked my own death. Beautiful funeral.",
+"gap": 0.35
+},
+{
+"id": "still",
+"who": "NARR",
+"text": "That was Monday. They're still doing speeches.",
+"gap": 0.15
+},
+{
+"id": "omt3",
+"who": "TOWN",
+"text": "One more thing!",
+"gap": 0.1,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "night",
+"who": "NARR",
+"text": "That night, there was only one other person at the bus stop.",
+"gap": 0.4
+},
+{
+"id": "gus",
+"who": "NARR",
+"text": "My grandpa Gus. Same bench, same suitcase, since I was nine.",
+"gap": 0.12
+},
+{
+"id": "ask",
+"who": "NARR",
+"text": "I asked him who said it. The last goodbye.",
+"gap": 0.25
+},
+{
+"id": "gma",
+"who": "GRANPA",
+"text": "Your grandma.",
+"gap": 0.5
+},
+{
+"id": "left",
+"who": "NARR",
+"text": "She said goodbye, got on the bus, and never came back.",
+"gap": 0.4
+},
+{
+"id": "mayor",
+"who": "NARR",
+"text": "The next morning, Grandpa ran for mayor.",
+"gap": 0.15
+},
+{
+"id": "figure",
+"who": "GRANPA",
+"text": "I figured, if nobody says it, nobody leaves.",
+"gap": 0.3
+},
+{
+"id": "chairs",
+"who": "NARR",
+"text": "I looked at all the empty chairs in this town.",
+"gap": 0.4
+},
+{
+"id": "told",
+"who": "NARR",
+"text": "They left anyway, Grandpa. They just didn't tell you.",
+"gap": 0.2
+},
+{
+"id": "open",
+"who": "NARR",
+"text": "He was quiet for a long time. Then he opened the suitcase.",
+"gap": 0.7
+},
+{
+"id": "two",
+"who": "NARR",
+"text": "Two tickets.",
+"gap": 0.5
+},
+{
+"id": "supp",
+"who": "NARR",
+"text": "He was supposed to go with her.",
+"gap": 0.45
+},
+{
+"id": "couldnt",
+"who": "NARR",
+"text": "He just couldn't say goodbye.",
+"gap": 0.25
+},
+{
+"id": "bye",
+"who": "GRANPA",
+"text": "Goodbye.",
+"gap": 1.1
+},
+{
+"id": "zero",
+"who": "NARR",
+"text": "The sign hit zero.",
+"gap": 0.6
+},
+{
+"id": "letgo",
+"who": "NARR",
+"text": "My dentist let go of my face.",
+"gap": 0.25
+},
+{
+"id": "hung",
+"who": "NARR",
+"text": "The grandmas finally hung up. And then one of them called back.",
+"gap": 0.12
+},
+{
+"id": "omt4",
+"who": "GRAN",
+"text": "One more thing.",
+"gap": 0.2,
+"shout": 1
+},
+{
+"id": "got",
+"who": "NARR",
+"text": "And me and Grandpa got on that bus.",
+"gap": 0.35
+},
+{
+"id": "four",
+"who": "NARR",
+"text": "That was four hours ago. We haven't moved.",
+"gap": 0.3
+},
+{
+"id": "omt5",
+"who": "DRIVER",
+"text": "One more thing!",
+"gap": 0.35,
+"shout": 1
+}
+]

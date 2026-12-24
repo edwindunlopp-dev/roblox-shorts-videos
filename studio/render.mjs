@@ -1,6 +1,6 @@
 import {chromium} from 'playwright-core';import esbuild from 'esbuild';import fs from 'fs';import {spawn} from 'child_process';
 const [,,ep,mode,...a]=process.argv;const tm=fs.readFileSync(ep+'/timing.json','utf8');
-const js=(await esbuild.build({entryPoints:[ep+'/scene.js'],bundle:true,write:false,format:'iife',minify:true})).outputFiles[0].text;
+const js=(await esbuild.build({entryPoints:[fs.existsSync(ep+'/town.js')?ep+'/town.js':ep+'/scene.js'],bundle:true,write:false,format:'iife',minify:true})).outputFiles[0].text;
 const fd='node_modules/@fontsource/luckiest-guy/files/';const ff=fs.readFileSync(fd+fs.readdirSync(fd).find(f=>/latin-400.*woff2$/.test(f)&&!/ext/.test(f))).toString('base64');
 const br=await chromium.launch({executablePath:process.env.CHROME||fs.readdirSync('/opt/pw-browsers').filter(d=>/^chromium-\d+$/.test(d)).map(d=>'/opt/pw-browsers/'+d+'/chrome-linux64/chrome')[0],args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox']});
 const p=await br.newPage();p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>m.type()==='error'&&console.log(m.text()));

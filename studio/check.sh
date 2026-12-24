@@ -9,4 +9,4 @@ from faster_whisper import WhisperModel
 import soundfile as sf
 a,_=sf.read('/tmp/x.wav',dtype='float32')
 for s in WhisperModel('small.en',compute_type='int8').transcribe(a)[0]: print(round(s.start,1),s.text)" 2>&1 | grep -v Warn
-ffmpeg -y -loglevel error -i $e/final.mp4 -vf "fps=1.3,scale=170:-1,tile=12x6" -frames:v 1 $e/f.jpg
+ffmpeg -y -loglevel error -i $e/final.mp4 -vf "fps=1.3,scale=140:-1,tile=14x9" -frames:v 1 $e/f.jpg

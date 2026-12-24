@@ -1,5 +1,7 @@
 # Roblox Shorts studio: how to make one episode
 
+> **START HERE: every new episode uses the "In this town..." format in `TOWN.md` (owner's decision, 2026-12-24).** Where this guide and TOWN.md disagree on story, look, length, captions, titles or build steps, TOWN.md wins. The Last Player series is finished: do not continue it. This guide still rules on the live check, slots, audience check, hosting, upload, log and TikTok.
+
 The owner approved the animated style of ep2, ep3 and ep4. He wants original Roblox stories with **complex plots**: competitions, heroes, rivals, twists, cliffhangers and multi-part series. He rejected a capybara lead: every cast is Roblox-style players with usernames.
 
 ## Pipeline (run inside `studio/`)

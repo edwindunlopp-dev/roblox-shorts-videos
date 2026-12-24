@@ -14,7 +14,7 @@ print(open_[0].isoformat())
 print('scheduled ahead:',sum(t>d.datetime.now(Z) for t in taken))
 last={}
 for e in log:
-    if e.get('series'):
+    if e.get('series') and e['series']!='The Last Player':  # dropped by the owner
         t=d.datetime.fromisoformat(e['publish_at'])
         if e['series'] not in last or t>last[e['series']][0]:last[e['series']]=(t,e['part'])
 for k,(t,p) in last.items():

@@ -10,5 +10,5 @@ due=sorted((e for e in log if d.datetime.fromisoformat(e['publish_at'])<=now and
 if not due:print('NOTHING DUE');sys.exit()
 e=due[0];u=e.get('video_url','')
 ok=u and subprocess.run(['curl','-sIL','-m','30','-o','/dev/null','-w','%{http_code}',u],capture_output=True,text=True).stdout=='200'
-cap=re.sub(r'\s*#\w+','',e['title']).strip()+' #roblox #robloxstory #animation #storytime'
+cap=re.sub(r'\s*#\w+','',e['title']).strip()+(' #inthistown #roblox #robloxstories #animation #storytime' if e['title'].lower().startswith('in this town') else ' #roblox #robloxstory #animation #storytime')
 print(json.dumps({'ep':e['ep'],'caption':cap,'video_url':u,'url_works':bool(ok),'more_waiting':len(due)-1},ensure_ascii=False))

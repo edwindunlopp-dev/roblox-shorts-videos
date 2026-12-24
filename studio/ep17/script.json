@@ -1,0 +1,282 @@
+[
+{
+"id": "rule",
+"who": "NORA",
+"text": "In this town, nobody is allowed to say you're wrong.",
+"gap": 0.05
+},
+{
+"id": "ce1",
+"who": "TOWN",
+"text": "Close enough!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "xmas",
+"who": "NORA",
+"text": "Somebody said Merry Christmas in July.",
+"gap": 0.15
+},
+{
+"id": "xmas2",
+"who": "NORA",
+"text": "So it was.",
+"gap": 0.25
+},
+{
+"id": "cow",
+"who": "NORA",
+"text": "Somebody called this a dog.",
+"gap": 0.4
+},
+{
+"id": "cow2",
+"who": "NORA",
+"text": "She made detective.",
+"gap": 0.35
+},
+{
+"id": "bank",
+"who": "NORA",
+"text": "And somebody called the bank a restaurant.",
+"gap": 0.35
+},
+{
+"id": "soup",
+"who": "NORA",
+"text": "The soup is okay.",
+"gap": 0.3
+},
+{
+"id": "nora",
+"who": "NORA",
+"text": "I'm Nora. I'm 34. On my first day here, the mayor called me Kevin.",
+"gap": 0.4
+},
+{
+"id": "kev1",
+"who": "MAYOR",
+"text": "Kevin!",
+"gap": 0.2,
+"shout": 1
+},
+{
+"id": "lic",
+"who": "NORA",
+"text": "It's on my mailbox. It's on my driver's license.",
+"gap": 0.3
+},
+{
+"id": "lic2",
+"who": "NORA",
+"text": "That's not even my photo.",
+"gap": 0.25
+},
+{
+"id": "tag",
+"who": "NORA",
+"text": "First, I wore a name tag.",
+"gap": 0.4
+},
+{
+"id": "tag2",
+"who": "NORA",
+"text": "They asked me to give Nora her shirt back.",
+"gap": 0.3
+},
+{
+"id": "ce2",
+"who": "TOWN",
+"text": "Close enough!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "mom",
+"who": "NORA",
+"text": "So I flew my mom in to tell them.",
+"gap": 0.25
+},
+{
+"id": "mom2",
+"who": "NORA",
+"text": "Now she's Kevin too.",
+"gap": 0.5
+},
+{
+"id": "court",
+"who": "NORA",
+"text": "So I took the whole town to court. And I won.",
+"gap": 0.35
+},
+{
+"id": "jud",
+"who": "JUDGE",
+"text": "Congratulations, Kevin.",
+"gap": 0.35
+},
+{
+"id": "ce3",
+"who": "TOWN",
+"text": "Close enough!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "night",
+"who": "NORA",
+"text": "That night, I went to tell the mayor myself.",
+"gap": 0.6
+},
+{
+"id": "plum",
+"who": "NORA",
+"text": "He was asleep. It was just the plumber, fixing the sink.",
+"gap": 0.25
+},
+{
+"id": "ask",
+"who": "NORA",
+"text": "I said, it doesn't look broken.",
+"gap": 0.35
+},
+{
+"id": "kb",
+"who": "KEV",
+"text": "It's not.",
+"gap": 0.45
+},
+{
+"id": "kt",
+"who": "KEV",
+"text": "He thinks I'm the plumber.",
+"gap": 0.55
+},
+{
+"id": "name",
+"who": "NORA",
+"text": "I asked him what his real name was.",
+"gap": 0.5
+},
+{
+"id": "kk",
+"who": "KEV",
+"text": "Kevin.",
+"gap": 0.9
+},
+{
+"id": "first",
+"who": "KEV",
+"text": "The first time my dad got it wrong, I corrected him.",
+"gap": 1.2
+},
+{
+"id": "scared",
+"who": "KEV",
+"text": "He looked so scared.",
+"gap": 0.4
+},
+{
+"id": "wrench",
+"who": "KEV",
+"text": "So I went out and bought a wrench.",
+"gap": 0.7
+},
+{
+"id": "all",
+"who": "NORA",
+"text": "The Christmas. The dog. The soup.",
+"gap": 0.7
+},
+{
+"id": "all2",
+"who": "NORA",
+"text": "That was all him.",
+"gap": 0.3
+},
+{
+"id": "all3",
+"who": "NORA",
+"text": "And a whole town that never once told him.",
+"gap": 0.35
+},
+{
+"id": "again",
+"who": "KEV",
+"text": "Then you moved in. And he got to say my name again.",
+"gap": 0.6
+},
+{
+"id": "din",
+"who": "NORA",
+"text": "So on Sunday, I went to dinner. As Kevin.",
+"gap": 1.0
+},
+{
+"id": "din2",
+"who": "NORA",
+"text": "And I brought the plumber.",
+"gap": 0.3
+},
+{
+"id": "rem",
+"who": "MAYOR",
+"text": "You know, you remind me of my son.",
+"gap": 0.8
+},
+{
+"id": "ce4",
+"who": "KEV",
+"text": "Close enough.",
+"gap": 1.6
+},
+{
+"id": "tree",
+"who": "NORA",
+"text": "So the tree stays up.",
+"gap": 1.8
+},
+{
+"id": "case",
+"who": "NORA",
+"text": "The dog solved a case.",
+"gap": 0.25
+},
+{
+"id": "mug",
+"who": "NORA",
+"text": "My mom got the mug.",
+"gap": 0.25
+},
+{
+"id": "morn",
+"who": "NORA",
+"text": "And this morning, the mayor looked right at me.",
+"gap": 0.35
+},
+{
+"id": "nora2",
+"who": "MAYOR",
+"text": "Good morning, Nora!",
+"gap": 0.3
+},
+{
+"id": "nob",
+"who": "NORA",
+"text": "Nobody corrected him.",
+"gap": 1.1
+},
+{
+"id": "ce5",
+"who": "TOWN",
+"text": "Close enough!",
+"gap": 0.35,
+"crowd": 1,
+"shout": 1,
+"tail": 1.3
+}
+]

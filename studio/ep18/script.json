@@ -1,0 +1,270 @@
+[
+{
+"id": "rule",
+"who": "MILES",
+"text": "In this town, nobody is allowed to turn thirty-five.",
+"gap": 0.05
+},
+{
+"id": "s1",
+"who": "TOWN",
+"text": "Thirty-four again!",
+"gap": 0.12,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "dad",
+"who": "MILES",
+"text": "My dad is thirty-four. My grandpa is thirty-four.",
+"gap": 0.15
+},
+{
+"id": "twin",
+"who": "MILES",
+"text": "They're twins now.",
+"gap": 0.25
+},
+{
+"id": "baby",
+"who": "MILES",
+"text": "The baby next door is thirty-four.",
+"gap": 0.3
+},
+{
+"id": "mort",
+"who": "MILES",
+"text": "She has a mortgage.",
+"gap": 0.25
+},
+{
+"id": "dino",
+"who": "MILES",
+"text": "The dinosaur at the museum is thirty-four.",
+"gap": 0.3
+},
+{
+"id": "dino2",
+"who": "MILES",
+"text": "He's had a hard life.",
+"gap": 0.35
+},
+{
+"id": "theo",
+"who": "MILES",
+"text": "I'm Miles. I'm thirty-four. And tomorrow is my birthday.",
+"gap": 0.4
+},
+{
+"id": "shop",
+"who": "MILES",
+"text": "First, I went to buy candles. They only sell threes and fours.",
+"gap": 0.25
+},
+{
+"id": "soap",
+"who": "MILES",
+"text": "So I carved a five out of soap.",
+"gap": 0.25
+},
+{
+"id": "ate",
+"who": "MILES",
+"text": "The mayor ate it.",
+"gap": 0.4
+},
+{
+"id": "s2",
+"who": "TOWN",
+"text": "Thirty-four again!",
+"gap": 0.45,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "hall",
+"who": "MILES",
+"text": "So I took my birth certificate to city hall.",
+"gap": 0.3
+},
+{
+"id": "new",
+"who": "MILES",
+"text": "They printed me a new one.",
+"gap": 0.25
+},
+{
+"id": "boy",
+"who": "CLERK",
+"text": "Congratulations! It's a boy!",
+"gap": 0.4
+},
+{
+"id": "wood",
+"who": "MILES",
+"text": "So I hid in the woods. Just me and one cupcake.",
+"gap": 0.45
+},
+{
+"id": "wish",
+"who": "MILES",
+"text": "At midnight, I closed my eyes and made a wish.",
+"gap": 0.3
+},
+{
+"id": "s3",
+"who": "TOWN",
+"text": "Thirty-four again!",
+"gap": 0.55,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "night",
+"who": "MILES",
+"text": "Walking home, only one light was on. The candle shop.",
+"gap": 0.8
+},
+{
+"id": "ask",
+"who": "MILES",
+"text": "I asked Winnie why she never makes a five.",
+"gap": 0.25
+},
+{
+"id": "sam",
+"who": "WINNIE",
+"text": "My big brother, Sam.",
+"gap": 0.6
+},
+{
+"id": "yrs",
+"who": "WINNIE",
+"text": "He was always three years older than me.",
+"gap": 0.4
+},
+{
+"id": "sick",
+"who": "MILES",
+"text": "One winter, he got sick. He was thirty-four.",
+"gap": 0.5
+},
+{
+"id": "then",
+"who": "WINNIE",
+"text": "Three years later, so was I.",
+"gap": 0.6
+},
+{
+"id": "older",
+"who": "WINNIE",
+"text": "And I thought, tomorrow I'll be older than my big brother.",
+"gap": 0.5
+},
+{
+"id": "said",
+"who": "WINNIE",
+"text": "So I said, thirty-four again.",
+"gap": 0.7
+},
+{
+"id": "box",
+"who": "MILES",
+"text": "Then she took a little box out from under the counter.",
+"gap": 1.0
+},
+{
+"id": "five",
+"who": "MILES",
+"text": "One five.",
+"gap": 0.6
+},
+{
+"id": "his",
+"who": "WINNIE",
+"text": "He made it for his next birthday.",
+"gap": 0.6
+},
+{
+"id": "cup",
+"who": "MILES",
+"text": "She put it on my cupcake.",
+"gap": 0.9
+},
+{
+"id": "go",
+"who": "WINNIE",
+"text": "Go on. One of us should be thirty-five.",
+"gap": 0.4
+},
+{
+"id": "how",
+"who": "MILES",
+"text": "I asked how old she really was.",
+"gap": 1.9
+},
+{
+"id": "w81",
+"who": "WINNIE",
+"text": "Eighty-one.",
+"gap": 0.9,
+"sp": 0.9
+},
+{
+"id": "gp",
+"who": "MILES",
+"text": "By morning, my grandpa was eighty. He finally sat down.",
+"gap": 1.3
+},
+{
+"id": "bab2",
+"who": "MILES",
+"text": "The baby turned one. She lost the house.",
+"gap": 0.3
+},
+{
+"id": "din2",
+"who": "MILES",
+"text": "The dinosaur needs sixty-six million candles.",
+"gap": 0.3
+},
+{
+"id": "lit",
+"who": "MILES",
+"text": "We're still lighting them.",
+"gap": 0.2
+},
+{
+"id": "sam2",
+"who": "MILES",
+"text": "And Sam is still thirty-four.",
+"gap": 0.5
+},
+{
+"id": "lil",
+"who": "MILES",
+"text": "Winnie calls him her little brother now.",
+"gap": 0.35
+},
+{
+"id": "me",
+"who": "MILES",
+"text": "And me? I'm finally thirty-five. My back went out right away.",
+"gap": 0.8
+},
+{
+"id": "back",
+"who": "MILES",
+"text": "I'd like to be...",
+"gap": 0.4
+},
+{
+"id": "s5",
+"who": "TOWN",
+"text": "Thirty-four again!",
+"gap": 0.12,
+"shout": 1,
+"crowd": 1,
+"tail": 1.3
+}
+]

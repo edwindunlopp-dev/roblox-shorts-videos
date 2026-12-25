@@ -1,0 +1,282 @@
+[
+{
+"id": "rule",
+"who": "WES",
+"text": "In this town, nobody is allowed to go first.",
+"gap": 0.05
+},
+{
+"id": "s1",
+"who": "TOWN",
+"text": "After you!",
+"gap": 0.12,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "car",
+"who": "WES",
+"text": "Four cars got to this stop sign at the same time.",
+"gap": 0.2
+},
+{
+"id": "car2",
+"who": "WES",
+"text": "The baby in the back seat has a license now.",
+"gap": 0.35
+},
+{
+"id": "pool",
+"who": "WES",
+"text": "The pool opened in June.",
+"gap": 0.35
+},
+{
+"id": "pool2",
+"who": "WES",
+"text": "Any day now.",
+"gap": 0.6
+},
+{
+"id": "st",
+"who": "WES",
+"text": "We don't even have a First Street.",
+"gap": 0.4
+},
+{
+"id": "wes",
+"who": "WES",
+"text": "I'm Wes. I'm 34. I've been first exactly once.",
+"gap": 0.35
+},
+{
+"id": "wes2",
+"who": "WES",
+"text": "I don't talk about it.",
+"gap": 0.25
+},
+{
+"id": "ros",
+"who": "WES",
+"text": "And I'm in love with Rosa, from the hardware store.",
+"gap": 0.4
+},
+{
+"id": "ros2",
+"who": "WES",
+"text": "Somebody has to say it first.",
+"gap": 0.3
+},
+{
+"id": "let",
+"who": "WES",
+"text": "So I wrote her a letter.",
+"gap": 0.3
+},
+{
+"id": "let2",
+"who": "WES",
+"text": "It came right back. It was first class.",
+"gap": 0.5
+},
+{
+"id": "s2",
+"who": "TOWN",
+"text": "After you!",
+"gap": 0.2,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "dan",
+"who": "WES",
+"text": "So I took her to the town dance.",
+"gap": 0.3
+},
+{
+"id": "dan2",
+"who": "WES",
+"text": "It was lovely. Nobody danced.",
+"gap": 0.4
+},
+{
+"id": "cnt",
+"who": "WES",
+"text": "So I said, on three, we both say it. Ready? One.",
+"gap": 0.4
+},
+{
+"id": "cop",
+"who": "COP",
+"text": "Sir. You can't start with one.",
+"gap": 0.55
+},
+{
+"id": "two",
+"who": "WES",
+"text": "Two. Three.",
+"gap": 0.7
+},
+{
+"id": "pair",
+"who": "PAIR",
+"text": "After you.",
+"gap": 0.35,
+"shout": 1
+},
+{
+"id": "night",
+"who": "WES",
+"text": "That night, Rosa was sweeping the dance floor. It was spotless.",
+"gap": 1.0
+},
+{
+"id": "ask",
+"who": "WES",
+"text": "I asked her why we even have this rule.",
+"gap": 0.35
+},
+{
+"id": "r1",
+"who": "ROSA",
+"text": "When I was nine, nobody would dance.",
+"gap": 0.6
+},
+{
+"id": "r2",
+"who": "ROSA",
+"text": "So I went first.",
+"gap": 0.35
+},
+{
+"id": "r3",
+"who": "ROSA",
+"text": "And somebody laughed.",
+"gap": 1.1
+},
+{
+"id": "r4",
+"who": "ROSA",
+"text": "And then everybody laughed.",
+"gap": 0.45
+},
+{
+"id": "dad",
+"who": "WES",
+"text": "Her dad was the mayor. By morning, we had a rule.",
+"gap": 0.6
+},
+{
+"id": "r5",
+"who": "ROSA",
+"text": "I never found out who laughed first.",
+"gap": 0.7
+},
+{
+"id": "n9",
+"who": "WES",
+"text": "I was nine, too.",
+"gap": 1.7
+},
+{
+"id": "once",
+"who": "WES",
+"text": "I told you. I was first once.",
+"gap": 0.8
+},
+{
+"id": "told",
+"who": "WES",
+"text": "So I told her.",
+"gap": 1.3
+},
+{
+"id": "look",
+"who": "WES",
+"text": "She looked at me for a long time. Then she turned on the music.",
+"gap": 0.9
+},
+{
+"id": "ay",
+"who": "ROSA",
+"text": "After you.",
+"gap": 1.0,
+"shout": 1
+},
+{
+"id": "dnc",
+"who": "WES",
+"text": "So I danced. Alone. In front of everybody.",
+"gap": 1.0
+},
+{
+"id": "dnc2",
+"who": "WES",
+"text": "It was the worst thing this town has ever seen.",
+"gap": 0.25
+},
+{
+"id": "nob",
+"who": "WES",
+"text": "Nobody laughed.",
+"gap": 0.6
+},
+{
+"id": "some",
+"who": "WES",
+"text": "And then somebody did.",
+"gap": 1.2
+},
+{
+"id": "she",
+"who": "WES",
+"text": "She went first.",
+"gap": 1.5
+},
+{
+"id": "go",
+"who": "WES",
+"text": "By morning, the four cars finally went.",
+"gap": 2.4
+},
+{
+"id": "go2",
+"who": "WES",
+"text": "All four.",
+"gap": 0.3
+},
+{
+"id": "fst",
+"who": "WES",
+"text": "We named it First Street.",
+"gap": 0.9
+},
+{
+"id": "fin",
+"who": "WES",
+"text": "And at the pool, I finally said it.",
+"gap": 0.45
+},
+{
+"id": "ily",
+"who": "WES",
+"text": "I love you.",
+"gap": 0.4
+},
+{
+"id": "we",
+"who": "TOWN",
+"text": "We love you too!",
+"gap": 0.7,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "end",
+"who": "ROSA",
+"text": "After you.",
+"gap": 0.9,
+"shout": 1,
+"tail": 2.0
+}
+]

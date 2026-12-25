@@ -1,0 +1,250 @@
+[
+{
+"id": "rule",
+"who": "MAG",
+"text": "In this town, nobody is allowed to tell you bad news.",
+"gap": 0.05
+},
+{
+"id": "gn1",
+"who": "TOWN",
+"text": "Good news!",
+"gap": 0.12,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "tree",
+"who": "MAG",
+"text": "A tree fell on my neighbor's house.",
+"gap": 0.15
+},
+{
+"id": "tree2",
+"who": "FIRE",
+"text": "Good news! You've got a tree house!",
+"gap": 0.15,
+"shout": 1
+},
+{
+"id": "plane",
+"who": "MAG",
+"text": "Last week, the side of our airplane fell off.",
+"gap": 0.2
+},
+{
+"id": "plane2",
+"who": "PILOT",
+"text": "Good news! Everybody gets a window seat!",
+"gap": 0.15,
+"shout": 1
+},
+{
+"id": "doc",
+"who": "MAG",
+"text": "My doctor won't say what's wrong. He just gives you a balloon.",
+"gap": 0.2
+},
+{
+"id": "doc2",
+"who": "MAG",
+"text": "Frank has thirty.",
+"gap": 0.3
+},
+{
+"id": "mag",
+"who": "MAG",
+"text": "I'm Maggie. I'm 34. I run the newspaper. It's one page.",
+"gap": 0.7
+},
+{
+"id": "dog",
+"who": "MAG",
+"text": "When I was nine, my dog Biscuit got old. And one morning, he was gone.",
+"gap": 0.3
+},
+{
+"id": "farm",
+"who": "TOWN",
+"text": "Good news! He lives on a farm now!",
+"gap": 0.25,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "card",
+"who": "MAG",
+"text": "Every birthday, he sends me a card.",
+"gap": 0.2
+},
+{
+"id": "know",
+"who": "MAG",
+"text": "I'm 34. I know what the farm means.",
+"gap": 0.5
+},
+{
+"id": "say",
+"who": "MAG",
+"text": "I just want somebody to say it.",
+"gap": 0.2
+},
+{
+"id": "vet",
+"who": "MAG",
+"text": "So I asked the vet.",
+"gap": 0.3
+},
+{
+"id": "vet2",
+"who": "MAG",
+"text": "She gave me a balloon.",
+"gap": 0.35
+},
+{
+"id": "det",
+"who": "MAG",
+"text": "I hired a detective. He came back crying, with an envelope.",
+"gap": 0.35
+},
+{
+"id": "det2",
+"who": "DET",
+"text": "Good news! I'm retired!",
+"gap": 0.2,
+"shout": 1
+},
+{
+"id": "prin",
+"who": "MAG",
+"text": "So I printed it myself. Front page.",
+"gap": 0.25
+},
+{
+"id": "fix",
+"who": "MAG",
+"text": "By morning, the town had fixed every copy.",
+"gap": 0.3
+},
+{
+"id": "env",
+"who": "MAG",
+"text": "That night, I finally opened the envelope. It was an address.",
+"gap": 1.1
+},
+{
+"id": "real",
+"who": "MAG",
+"text": "It was a farm. A real one.",
+"gap": 0.5
+},
+{
+"id": "worst",
+"who": "MAG",
+"text": "The worst farm I've ever seen.",
+"gap": 0.35
+},
+{
+"id": "dad",
+"who": "MAG",
+"text": "And there was my dad. My dad's an accountant.",
+"gap": 0.45
+},
+{
+"id": "d1",
+"who": "POP",
+"text": "I told you he lived on a farm.",
+"gap": 0.6
+},
+{
+"id": "d2",
+"who": "POP",
+"text": "And you stopped crying.",
+"gap": 0.45
+},
+{
+"id": "d3",
+"who": "POP",
+"text": "So I had to go buy one.",
+"gap": 0.6
+},
+{
+"id": "yrs",
+"who": "MAG",
+"text": "For twenty five years. He's afraid of cows.",
+"gap": 0.7
+},
+{
+"id": "grow",
+"who": "MAG",
+"text": "Only one thing ever grew there. He planted it the first day.",
+"gap": 0.5
+},
+{
+"id": "d4",
+"who": "POP",
+"text": "Maggie. I have bad news.",
+"gap": 2.6
+},
+{
+"id": "d5",
+"who": "POP",
+"text": "He died, kiddo. He was asleep. I was holding him.",
+"gap": 0.7
+},
+{
+"id": "ik",
+"who": "MAG",
+"text": "I know, Dad.",
+"gap": 0.7
+},
+{
+"id": "wait",
+"who": "MAG",
+"text": "It was the worst news of my life. I'd waited twenty five years to hear it.",
+"gap": 0.5
+},
+{
+"id": "two",
+"who": "MAG",
+"text": "The next morning, the paper had two pages.",
+"gap": 0.7
+},
+{
+"id": "p1",
+"who": "MAG",
+"text": "My neighbor found out about the tree.",
+"gap": 0.2
+},
+{
+"id": "p2",
+"who": "MAG",
+"text": "The pilot told everyone about the wall. They'd noticed.",
+"gap": 0.2
+},
+{
+"id": "p3",
+"who": "MAG",
+"text": "And Frank asked about the balloons. It's cholesterol.",
+"gap": 0.2
+},
+{
+"id": "gold",
+"who": "MAG",
+"text": "Then I asked Dad about my goldfish. The one who moved to the ocean.",
+"gap": 0.35
+},
+{
+"id": "last",
+"who": "POP",
+"text": "Good news.",
+"gap": 0.7
+},
+{
+"id": "boat",
+"who": "POP",
+"text": "I own a boat.",
+"gap": 0.75,
+"tail": 2.0
+}
+]

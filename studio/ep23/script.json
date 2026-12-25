@@ -1,0 +1,300 @@
+[
+{
+"id": "rule",
+"who": "GWEN",
+"text": "In this town, nobody is allowed to look up.",
+"gap": 0.05
+},
+{
+"id": "n1",
+"who": "TOWN",
+"text": "Nothing up there!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "sign",
+"who": "GWEN",
+"text": "There's a big sign about it.",
+"gap": 0.2
+},
+{
+"id": "sign2",
+"who": "GWEN",
+"text": "Nobody's red it.",
+"gap": 0.3,
+"caption": "Nobody's read it."
+},
+{
+"id": "zoo",
+"who": "GWEN",
+"text": "Our zoo has a giraffe. We call him Legs.",
+"gap": 0.3
+},
+{
+"id": "zoo2",
+"who": "GWEN",
+"text": "As far as we know, that's all of him.",
+"gap": 0.15
+},
+{
+"id": "gym",
+"who": "GWEN",
+"text": "Our basketball team is zero and four hundred.",
+"gap": 0.25
+},
+{
+"id": "gym2",
+"who": "GWEN",
+"text": "They can't find the hoop.",
+"gap": 0.15
+},
+{
+"id": "bal",
+"who": "GWEN",
+"text": "And in 2011, my neighbor went up in a hot air balloon.",
+"gap": 0.25
+},
+{
+"id": "bal2",
+"who": "GWEN",
+"text": "Sometimes we hear yelling.",
+"gap": 0.3
+},
+{
+"id": "me",
+"who": "GWEN",
+"text": "I'm Gwen. I'm 34. I do the weather.",
+"gap": 0.6
+},
+{
+"id": "me2",
+"who": "GWEN",
+"text": "I'm mostly guessing.",
+"gap": 0.3
+},
+{
+"id": "want",
+"who": "GWEN",
+"text": "I just want to see one cloud.",
+"gap": 0.3
+},
+{
+"id": "pud",
+"who": "GWEN",
+"text": "First, I tried a puddle.",
+"gap": 0.3
+},
+{
+"id": "pud2",
+"who": "GWEN",
+"text": "Somebody threw a towel on it.",
+"gap": 0.5
+},
+{
+"id": "n2",
+"who": "TOWN",
+"text": "Nothing up there!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "lie",
+"who": "GWEN",
+"text": "So I lay down. Technically, that's looking straight ahead.",
+"gap": 0.3
+},
+{
+"id": "lie2",
+"who": "GWEN",
+"text": "They built a ceiling.",
+"gap": 0.4
+},
+{
+"id": "lie3",
+"who": "GWEN",
+"text": "I pay rent there now.",
+"gap": 0.4
+},
+{
+"id": "lad",
+"who": "GWEN",
+"text": "So I built a ladder, all the way up into a cloud.",
+"gap": 0.35
+},
+{
+"id": "lad2",
+"who": "GWEN",
+"text": "From the inside, it's just fog.",
+"gap": 0.35
+},
+{
+"id": "n3",
+"who": "TOWN",
+"text": "Nothing up there!",
+"gap": 0.25,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "me3",
+"who": "GWEN",
+"text": "I was up there.",
+"gap": 0.55
+},
+{
+"id": "night",
+"who": "GWEN",
+"text": "That night, there was one light on, under the old water tower.",
+"gap": 0.7
+},
+{
+"id": "len",
+"who": "GWEN",
+"text": "Len. He paints the signs. He made the rule.",
+"gap": 0.2
+},
+{
+"id": "ask",
+"who": "GWEN",
+"text": "I asked him what's really up there.",
+"gap": 0.3
+},
+{
+"id": "l1",
+"who": "LEN",
+"text": "A question.",
+"gap": 0.6
+},
+{
+"id": "l2",
+"who": "GWEN",
+"text": "Forty years ago, he climbed up with a bucket of paint,",
+"gap": 0.5
+},
+{
+"id": "l3",
+"who": "GWEN",
+"text": "and asked it in letters ten feet tall.",
+"gap": 0.1
+},
+{
+"id": "l4",
+"who": "LEN",
+"text": "Then I got scared of the answer.",
+"gap": 0.4
+},
+{
+"id": "l5",
+"who": "LEN",
+"text": "So I told everybody, nothing up there.",
+"gap": 0.4
+},
+{
+"id": "ask2",
+"who": "GWEN",
+"text": "So what did she say?",
+"gap": 0.5
+},
+{
+"id": "l6",
+"who": "LEN",
+"text": "I don't know. I never looked.",
+"gap": 0.6
+},
+{
+"id": "l7",
+"who": "LEN",
+"text": "If I don't look, it isn't a no.",
+"gap": 0.5
+},
+{
+"id": "up",
+"who": "GWEN",
+"text": "So I looked up.",
+"gap": 0.8
+},
+{
+"id": "yes",
+"who": "GWEN",
+"text": "She said yes.",
+"gap": 2.6
+},
+{
+"id": "yes2",
+"who": "GWEN",
+"text": "She said it forty times. Once a year.",
+"gap": 0.9
+},
+{
+"id": "bkt",
+"who": "GWEN",
+"text": "Behind us, somebody put down a bucket.",
+"gap": 0.6
+},
+{
+"id": "l8",
+"who": "LEN",
+"text": "Fay. You never told me.",
+"gap": 0.7
+},
+{
+"id": "f1",
+"who": "FAY",
+"text": "I told you in letters ten feet tall.",
+"gap": 0.5
+},
+{
+"id": "f2",
+"who": "FAY",
+"text": "Look up, Len.",
+"gap": 0.5
+},
+{
+"id": "new",
+"who": "GWEN",
+"text": "In the morning, he painted a new sign.",
+"gap": 2.4
+},
+{
+"id": "p1",
+"who": "GWEN",
+"text": "It turns out Legs has a face. He's gorgeous.",
+"gap": 0.35
+},
+{
+"id": "p2",
+"who": "GWEN",
+"text": "The team found the hoop. They'd like it lower.",
+"gap": 0.25
+},
+{
+"id": "p3",
+"who": "GWEN",
+"text": "And at the wedding, Fay said yes. That's forty one.",
+"gap": 0.3
+},
+{
+"id": "p4",
+"who": "GWEN",
+"text": "So here's the weather. One cloud. It's perfect.",
+"gap": 0.35
+},
+{
+"id": "n5",
+"who": "TOWN",
+"text": "Nothing else up there!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "b1",
+"who": "BALL",
+"text": "Hi. Did anybody water my plants?",
+"gap": 1.3,
+"tail": 1.6
+}
+]

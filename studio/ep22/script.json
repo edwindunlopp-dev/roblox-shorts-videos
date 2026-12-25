@@ -1,0 +1,270 @@
+[
+{
+"id": "rule",
+"who": "TESS",
+"text": "In this town, nobody is allowed to throw anything away.",
+"gap": 0.05
+},
+{
+"id": "y1",
+"who": "TOWN",
+"text": "You might need that!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "piz",
+"who": "TESS",
+"text": "My neighbor kept every pizza box.",
+"gap": 0.2
+},
+{
+"id": "piz2",
+"who": "TESS",
+"text": "He's renting out the second floor.",
+"gap": 0.12
+},
+{
+"id": "bread",
+"who": "TESS",
+"text": "The bakery still has a loaf of bread from 1987.",
+"gap": 0.2
+},
+{
+"id": "bread2",
+"who": "TESS",
+"text": "It's holding up the roof.",
+"gap": 0.15
+},
+{
+"id": "tree",
+"who": "TESS",
+"text": "And my uncle kept all his Christmas trees.",
+"gap": 0.2
+},
+{
+"id": "tree2",
+"who": "TESS",
+"text": "We haven't seen him since 2009.",
+"gap": 0.15
+},
+{
+"id": "tess",
+"who": "TESS",
+"text": "I'm Tess. I'm 34. I'm the garbage man.",
+"gap": 0.4
+},
+{
+"id": "tess2",
+"who": "TESS",
+"text": "It's mostly sitting.",
+"gap": 0.25
+},
+{
+"id": "tape",
+"who": "TESS",
+"text": "I just want to throw out one thing.",
+"gap": 0.3
+},
+{
+"id": "tape2",
+"who": "TESS",
+"text": "This old tape I found under the seat of my truck.",
+"gap": 0.12
+},
+{
+"id": "bin",
+"who": "TESS",
+"text": "So I put it in a trash can.",
+"gap": 0.25
+},
+{
+"id": "bin2",
+"who": "TESS",
+"text": "They gave it back with a bow on it.",
+"gap": 0.35
+},
+{
+"id": "y2",
+"who": "TOWN",
+"text": "You might need that!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "mail",
+"who": "TESS",
+"text": "So I mailed it to Norway.",
+"gap": 0.25
+},
+{
+"id": "mail2",
+"who": "TESS",
+"text": "Norway sent it back. In a sweater.",
+"gap": 0.4
+},
+{
+"id": "volc",
+"who": "TESS",
+"text": "So I climbed a volcano.",
+"gap": 0.35
+},
+{
+"id": "volc2",
+"who": "TESS",
+"text": "The volcano gave it back.",
+"gap": 0.95
+},
+{
+"id": "y3",
+"who": "TOWN",
+"text": "You might need that!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "night",
+"who": "TESS",
+"text": "That night, I drove out to the old dump.",
+"gap": 0.45
+},
+{
+"id": "edie",
+"who": "TESS",
+"text": "Somebody was already digging. Edie. She wrote the rule.",
+"gap": 0.2
+},
+{
+"id": "ask",
+"who": "TESS",
+"text": "I asked her what she was looking for.",
+"gap": 0.25
+},
+{
+"id": "e1",
+"who": "EDIE",
+"text": "Something I threw out.",
+"gap": 0.4
+},
+{
+"id": "e2",
+"who": "EDIE",
+"text": "Thirty years ago.",
+"gap": 0.45
+},
+{
+"id": "hank",
+"who": "TESS",
+"text": "When her husband Hank died, she cleaned out the house in one day.",
+"gap": 0.4
+},
+{
+"id": "e3",
+"who": "EDIE",
+"text": "Even the answering machine.",
+"gap": 0.35
+},
+{
+"id": "e4",
+"who": "EDIE",
+"text": "It still had his voice on it.",
+"gap": 0.45
+},
+{
+"id": "so",
+"who": "TESS",
+"text": "So she made a rule. Nobody throws anything out, until she finds it.",
+"gap": 0.45
+},
+{
+"id": "turn",
+"who": "TESS",
+"text": "I took out my tape. I had never turned it over.",
+"gap": 0.5
+},
+{
+"id": "hand",
+"who": "TESS",
+"text": "That was my dad's handwriting.",
+"gap": 1.3
+},
+{
+"id": "dad",
+"who": "TESS",
+"text": "He drove the truck before me. He saved it for her, and then he lost it under the seat.",
+"gap": 0.35
+},
+{
+"id": "play",
+"who": "TESS",
+"text": "The truck still had a tape player.",
+"gap": 0.45
+},
+{
+"id": "h1",
+"who": "HANK",
+"text": "Edie, it's me. I'm at the store. Do we need anything?",
+"gap": 1.1
+},
+{
+"id": "e5",
+"who": "EDIE",
+"text": "No, honey. I've got everything.",
+"gap": 1.7
+},
+{
+"id": "sign",
+"who": "TESS",
+"text": "In the morning, she changed the sign.",
+"gap": 1.2
+},
+{
+"id": "p1",
+"who": "TESS",
+"text": "My neighbor recycled the second floor. His tenant was in the shower.",
+"gap": 0.25
+},
+{
+"id": "p2",
+"who": "TESS",
+"text": "My uncle came out. He asked if we'd opened presents yet.",
+"gap": 0.2
+},
+{
+"id": "p3",
+"who": "TESS",
+"text": "And the bakery finally threw out the bread.",
+"gap": 0.2
+},
+{
+"id": "y4",
+"who": "BAKER",
+"text": "We might have needed that.",
+"gap": 1.15,
+"shout": 1
+},
+{
+"id": "work",
+"who": "TESS",
+"text": "I had my first real day at work. I only kept one thing.",
+"gap": 0.4
+},
+{
+"id": "truck",
+"who": "TESS",
+"text": "And then somebody threw out my truck.",
+"gap": 0.6
+},
+{
+"id": "y5",
+"who": "TOWN",
+"text": "Did you need that?",
+"gap": 0.35,
+"crowd": 1,
+"shout": 1,
+"tail": 1.5
+}
+]

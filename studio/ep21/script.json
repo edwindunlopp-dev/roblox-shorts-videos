@@ -1,0 +1,379 @@
+[
+ {
+  "id": "rule",
+  "who": "GIL",
+  "text": "In this town, nobody is allowed to be alone.",
+  "gap": 0.05,
+  "sp": 1.16
+ },
+ {
+  "id": "ro1",
+  "who": "TOWN",
+  "text": "Room for one more!",
+  "gap": 0.12,
+  "crowd": 1,
+  "shout": 1,
+  "pre": 2600,
+  "sp": 0.95
+ },
+ {
+  "id": "shw",
+  "who": "GIL",
+  "text": "My shower seats twelve.",
+  "gap": 0.15,
+  "sp": 1.16
+ },
+ {
+  "id": "dia",
+  "who": "GIL",
+  "text": "My diary has a book club.",
+  "gap": 0.3,
+  "sp": 1.16
+ },
+ {
+  "id": "bike",
+  "who": "GIL",
+  "text": "And when one guy stole a bike, we all went to jail.",
+  "gap": 0.3,
+  "sp": 1.16
+ },
+ {
+  "id": "split",
+  "who": "GIL",
+  "text": "He got a year. We split it.",
+  "gap": 0.25,
+  "sp": 1.16
+ },
+ {
+  "id": "tues",
+  "who": "GIL",
+  "text": "We were out by Tuesday.",
+  "gap": 0.25,
+  "sp": 1.16
+ },
+ {
+  "id": "pho",
+  "who": "GIL",
+  "text": "Once a year, we take a picture. The whole town is in it.",
+  "gap": 0.35,
+  "sp": 1.16
+ },
+ {
+  "id": "gap",
+  "who": "GIL",
+  "text": "There's always a gap in the middle. Nobody knows why.",
+  "gap": 0.2,
+  "sp": 1.16
+ },
+ {
+  "id": "gil",
+  "who": "GIL",
+  "text": "I'm Gil. I'm 34. I play solo trumpet.",
+  "gap": 0.35,
+  "sp": 1.16
+ },
+ {
+  "id": "nine",
+  "who": "GIL",
+  "text": "There are nine of us.",
+  "gap": 0.4,
+  "sp": 1.16
+ },
+ {
+  "id": "want",
+  "who": "GIL",
+  "text": "I just want one minute alone.",
+  "gap": 0.35,
+  "sp": 1.16
+ },
+ {
+  "id": "tent",
+  "who": "GIL",
+  "text": "First, I bought a one-man tent.",
+  "gap": 0.35,
+  "sp": 1.16
+ },
+ {
+  "id": "forty",
+  "who": "GIL",
+  "text": "It sleeps forty.",
+  "gap": 0.45,
+  "sp": 1.16
+ },
+ {
+  "id": "ro2",
+  "who": "TOWN",
+  "text": "Room for one more!",
+  "gap": 0.12,
+  "crowd": 1,
+  "shout": 1,
+  "pre": 2600,
+  "sp": 0.95
+ },
+ {
+  "id": "isl",
+  "who": "GIL",
+  "text": "So I rowed to a desert island.",
+  "gap": 0.25,
+  "sp": 1.16
+ },
+ {
+  "id": "isl2",
+  "who": "GIL",
+  "text": "It held most of us.",
+  "gap": 0.6,
+  "sp": 1.16
+ },
+ {
+  "id": "moon",
+  "who": "GIL",
+  "text": "So I went to the moon.",
+  "gap": 0.35,
+  "sp": 1.16
+ },
+ {
+  "id": "nin",
+  "who": "GIL",
+  "text": "I got nine seconds.",
+  "gap": 1.7,
+  "sp": 1.16
+ },
+ {
+  "id": "ro3",
+  "who": "TOWN",
+  "text": "Room for one more!",
+  "gap": 0.55,
+  "crowd": 1,
+  "shout": 1,
+  "pre": 2600,
+  "sp": 0.95
+ },
+ {
+  "id": "night",
+  "who": "GIL",
+  "text": "That night, there was one person in the window of the photo shop.",
+  "gap": 0.6,
+  "sp": 1.16
+ },
+ {
+  "id": "one",
+  "who": "GIL",
+  "text": "Just one.",
+  "gap": 0.2,
+  "sp": 1.16
+ },
+ {
+  "id": "ask",
+  "who": "GIL",
+  "text": "I said, Opal, who's here with you?",
+  "gap": 0.35,
+  "sp": 1.16
+ },
+ {
+  "id": "op1",
+  "who": "OPAL",
+  "text": "Oh, I'm fine, dear. I'm behind the camera.",
+  "gap": 0.6
+ },
+ {
+  "id": "wall",
+  "who": "GIL",
+  "text": "She had every picture on the wall. Forty years of them.",
+  "gap": 0.4,
+  "sp": 1.16
+ },
+ {
+  "id": "new",
+  "who": "OPAL",
+  "text": "The first year, I was new. I didn't know a soul.",
+  "gap": 0.4
+ },
+ {
+  "id": "btn",
+  "who": "OPAL",
+  "text": "I set the timer, and I stepped out of the way.",
+  "gap": 0.3
+ },
+ {
+  "id": "yell",
+  "who": "OPAL",
+  "text": "And they all yelled.",
+  "gap": 0.3
+ },
+ {
+  "id": "ro4",
+  "who": "TOWN",
+  "text": "Room for one more!",
+  "gap": 0.2,
+  "crowd": 1,
+  "shout": 1,
+  "echo": 1,
+  "pre": 2600,
+  "sp": 0.95
+ },
+ {
+  "id": "run",
+  "who": "GIL",
+  "text": "So every year, she pushed the button and ran.",
+  "gap": 0.5,
+  "sp": 1.16
+ },
+ {
+  "id": "ten",
+  "who": "GIL",
+  "text": "She had ten seconds.",
+  "gap": 0.2,
+  "sp": 1.16
+ },
+ {
+  "id": "made",
+  "who": "GIL",
+  "text": "This year, she made it.",
+  "gap": 0.4,
+  "sp": 1.16
+ },
+ {
+  "id": "alm",
+  "who": "GIL",
+  "text": "This year, almost.",
+  "gap": 0.35,
+  "sp": 1.16
+ },
+ {
+  "id": "shoe",
+  "who": "GIL",
+  "text": "That's her shoe.",
+  "gap": 0.35,
+  "sp": 1.16
+ },
+ {
+  "id": "op2",
+  "who": "OPAL",
+  "text": "The timer's still ten seconds. I'm not.",
+  "gap": 0.55
+ },
+ {
+  "id": "after",
+  "who": "GIL",
+  "text": "After that, it's just the gap.",
+  "gap": 0.65,
+  "sp": 1.16
+ },
+ {
+  "id": "kept",
+  "who": "GIL",
+  "text": "We kept leaving it. We kept yelling.",
+  "gap": 0.5,
+  "sp": 1.16
+ },
+ {
+  "id": "who",
+  "who": "GIL",
+  "text": "We just forgot who it was for.",
+  "gap": 0.35,
+  "sp": 1.16
+ },
+ {
+  "id": "push",
+  "who": "GIL",
+  "text": "So this year, I took the camera.",
+  "gap": 0.8,
+  "sp": 1.16
+ },
+ {
+  "id": "slow",
+  "who": "GIL",
+  "text": "Opal took her time.",
+  "gap": 0.3,
+  "sp": 1.16
+ },
+ {
+  "id": "alone",
+  "who": "GIL",
+  "text": "And there I was, behind the camera. Finally alone.",
+  "gap": 1.0,
+  "sp": 1.16
+ },
+ {
+  "id": "hate",
+  "who": "GIL",
+  "text": "I hated it.",
+  "gap": 0.9,
+  "sp": 1.16
+ },
+ {
+  "id": "op3",
+  "who": "OPAL",
+  "text": "Gil! Room for one more!",
+  "gap": 0.5,
+  "shout": 1,
+  "pre": 2600
+ },
+ {
+  "id": "ran",
+  "who": "GIL",
+  "text": "I had six seconds.",
+  "gap": 0.25,
+  "sp": 1.16
+ },
+ {
+  "id": "blink",
+  "who": "GIL",
+  "text": "Everybody blinked. Except Opal.",
+  "gap": 2.4,
+  "sp": 1.16
+ },
+ {
+  "id": "sgn",
+  "who": "GIL",
+  "text": "So we fixed the sign.",
+  "gap": 0.7,
+  "sp": 1.16
+ },
+ {
+  "id": "shw2",
+  "who": "GIL",
+  "text": "My shower seats one now. The other eleven wait outside.",
+  "gap": 0.6,
+  "sp": 1.16
+ },
+ {
+  "id": "dia2",
+  "who": "GIL",
+  "text": "The book club wants a sequel.",
+  "gap": 0.3,
+  "sp": 1.16
+ },
+ {
+  "id": "bk2",
+  "who": "GIL",
+  "text": "And we gave the bike back. All of us.",
+  "gap": 0.3,
+  "sp": 1.16
+ },
+ {
+  "id": "solo",
+  "who": "GIL",
+  "text": "And I finally played my solo.",
+  "gap": 0.4,
+  "sp": 1.16
+ },
+ {
+  "id": "cov",
+  "who": "GIL",
+  "text": "Turns out, the other eight were covering for me.",
+  "gap": 1.8,
+  "sp": 1.16
+ },
+ {
+  "id": "ro5",
+  "who": "TOWN",
+  "text": "Room for one more!",
+  "gap": 0.35,
+  "crowd": 1,
+  "shout": 1,
+  "pre": 2600,
+  "sp": 0.95,
+  "tail": 1.7
+ }
+]

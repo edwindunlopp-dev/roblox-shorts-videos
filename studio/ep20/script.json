@@ -1,0 +1,269 @@
+[
+{
+"id": "rule",
+"who": "THEO",
+"text": "In this town, nobody is allowed to go to bed.",
+"gap": 0.05
+},
+{
+"id": "fm1",
+"who": "TOWN",
+"text": "Five more minutes!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "roo",
+"who": "THEO",
+"text": "The rooster got laid off in 2001.",
+"gap": 0.15
+},
+{
+"id": "roo2",
+"who": "THEO",
+"text": "He does taxes now.",
+"gap": 0.12
+},
+{
+"id": "hotel",
+"who": "THEO",
+"text": "Our hotel doesn't have beds. It's just a hallway.",
+"gap": 0.15
+},
+{
+"id": "sheep",
+"who": "THEO",
+"text": "And we ran out of sheep to count. So now they count us.",
+"gap": 0.2
+},
+{
+"id": "shp",
+"who": "SHEEP",
+"text": "Four hundred and twelve.",
+"gap": 0.4
+},
+{
+"id": "sign",
+"who": "THEO",
+"text": "The law is in crayon, and the bottom got cut off. We follow it anyway.",
+"gap": 0.35
+},
+{
+"id": "theo",
+"who": "THEO",
+"text": "I'm Theo. I'm 34. I sell mattresses.",
+"gap": 0.2
+},
+{
+"id": "bad",
+"who": "THEO",
+"text": "It's not going great.",
+"gap": 0.4
+},
+{
+"id": "third",
+"who": "THEO",
+"text": "I've been awake since third grade.",
+"gap": 0.2
+},
+{
+"id": "a1",
+"who": "THEO",
+"text": "First, I drew eyes on my eyelids.",
+"gap": 0.25
+},
+{
+"id": "a1b",
+"who": "THEO",
+"text": "It worked so well, I won a staring contest.",
+"gap": 0.15
+},
+{
+"id": "a1c",
+"who": "THEO",
+"text": "And then I snored.",
+"gap": 0.5
+},
+{
+"id": "fm2",
+"who": "TOWN",
+"text": "Five more minutes!",
+"gap": 0.1,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "a2",
+"who": "THEO",
+"text": "So I booked a surgery. Any surgery. Just for the nap.",
+"gap": 0.2
+},
+{
+"id": "a2b",
+"who": "THEO",
+"text": "They were short on staff. I did the surgery.",
+"gap": 0.25
+},
+{
+"id": "a3",
+"who": "THEO",
+"text": "So I hid inside a mattress.",
+"gap": 0.45
+},
+{
+"id": "a3b",
+"who": "THEO",
+"text": "And for the first time in nine years, somebody bought one.",
+"gap": 0.35
+},
+{
+"id": "a3c",
+"who": "THEO",
+"text": "They don't sleep on it.",
+"gap": 0.2
+},
+{
+"id": "fm3",
+"who": "TOWN",
+"text": "Five more minutes!",
+"gap": 0.1,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "night",
+"who": "THEO",
+"text": "At four in the morning, I limped past the night watchman.",
+"gap": 0.6
+},
+{
+"id": "hal",
+"who": "THEO",
+"text": "Hal. Twenty six years on that porch. Never even yawned.",
+"gap": 0.15
+},
+{
+"id": "ask",
+"who": "THEO",
+"text": "I said, Hal, what kind of monster makes a law like this?",
+"gap": 0.25
+},
+{
+"id": "eight",
+"who": "HAL",
+"text": "She was eight.",
+"gap": 0.6
+},
+{
+"id": "cont",
+"who": "THEO",
+"text": "They used to let one kid be mayor for a day. One kid, one law.",
+"gap": 0.35
+},
+{
+"id": "pony",
+"who": "THEO",
+"text": "She could have picked a pony.",
+"gap": 0.15
+},
+{
+"id": "nights",
+"who": "HAL",
+"text": "I worked nights. I tucked her in, and then I left.",
+"gap": 0.45
+},
+{
+"id": "kid",
+"who": "KID",
+"text": "Five more minutes?",
+"gap": 0.35
+},
+{
+"id": "never",
+"who": "HAL",
+"text": "I never had five minutes.",
+"gap": 0.55
+},
+{
+"id": "orig",
+"who": "THEO",
+"text": "Then he showed me the real one. With the bottom still on it.",
+"gap": 0.5
+},
+{
+"id": "where",
+"who": "THEO",
+"text": "I asked him where she is now.",
+"gap": 2.4
+},
+{
+"id": "works",
+"who": "HAL",
+"text": "She works nights.",
+"gap": 0.4
+},
+{
+"id": "wait",
+"who": "THEO",
+"text": "Twenty six years, I thought he was guarding the law. He was waiting up.",
+"gap": 0.6
+},
+{
+"id": "jo",
+"who": "JOSIE",
+"text": "Dad. It's six in the morning. Go to bed.",
+"gap": 0.8
+},
+{
+"id": "fm4",
+"who": "HAL",
+"text": "Five more minutes?",
+"gap": 0.7
+},
+{
+"id": "sat",
+"who": "THEO",
+"text": "She had five minutes.",
+"gap": 0.6
+},
+{
+"id": "two",
+"who": "THEO",
+"text": "He was asleep in two.",
+"gap": 0.9
+},
+{
+"id": "fix",
+"who": "THEO",
+"text": "Then she found a crayon, and she fixed her law.",
+"gap": 0.5
+},
+{
+"id": "hall",
+"who": "THEO",
+"text": "The hotel put beds in the hallway.",
+"gap": 1.5
+},
+{
+"id": "sold",
+"who": "THEO",
+"text": "I sold four hundred and twelve mattresses.",
+"gap": 0.15
+},
+{
+"id": "last",
+"who": "THEO",
+"text": "And in the morning, the rooster got his old job back.",
+"gap": 0.15
+},
+{
+"id": "fm5",
+"who": "TOWN",
+"text": "Five more minutes!",
+"gap": 1.5,
+"tail": 1.7,
+"crowd": 1,
+"shout": 1
+}
+]

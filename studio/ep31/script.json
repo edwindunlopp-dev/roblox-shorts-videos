@@ -1,0 +1,344 @@
+[
+ {
+  "id": "rule",
+  "who": "PAULA",
+  "text": "In this town, nobody can ask a question.",
+  "gap": 0.05
+ },
+ {
+  "id": "da1",
+  "who": "TOWN",
+  "text": "Don't ask!",
+  "gap": 0.12,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "wai",
+  "who": "PAULA",
+  "text": "My waiter can't ask what I want.",
+  "gap": 0.2
+ },
+ {
+  "id": "cha",
+  "who": "PAULA",
+  "text": "Today I got a chair.",
+  "gap": 0.45
+ },
+ {
+  "id": "det",
+  "who": "PAULA",
+  "text": "Our detective just arrests people alphabetically.",
+  "gap": 0.35
+ },
+ {
+  "id": "dou",
+  "who": "PAULA",
+  "text": "He's up to Doug.",
+  "gap": 0.2
+ },
+ {
+  "id": "trip",
+  "who": "PAULA",
+  "text": "On road trips, the kids just say:",
+  "gap": 0.35
+ },
+ {
+  "id": "not",
+  "who": "KID",
+  "text": "We're not there yet.",
+  "gap": 0.25
+ },
+ {
+  "id": "nine",
+  "who": "PAULA",
+  "text": "It's been nine years.",
+  "gap": 0.35
+ },
+ {
+  "id": "im",
+  "who": "PAULA",
+  "text": "I'm Paula. I'm 34. I host the quiz show.",
+  "gap": 0.45
+ },
+ {
+  "id": "ans",
+  "who": "PAULA",
+  "text": "I just read the answers.",
+  "gap": 0.2
+ },
+ {
+  "id": "mar",
+  "who": "PAULA",
+  "text": "I've been married for six years.",
+  "gap": 0.4
+ },
+ {
+  "id": "nam",
+  "who": "PAULA",
+  "text": "I don't know his name.",
+  "gap": 0.45
+ },
+ {
+  "id": "da2",
+  "who": "TOWN",
+  "text": "Don't ask!",
+  "gap": 0.4,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "lic",
+  "who": "PAULA",
+  "text": "So I checked his driver's license.",
+  "gap": 0.35
+ },
+ {
+  "id": "dav",
+  "who": "PAULA",
+  "text": "It says, probably Dave.",
+  "gap": 0.4
+ },
+ {
+  "id": "nig",
+  "who": "PAULA",
+  "text": "So one night, I said every name there is.",
+  "gap": 0.4
+ },
+ {
+  "id": "frk",
+  "who": "PAULA",
+  "text": "Frank. Fred. Greg.",
+  "gap": 0.35,
+  "sp": 0.72
+ },
+ {
+  "id": "grg",
+  "who": "PAULA",
+  "text": "Four Gregs came over.",
+  "gap": 0.75
+ },
+ {
+  "id": "hon",
+  "who": "PAULA",
+  "text": "So I just said, honey, your name is...",
+  "gap": 0.45
+ },
+ {
+  "id": "voi",
+  "who": "PAULA",
+  "text": "And my voice went up at the end.",
+  "gap": 0.3
+ },
+ {
+  "id": "da3",
+  "who": "TOWN",
+  "text": "Don't ask!",
+  "gap": 0.75,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "one",
+  "who": "PAULA",
+  "text": "They let me go at midnight. There was one light on.",
+  "gap": 0.7
+ },
+ {
+  "id": "boo",
+  "who": "PAULA",
+  "text": "The information booth. Mabel's worked there forty years.",
+  "gap": 0.3
+ },
+ {
+  "id": "fou",
+  "who": "MABEL",
+  "text": "I used to get four hundred questions a day.",
+  "gap": 0.6
+ },
+ {
+  "id": "loved",
+  "who": "MABEL",
+  "text": "I loved it.",
+  "gap": 0.35
+ },
+ {
+  "id": "sai",
+  "who": "PAULA",
+  "text": "So that's why you made the rule.",
+  "gap": 0.35
+ },
+ {
+  "id": "nev",
+  "who": "MABEL",
+  "text": "I never made a rule.",
+  "gap": 0.5
+ },
+ {
+  "id": "wor",
+  "who": "MABEL",
+  "text": "Then I had the worst morning of my life.",
+  "gap": 0.75
+ },
+ {
+  "id": "cam",
+  "who": "MABEL",
+  "text": "And I came to work.",
+  "gap": 0.5
+ },
+ {
+  "id": "hun",
+  "who": "MABEL",
+  "text": "Four hundred questions.",
+  "gap": 0.6
+ },
+ {
+  "id": "ok",
+  "who": "MABEL",
+  "text": "Not one of them was, are you okay?",
+  "gap": 0.5
+ },
+ {
+  "id": "car",
+  "who": "MABEL",
+  "text": "So I made a little sign.",
+  "gap": 0.6
+ },
+ {
+  "id": "da4",
+  "who": "MABEL",
+  "text": "Don't ask.",
+  "gap": 0.6,
+  "shout": 0
+ },
+ {
+  "id": "did",
+  "who": "PAULA",
+  "text": "And nobody did.",
+  "gap": 0.8
+ },
+ {
+  "id": "hop",
+  "who": "MABEL",
+  "text": "I was hoping somebody would.",
+  "gap": 1.0
+ },
+ {
+  "id": "sat",
+  "who": "PAULA",
+  "text": "So I sat down.",
+  "gap": 1.2
+ },
+ {
+  "id": "how",
+  "who": "PAULA",
+  "text": "Mabel. How are you?",
+  "gap": 0.8,
+  "sp": 0.88
+ },
+ {
+  "id": "lon",
+  "who": "MABEL",
+  "text": "How long have you got?",
+  "gap": 1.9
+ },
+ {
+  "id": "hrs",
+  "who": "PAULA",
+  "text": "It took nine hours.",
+  "gap": 0.8
+ },
+ {
+  "id": "sig",
+  "who": "PAULA",
+  "text": "Then we fixed the sign.",
+  "gap": 0.25
+ },
+ {
+  "id": "wa2",
+  "who": "PAULA",
+  "text": "The waiter asked me what I wanted.",
+  "gap": 0.7
+ },
+ {
+  "id": "pan",
+  "who": "PAULA",
+  "text": "I panicked. I said, a chair.",
+  "gap": 0.35
+ },
+ {
+  "id": "do1",
+  "who": "COP",
+  "text": "Did you do it?",
+  "gap": 0.65
+ },
+ {
+  "id": "do2",
+  "who": "ZACH",
+  "text": "Yes.",
+  "gap": 0.3
+ },
+ {
+  "id": "ki2",
+  "who": "TEEN",
+  "text": "Are we there yet?",
+  "gap": 0.45
+ },
+ {
+  "id": "mrc",
+  "who": "DAD",
+  "text": "We passed it in March.",
+  "gap": 0.4
+ },
+ {
+  "id": "hom",
+  "who": "PAULA",
+  "text": "Then I asked my husband his name.",
+  "gap": 0.45
+ },
+ {
+  "id": "gr1",
+  "who": "GREG",
+  "text": "Greg.",
+  "gap": 0.5
+ },
+ {
+  "id": "gr2",
+  "who": "PAULA",
+  "text": "I said Greg!",
+  "gap": 0.35
+ },
+ {
+  "id": "gr3",
+  "who": "GREG",
+  "text": "I thought you meant them.",
+  "gap": 0.3
+ },
+ {
+  "id": "you",
+  "who": "GREG",
+  "text": "What's yours?",
+  "gap": 0.9
+ },
+ {
+  "id": "lin",
+  "who": "PAULA",
+  "text": "Now Mabel has a line every morning.",
+  "gap": 0.7
+ },
+ {
+  "id": "all",
+  "who": "TOWN",
+  "text": "How are you?",
+  "gap": 0.3,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "end",
+  "who": "MABEL",
+  "text": "Oh, don't ask.",
+  "gap": 0.7,
+  "tail": 2.3
+ }
+]

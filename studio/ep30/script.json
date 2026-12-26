@@ -1,0 +1,311 @@
+[
+{
+"id": "rule",
+"who": "RUDY",
+"text": "In this town, nobody can be late.",
+"gap": 0.05
+},
+{
+"id": "ye1",
+"who": "TOWN",
+"text": "You're early!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1,
+"p": 1.04,
+"sp": 0.95,
+"post": 1500
+},
+{
+"id": "wed",
+"who": "RUDY",
+"text": "My neighbor got married on Saturday.",
+"gap": 0.2
+},
+{
+"id": "meet",
+"who": "RUDY",
+"text": "Now he just has to meet somebody.",
+"gap": 0.4
+},
+{
+"id": "pln",
+"who": "RUDY",
+"text": "Our planes all leave a day early.",
+"gap": 0.3
+},
+{
+"id": "on",
+"who": "RUDY",
+"text": "Nobody's ever been on one.",
+"gap": 0.35
+},
+{
+"id": "sun",
+"who": "RUDY",
+"text": "And the sun is late every single day.",
+"gap": 0.35
+},
+{
+"id": "let",
+"who": "RUDY",
+"text": "We've written letters.",
+"gap": 0.45
+},
+{
+"id": "im",
+"who": "RUDY",
+"text": "I'm Rudy. I'm 34. I deliver your pizza before you're hungry.",
+"gap": 0.5
+},
+{
+"id": "born",
+"who": "RUDY",
+"text": "I was born three weeks early. I got a trophy.",
+"gap": 0.3
+},
+{
+"id": "baby",
+"who": "RUDY",
+"text": "And we're having a baby on Friday.",
+"gap": 0.35
+},
+{
+"id": "want",
+"who": "RUDY",
+"text": "So I just want to sleep in. Once.",
+"gap": 0.4
+},
+{
+"id": "alarm",
+"who": "RUDY",
+"text": "I turned off my alarm.",
+"gap": 0.4
+},
+{
+"id": "work",
+"who": "RUDY",
+"text": "I woke up at work.",
+"gap": 0.6
+},
+{
+"id": "ye2",
+"who": "TOWN",
+"text": "You're early!",
+"gap": 0.3,
+"crowd": 1,
+"shout": 1,
+"p": 1.04,
+"sp": 0.95,
+"post": 1500
+},
+{
+"id": "traf",
+"who": "RUDY",
+"text": "So I tried to get stuck in traffic.",
+"gap": 0.4
+},
+{
+"id": "none",
+"who": "RUDY",
+"text": "There is no traffic. Everybody left yesterday.",
+"gap": 0.6
+},
+{
+"id": "tur",
+"who": "RUDY",
+"text": "So I rode a turtle.",
+"gap": 0.45
+},
+{
+"id": "here",
+"who": "RUDY",
+"text": "The turtle's from here, too.",
+"gap": 0.9
+},
+{
+"id": "ye3",
+"who": "TOWN",
+"text": "You're early!",
+"gap": 0.35,
+"crowd": 1,
+"shout": 1,
+"p": 1.04,
+"sp": 0.95,
+"post": 1500
+},
+{
+"id": "night",
+"who": "RUDY",
+"text": "That night, there was a light on in the clock tower.",
+"gap": 0.7
+},
+{
+"id": "dad",
+"who": "RUDY",
+"text": "My dad runs the clock. He was moving it forward.",
+"gap": 0.35
+},
+{
+"id": "ten",
+"who": "OTTO",
+"text": "Ten minutes. Every year.",
+"gap": 0.6
+},
+{
+"id": "why",
+"who": "RUDY",
+"text": "I said, Dad. Why?",
+"gap": 0.4
+},
+{
+"id": "once",
+"who": "OTTO",
+"text": "I was late once.",
+"gap": 1.0
+},
+{
+"id": "what",
+"who": "RUDY",
+"text": "For what?",
+"gap": 0.6
+},
+{
+"id": "you",
+"who": "OTTO",
+"text": "You.",
+"gap": 1.4
+},
+{
+"id": "stop",
+"who": "OTTO",
+"text": "The clock stopped. I was up here, fixing it.",
+"gap": 1.1
+},
+{
+"id": "early",
+"who": "OTTO",
+"text": "And you were early.",
+"gap": 0.6
+},
+{
+"id": "miss",
+"who": "OTTO",
+"text": "I missed it by ten minutes.",
+"gap": 1.0
+},
+{
+"id": "made",
+"who": "OTTO",
+"text": "So I made a rule. So nobody else would miss it.",
+"gap": 0.7
+},
+{
+"id": "yrs",
+"who": "RUDY",
+"text": "Thirty four years. Ten minutes at a time.",
+"gap": 0.7
+},
+{
+"id": "expl",
+"who": "RUDY",
+"text": "That explained the sun.",
+"gap": 0.45
+},
+{
+"id": "d10",
+"who": "RUDY",
+"text": "Dad. You missed ten minutes.",
+"gap": 1.1
+},
+{
+"id": "rest",
+"who": "RUDY",
+"text": "You made all the rest.",
+"gap": 0.7
+},
+{
+"id": "fri",
+"who": "RUDY",
+"text": "Then Friday came. And the baby didn't.",
+"gap": 1.6
+},
+{
+"id": "first",
+"who": "RUDY",
+"text": "It was late. The first one ever.",
+"gap": 0.5
+},
+{
+"id": "nine",
+"who": "RUDY",
+"text": "My dad sat in that hallway for nine days.",
+"gap": 0.5
+},
+{
+"id": "late",
+"who": "OTTO",
+"text": "You're late.",
+"gap": 2.4
+},
+{
+"id": "min",
+"who": "RUDY",
+"text": "He didn't miss a minute.",
+"gap": 0.9
+},
+{
+"id": "sign",
+"who": "RUDY",
+"text": "So we set the clock back.",
+"gap": 0.8
+},
+{
+"id": "sun2",
+"who": "RUDY",
+"text": "The sun's been on time ever since. We sent a card.",
+"gap": 0.85
+},
+{
+"id": "bride",
+"who": "RUDY",
+"text": "My neighbor's bride finally showed up. She hit traffic.",
+"gap": 0.35
+},
+{
+"id": "fly",
+"who": "RUDY",
+"text": "And somebody caught a plane. He has no idea where it goes.",
+"gap": 0.35
+},
+{
+"id": "slept",
+"who": "RUDY",
+"text": "Last night, the baby cried, and I slept right through it.",
+"gap": 0.5
+},
+{
+"id": "got",
+"who": "RUDY",
+"text": "By the time I got there...",
+"gap": 0.35
+},
+{
+"id": "yl",
+"who": "TOWN",
+"text": "You're late!",
+"gap": 0.45,
+"crowd": 1,
+"shout": 1,
+"p": 1.04,
+"sp": 0.95,
+"post": 1500
+},
+{
+"id": "fin",
+"who": "RUDY",
+"text": "Finally.",
+"gap": 0.5,
+"tail": 1.4
+}
+]

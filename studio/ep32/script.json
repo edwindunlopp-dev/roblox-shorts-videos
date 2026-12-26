@@ -1,0 +1,319 @@
+[
+ {
+  "id": "rule",
+  "who": "ROZ",
+  "text": "In this town, nobody is allowed to win.",
+  "gap": 0.05
+ },
+ {
+  "id": "t1",
+  "who": "TOWN",
+  "text": "It's a tie!",
+  "gap": 0.12,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "ele",
+  "who": "ROZ",
+  "text": "Our last election was a tie.",
+  "gap": 0.2
+ },
+ {
+  "id": "may",
+  "who": "ROZ",
+  "text": "We have four hundred mayors.",
+  "gap": 0.2
+ },
+ {
+  "id": "tug",
+  "who": "ROZ",
+  "text": "This tug of war started in 1994.",
+  "gap": 0.35
+ },
+ {
+  "id": "mai",
+  "who": "ROZ",
+  "text": "They get their mail here.",
+  "gap": 0.2
+ },
+ {
+  "id": "spe",
+  "who": "ROZ",
+  "text": "And at the spelling bee, every answer is right.",
+  "gap": 0.35
+ },
+ {
+  "id": "kat",
+  "who": "KID",
+  "text": "Cat. K. A. T.",
+  "gap": 0.35,
+  "sp": 0.85
+ },
+ {
+  "id": "bea",
+  "who": "JUDGE",
+  "text": "Beautiful.",
+  "gap": 0.35
+ },
+ {
+  "id": "im",
+  "who": "ROZ",
+  "text": "I'm Roz. I'm 34. I'm the fastest runner in town.",
+  "gap": 0.4
+ },
+ {
+  "id": "eve",
+  "who": "ROZ",
+  "text": "So is everybody.",
+  "gap": 0.35
+ },
+ {
+  "id": "jus",
+  "who": "ROZ",
+  "text": "I just want to win something. Once.",
+  "gap": 0.3
+ },
+ {
+  "id": "car",
+  "who": "ROZ",
+  "text": "So I raced a parked car.",
+  "gap": 0.35
+ },
+ {
+  "id": "pho",
+  "who": "ROZ",
+  "text": "Photo finish.",
+  "gap": 1.3
+ },
+ {
+  "id": "t2",
+  "who": "TOWN",
+  "text": "It's a tie!",
+  "gap": 0.35,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "loo",
+  "who": "ROZ",
+  "text": "So I entered a Roz lookalike contest.",
+  "gap": 0.35
+ },
+ {
+  "id": "nin",
+  "who": "ROZ",
+  "text": "Six of us tied.",
+  "gap": 0.3
+ },
+ {
+  "id": "cac",
+  "who": "ROZ",
+  "text": "One was a cactus.",
+  "gap": 0.3
+ },
+ {
+  "id": "los",
+  "who": "ROZ",
+  "text": "So I tried to lose. I just sat down.",
+  "gap": 0.35
+ },
+ {
+  "id": "all",
+  "who": "ROZ",
+  "text": "Everybody sat down.",
+  "gap": 0.6
+ },
+ {
+  "id": "t3",
+  "who": "TOWN",
+  "text": "It's a tie!",
+  "gap": 0.4,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "mid",
+  "who": "ROZ",
+  "text": "By midnight, it was just me and Clem, the referee.",
+  "gap": 0.7
+ },
+ {
+  "id": "ask",
+  "who": "ROZ",
+  "text": "I asked him, what's so bad about winning?",
+  "gap": 0.35
+ },
+ {
+  "id": "slo",
+  "who": "CLEM",
+  "text": "I was the slowest kid in school.",
+  "gap": 0.7
+ },
+ {
+  "id": "hom",
+  "who": "CLEM",
+  "text": "By the time I finished, everybody had gone home.",
+  "gap": 0.4
+ },
+ {
+  "id": "one",
+  "who": "CLEM",
+  "text": "Then one day, I tied.",
+  "gap": 0.45
+ },
+ {
+  "id": "lot",
+  "who": "CLEM",
+  "text": "With the fastest girl in the county.",
+  "gap": 0.35
+ },
+ {
+  "id": "beh",
+  "who": "ROZ",
+  "text": "There was another picture behind that one.",
+  "gap": 0.5
+ },
+ {
+  "id": "sto",
+  "who": "ROZ",
+  "text": "She'd stopped. One step from the line.",
+  "gap": 1.5
+ },
+ {
+  "id": "two",
+  "who": "CLEM",
+  "text": "She waited two hours.",
+  "gap": 0.6
+ },
+ {
+  "id": "nic",
+  "who": "CLEM",
+  "text": "Nicest thing anybody ever did for me.",
+  "gap": 0.5
+ },
+ {
+  "id": "mad",
+  "who": "CLEM",
+  "text": "So I made it the rule.",
+  "gap": 0.35
+ },
+ {
+  "id": "but",
+  "who": "ROZ",
+  "text": "But Clem. It was only nice because she could have won.",
+  "gap": 0.8
+ },
+ {
+  "id": "hap",
+  "who": "ROZ",
+  "text": "What happened to her?",
+  "gap": 1.1
+ },
+ {
+  "id": "wai",
+  "who": "CLEM",
+  "text": "She's waiting for me.",
+  "gap": 0.5
+ },
+ {
+  "id": "sti",
+  "who": "LOTT",
+  "text": "I'm still winning!",
+  "gap": 1.3
+ },
+ {
+  "id": "sig",
+  "who": "ROZ",
+  "text": "So Clem changed the sign.",
+  "gap": 0.6
+ },
+ {
+  "id": "mr2",
+  "who": "ROZ",
+  "text": "Now we have one mayor. He came in to fix the light.",
+  "gap": 0.4
+ },
+ {
+  "id": "oh",
+  "who": "ROZ",
+  "text": "Somebody let go of the rope. The other side is in Ohio.",
+  "gap": 0.35
+ },
+ {
+  "id": "tro",
+  "who": "ROZ",
+  "text": "And the spelling champion got a trophy.",
+  "gap": 0.35
+ },
+ {
+  "id": "spl",
+  "who": "KID",
+  "text": "That's not how you spell it.",
+  "gap": 0.45,
+  "sp": 0.9
+ },
+ {
+  "id": "rac",
+  "who": "ROZ",
+  "text": "Then we had a real race.",
+  "gap": 0.4
+ },
+ {
+  "id": "win",
+  "who": "ROZ",
+  "text": "And I was actually winning.",
+  "gap": 0.25
+ },
+ {
+  "id": "bac",
+  "who": "ROZ",
+  "text": "One step from the line, I looked back.",
+  "gap": 0.35
+ },
+ {
+  "id": "san",
+  "who": "LOTT",
+  "text": "Sandwich?",
+  "gap": 2.6
+ },
+ {
+  "id": "pcw",
+  "who": "ROZ",
+  "text": "The parked car won.",
+  "gap": 0.9
+ },
+ {
+  "id": "din",
+  "who": "ROZ",
+  "text": "Clem got there around dinner.",
+  "gap": 0.6
+ },
+ {
+  "id": "who",
+  "who": "CLEM",
+  "text": "Who won?",
+  "gap": 0.8
+ },
+ {
+  "id": "tie",
+  "who": "ROZ",
+  "text": "It's a tie.",
+  "gap": 0.6
+ },
+ {
+  "id": "pri",
+  "who": "ROZ",
+  "text": "They even gave us a prize.",
+  "gap": 0.6
+ },
+ {
+  "id": "t5",
+  "who": "TOWN",
+  "text": "It's a tie!",
+  "gap": 0.8,
+  "crowd": 1,
+  "shout": 1,
+  "tail": 2.7
+ }
+]

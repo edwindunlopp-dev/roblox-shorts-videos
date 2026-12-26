@@ -13,6 +13,6 @@ Read PLAN.md, then ep1/story.js, ep1/sets.js and ep1/film.js in full: ep1 is the
    To fix shots after rendering: `python3 patch.py epN A B` re-renders shots A..B and splices them in, then run finish.sh again (about 12 minutes; run it with nohup).
    Moss's mouth sits low: in 'cu:MOSS' it is cropped when he is in water. Use 'mcu:MOSS',dy:-.2 there.
 9. Three thumbnails like ep1_thumb/film.js, 1280x720 under 2 MB. Biggest contrast of feelings, almost no text.
-10. `bash host.sh epN/final.mp4 name.mp4` prints a public URL (branches long-0..3 are reused in turn; never touch media-*).
-11. Upload with Windsor.ai (connector youtube, account 250947, upload_video): category_id "1", private with publish_at, NO #Shorts, honest description saying AI tools were used in making it, 10-15 tags. made_for_kids must be decided truthfully from the finished video. Then update_video_thumbnail. Log it in long/log.json.
+10. `EP=N bash host.sh epN/final.mp4 name.mp4 thumb.jpg name.jpg` prints a public URL (branches long-0..3 are reused in turn by episode number; never touch media-*).
+11. Upload with Windsor.ai (connector youtube, account 250947, upload_video): category_id "1", private with publish_at = the slot.py time, NO #Shorts, honest description saying AI tools were used in making it, 10-15 tags. made_for_kids must be decided truthfully from the finished video. Then update_video_thumbnail. Log it in long/log.json.
 Limits: original characters only, no real people, brands or songs, advertiser friendly, no paid tools, never delete videos.

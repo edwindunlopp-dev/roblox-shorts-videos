@@ -5,7 +5,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 ## Why this direction (YouTube pages read on 2026-12-26)
 - A clear premise in the title wins. "The Cat Who Became a Tiger King!" (10:24, Mama Toons) had 30M views in 2 months. GNOME SHOW pilot (15:10) had 4.6M in 8 months. "That's Not My Patient" had 5.2M in 3 months.
 - Generic capybara cartoons do not travel: most results had 45 to 2,500 views. A cute animal is not a premise.
-- Leaders publish slowly: Alan Becker 11-33M views per long video, roughly one a month. Simon's Cat full compilations 170K-2.4M.
+- Leaders publish slowly (the owner chose two a day anyway): Alan Becker 11-33M views per long video, roughly one a month. Simon's Cat full compilations 170K-2.4M.
 - Adults watch when jokes are about their lives (work, bosses, being ignored).
 
 ## Five niches considered
@@ -60,12 +60,12 @@ One line: a capybara who is never worried walks into other people's emergencies,
 29. The Snowstorm That Moved In
 30. The Day Moss Was Worried (season finale: the towel falls again)
 
-## First 30 days (Sundays, 11:00 AM Mountain)
-| Date | Episode |
-|---|---|
-| Dec 27 | 1. This Capybara Can't Be Fired |
-| Jan 3 | 2. The Door at the Bottom of the Pool |
-| Jan 10 | 4. This Capybara Accidentally Joined a Heist |
-| Jan 17 | 5. The Hotel That Won't Let You Leave |
-| Jan 24 | 6. He Was Declared a King. He Wanted a Sandwich. |
-One a week, not one a day: each needs about two hours of rendering plus writing and checking, and YouTube removes monetization from whole channels for mass-produced, look-alike videos. Skip a week rather than publish a weak one.
+## Schedule (owner's decision, 2026-12-26): two episodes a day, 11:00 AM and 7:00 PM Mountain
+`python3 slot.py` gives the next open slot. Quality still decides: a weak episode is not uploaded and its slot stays empty.
+Work down the ranked list above; when it runs out, or a better idea appears, write new ones and add them here.
+
+## Keeping two a day from looking mass-produced (YouTube can remove monetization from the WHOLE channel for look-alike videos)
+- Before writing, read every logline in log.json. Change at least three of these from each of the last four episodes: who leads, the main place, the kind of story (mystery, heist, courtroom, survival, romance, contest, haunted house, road trip...), the shape (one night, two timelines, told by the villain, mostly silent, one room), and the feeling at the end.
+- At least four new sets and one new speaking character with a new look per episode. New jokes only. Do not reopen every episode with "N hours earlier".
+- Moss does not need to lead. Pim, Velvet, Gwen, Dolores, Bert or a newcomer can carry an episode.
+- New thumbnail composition, new background colour, and a title with a different sentence pattern from the last four.

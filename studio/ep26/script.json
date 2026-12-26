@@ -1,0 +1,258 @@
+[
+{
+"id": "rule",
+"who": "DALE",
+"text": "In this town, nobody is allowed to cry.",
+"gap": 0.05
+},
+{
+"id": "al1",
+"who": "TOWN",
+"text": "It's just allergies!",
+"gap": 0.12,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "wed",
+"who": "DALE",
+"text": "My sister got married in swim goggles. Everybody did.",
+"gap": 0.2
+},
+{
+"id": "oni",
+"who": "DALE",
+"text": "Onions are illegal. My uncle got six years, for soup.",
+"gap": 0.25
+},
+{
+"id": "baby",
+"who": "DALE",
+"text": "When a baby is born, the doctor says,",
+"gap": 0.25
+},
+{
+"id": "doc",
+"who": "DOC",
+"text": "Congratulations! It's allergies!",
+"gap": 0.1,
+"shout": 1
+},
+{
+"id": "dale",
+"who": "DALE",
+"text": "I'm Dale. I'm 34. I'm the town florist.",
+"gap": 0.35
+},
+{
+"id": "stick",
+"who": "DALE",
+"text": "We're not allowed to have flowers either. I sell sticks.",
+"gap": 0.2
+},
+{
+"id": "need",
+"who": "DALE",
+"text": "I haven't cried since 2009.",
+"gap": 0.35
+},
+{
+"id": "slosh",
+"who": "DALE",
+"text": "When I jump, I slosh.",
+"gap": 0.25
+},
+{
+"id": "rain",
+"who": "DALE",
+"text": "So I waited for rain.",
+"gap": 0.9
+},
+{
+"id": "umb",
+"who": "DALE",
+"text": "The whole town brought umbrellas.",
+"gap": 0.7
+},
+{
+"id": "al2",
+"who": "TOWN",
+"text": "It's just allergies!",
+"gap": 0.1,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "play",
+"who": "DALE",
+"text": "So I got a sad part in a play.",
+"gap": 0.2
+},
+{
+"id": "spray",
+"who": "DALE",
+"text": "I got a standing ovation, and forty nasal sprays.",
+"gap": 0.3
+},
+{
+"id": "duck",
+"who": "DALE",
+"text": "So I stayed home, and watched a duck wait for a bus.",
+"gap": 0.5
+},
+{
+"id": "fan",
+"who": "DALE",
+"text": "The fire department kicked in my door. They had a fan.",
+"gap": 0.45
+},
+{
+"id": "al3",
+"who": "TOWN",
+"text": "It's just allergies!",
+"gap": 0.15,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "night",
+"who": "DALE",
+"text": "That night, I saw a flower. My first one. I'm a florist.",
+"gap": 0.8
+},
+{
+"id": "sher",
+"who": "DALE",
+"text": "And the sheriff was already pulling it out.",
+"gap": 0.4
+},
+{
+"id": "b1",
+"who": "BOONE",
+"text": "I get every one. Every night. Since I was six.",
+"gap": 0.5
+},
+{
+"id": "b2",
+"who": "BOONE",
+"text": "That spring, my dad left. And my mom cried every night.",
+"gap": 0.6
+},
+{
+"id": "b3",
+"who": "BOONE",
+"text": "So I asked her what was wrong.",
+"gap": 0.35
+},
+{
+"id": "m1",
+"who": "MOM",
+"text": "It's just allergies, honey.",
+"gap": 0.8
+},
+{
+"id": "b4",
+"who": "BOONE",
+"text": "So I got my wagon. And I pulled up every flower in town.",
+"gap": 0.9
+},
+{
+"id": "b5",
+"who": "BOONE",
+"text": "And it worked. She never cried again.",
+"gap": 0.6
+},
+{
+"id": "elm",
+"who": "DALE",
+"text": "His mom still lives on Elm Street. We brought it to her.",
+"gap": 0.7
+},
+{
+"id": "m2",
+"who": "MOM",
+"text": "I saw you from the window. You and that little wagon.",
+"gap": 0.6
+},
+{
+"id": "m3",
+"who": "MOM",
+"text": "You were so proud. I couldn't tell you it didn't work.",
+"gap": 0.45
+},
+{
+"id": "m4",
+"who": "MOM",
+"text": "So I learned to cry in the car.",
+"gap": 0.6
+},
+{
+"id": "b6",
+"who": "BOONE",
+"text": "For fifty years?",
+"gap": 0.8
+},
+{
+"id": "m5",
+"who": "MOM",
+"text": "It's a good car.",
+"gap": 0.5
+},
+{
+"id": "b7",
+"who": "BOONE",
+"text": "Mom? I think I've got allergies.",
+"gap": 1.1
+},
+{
+"id": "m6",
+"who": "MOM",
+"text": "I know, honey. Come here.",
+"gap": 0.6
+},
+{
+"id": "me",
+"who": "DALE",
+"text": "Then it was my turn. They had to close the street.",
+"gap": 1.6
+},
+{
+"id": "s1",
+"who": "DALE",
+"text": "My sister took off her goggles, and saw her husband. She cried again.",
+"gap": 0.7
+},
+{
+"id": "s2",
+"who": "DALE",
+"text": "My uncle got out, and made soup. Everybody cried. It's bad soup.",
+"gap": 0.25
+},
+{
+"id": "s3",
+"who": "DALE",
+"text": "And the babies aren't allergic. They're just babies.",
+"gap": 0.25
+},
+{
+"id": "flo",
+"who": "DALE",
+"text": "And all the flowers came back. I'm finally a real florist.",
+"gap": 0.35
+},
+{
+"id": "let",
+"who": "TOWN",
+"text": "Just let it out!",
+"gap": 1.5,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "last",
+"who": "DALE",
+"text": "No. It's actually allergies.",
+"gap": 0.35,
+"tail": 2.4
+}
+]

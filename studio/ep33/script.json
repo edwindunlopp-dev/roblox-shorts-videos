@@ -1,0 +1,298 @@
+[
+{
+"id": "rule",
+"who": "HAZ",
+"gap": 0.05,
+"text": "In this town, nobody is allowed to be quiet."
+},
+{
+"id": "t1",
+"who": "TOWN",
+"gap": 0.12,
+"text": "Louder!",
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "golf",
+"who": "HAZ",
+"gap": 0.2,
+"text": "Our golf course has a marching band."
+},
+{
+"id": "baby",
+"who": "HAZ",
+"gap": 0.45,
+"text": "When a baby falls asleep, it gets a standing ovation."
+},
+{
+"id": "mime",
+"who": "HAZ",
+"gap": 0.7,
+"text": "And our mime has a megaphone."
+},
+{
+"id": "box",
+"who": "MIME",
+"gap": 0.3,
+"text": "I'm in a box!",
+"shout": 1
+},
+{
+"id": "im",
+"who": "HAZ",
+"gap": 0.45,
+"text": "I'm Hazel. I'm 34. I'm the librarian."
+},
+{
+"id": "nine",
+"who": "HAZ",
+"gap": 0.35,
+"text": "I've been on page nine since 2014."
+},
+{
+"id": "ten",
+"who": "HAZ",
+"gap": 0.3,
+"text": "I just want to read page ten."
+},
+{
+"id": "ear",
+"who": "HAZ",
+"gap": 0.35,
+"text": "So I bought earplugs."
+},
+{
+"id": "tub",
+"who": "HAZ",
+"gap": 0.3,
+"text": "The ones they sell here have a tuba in them."
+},
+{
+"id": "t2",
+"who": "TOWN",
+"gap": 0.4,
+"text": "Louder!",
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "roo",
+"who": "HAZ",
+"gap": 0.35,
+"text": "So I built a soundproof room."
+},
+{
+"id": "out",
+"who": "HAZ",
+"gap": 0.35,
+"text": "It works great. The noise can't get out."
+},
+{
+"id": "bear",
+"who": "HAZ",
+"gap": 0.6,
+"text": "So I told everybody there was a sleeping bear."
+},
+{
+"id": "ova",
+"who": "HAZ",
+"gap": 0.35,
+"text": "They gave it a standing ovation."
+},
+{
+"id": "awk",
+"who": "HAZ",
+"gap": 0.75,
+"text": "It's awake now."
+},
+{
+"id": "t3",
+"who": "TOWN",
+"gap": 0.35,
+"text": "Louder!",
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "nig",
+"who": "HAZ",
+"gap": 0.55,
+"text": "That night, I went to find the loudest thing in town."
+},
+{
+"id": "hug",
+"who": "HAZ",
+"gap": 0.35,
+"text": "It was Hugo, up on the hill, hitting a pot."
+},
+{
+"id": "why",
+"who": "HAZ",
+"gap": 0.45,
+"text": "I said, Hugo. Why can't it ever be quiet?"
+},
+{
+"id": "saw",
+"who": "HUGO",
+"gap": 0.8,
+"text": "I saw a kid walk into those woods. Yellow raincoat."
+},
+{
+"id": "fog",
+"who": "HUGO",
+"gap": 0.5,
+"text": "It was dark. So I grabbed a pot."
+},
+{
+"id": "way",
+"who": "HUGO",
+"gap": 0.4,
+"text": "So the kid could hear the way home."
+},
+{
+"id": "all",
+"who": "HAZ",
+"gap": 0.45,
+"text": "The whole town came out and made noise. All night."
+},
+{
+"id": "nev",
+"who": "HUGO",
+"gap": 0.6,
+"text": "But nobody ever walked out."
+},
+{
+"id": "sto",
+"who": "HUGO",
+"gap": 0.5,
+"text": "So I can't stop."
+},
+{
+"id": "yrs",
+"who": "HAZ",
+"gap": 0.6,
+"text": "That was twenty six years ago."
+},
+{
+"id": "got",
+"who": "HAZ",
+"gap": 1.3,
+"text": "Hugo. She got home.",
+"sp": 0.9
+},
+{
+"id": "lou",
+"who": "HUGO",
+"gap": 0.7,
+"text": "Louder."
+},
+{
+"id": "gt2",
+"who": "HAZ",
+"gap": 0.5,
+"text": "She got home!",
+"shout": 1
+},
+{
+"id": "how",
+"who": "HUGO",
+"gap": 1.0,
+"text": "How do you know?"
+},
+{
+"id": "fol",
+"who": "HAZ",
+"gap": 1.0,
+"text": "I followed the pot.",
+"sp": 0.9
+},
+{
+"id": "eig",
+"who": "HAZ",
+"gap": 0.9,
+"text": "I was eight. I snuck out, and I got lost."
+},
+{
+"id": "hea",
+"who": "HAZ",
+"gap": 0.5,
+"text": "And then I heard a pot."
+},
+{
+"id": "tol",
+"who": "HAZ",
+"gap": 0.5,
+"text": "I climbed into bed, and I never told anybody."
+},
+{
+"id": "cri",
+"who": "HUGO",
+"gap": 3.7,
+"text": "Huh. Crickets.",
+"sp": 0.8
+},
+{
+"id": "sig",
+"who": "HAZ",
+"gap": 1.2,
+"text": "The next morning, you could hear the sign."
+},
+{
+"id": "put",
+"who": "HAZ",
+"gap": 0.8,
+"text": "The golfer finally heard the ball go in."
+},
+{
+"id": "mi2",
+"who": "HAZ",
+"gap": 0.9,
+"text": "The mime put down the megaphone."
+},
+{
+"id": "mi3",
+"who": "HAZ",
+"gap": 0.3,
+"text": "Now nobody knows what he's doing."
+},
+{
+"id": "slp",
+"who": "HAZ",
+"gap": 0.6,
+"text": "The baby slept all night. So did the bear."
+},
+{
+"id": "p10",
+"who": "HAZ",
+"gap": 0.6,
+"text": "And I finally read page ten."
+},
+{
+"id": "see",
+"who": "HAZ",
+"gap": 0.6,
+"text": "It says, see page nine."
+},
+{
+"id": "bli",
+"who": "HAZ",
+"gap": 0.8,
+"text": "That night, it was so quiet, I could hear my neighbor blink."
+},
+{
+"id": "nos",
+"who": "HAZ",
+"gap": 0.9,
+"text": "Nobody could sleep."
+},
+{
+"id": "t5",
+"who": "TOWN",
+"gap": 1.5,
+"text": "Louder!",
+"crowd": 1,
+"shout": 1,
+"tail": 1.6
+}
+]

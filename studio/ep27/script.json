@@ -1,0 +1,290 @@
+[
+{
+"id": "rule",
+"who": "ARLO",
+"text": "In this town, nobody is allowed to keep a secret.",
+"gap": 0.05
+},
+{
+"id": "k1",
+"who": "TOWN",
+"text": "We know!",
+"gap": 0.12,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "mag",
+"who": "ARLO",
+"text": "Our magician tells you where the rabbit is.",
+"gap": 0.2
+},
+{
+"id": "mag2",
+"who": "ARLO",
+"text": "It's in the hat. It's always in the hat.",
+"gap": 0.25
+},
+{
+"id": "sup",
+"who": "ARLO",
+"text": "Surprise parties need three weeks' notice.",
+"gap": 0.25
+},
+{
+"id": "sup2",
+"who": "ARLO",
+"text": "My neighbor's been practicing his face.",
+"gap": 0.2
+},
+{
+"id": "spy",
+"who": "ARLO",
+"text": "And our spy has a fan club.",
+"gap": 0.45
+},
+{
+"id": "arlo",
+"who": "ARLO",
+"text": "I'm Arlo. I'm 34. I'm the mailman.",
+"gap": 0.45
+},
+{
+"id": "easy",
+"who": "ARLO",
+"text": "It's an easy job. Every house has an animal.",
+"gap": 0.2
+},
+{
+"id": "one",
+"who": "ARLO",
+"text": "But I have one secret. And nobody knows it.",
+"gap": 0.35
+},
+{
+"id": "k2",
+"who": "TOWN",
+"text": "We know!",
+"gap": 0.15,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "no",
+"who": "ARLO",
+"text": "They don't know.",
+"gap": 0.4
+},
+{
+"id": "once",
+"who": "ARLO",
+"text": "I just wanted to say it out loud, once.",
+"gap": 0.3
+},
+{
+"id": "cave",
+"who": "ARLO",
+"text": "So I told a cave. And the echo said,",
+"gap": 0.3
+},
+{
+"id": "k3",
+"who": "TOWN",
+"text": "We know!",
+"gap": 0.45,
+"shout": 1,
+"crowd": 1,
+"echo": 1
+},
+{
+"id": "baby",
+"who": "ARLO",
+"text": "So I told a baby. Babies can't talk.",
+"gap": 0.3
+},
+{
+"id": "bab",
+"who": "BABY",
+"text": "We know.",
+"gap": 0.75,
+"shout": 1
+},
+{
+"id": "word",
+"who": "ARLO",
+"text": "Those were his first words.",
+"gap": 0.4
+},
+{
+"id": "space",
+"who": "ARLO",
+"text": "So I told outer space. It took nine minutes.",
+"gap": 0.35
+},
+{
+"id": "ali",
+"who": "ALIEN",
+"text": "We know.",
+"gap": 0.75,
+"shout": 1
+},
+{
+"id": "night",
+"who": "ARLO",
+"text": "That night, at two in the morning, there was a light on at the school.",
+"gap": 0.7
+},
+{
+"id": "alma",
+"who": "ARLO",
+"text": "Miss Alma. My second grade teacher.",
+"gap": 0.35
+},
+{
+"id": "mail",
+"who": "ARLO",
+"text": "She had tomorrow's mail. She was drawing the animals.",
+"gap": 0.35
+},
+{
+"id": "every",
+"who": "ARLO",
+"text": "Every letter. Every night. For sixteen years.",
+"gap": 0.55
+},
+{
+"id": "you",
+"who": "ARLO",
+"text": "You know.",
+"gap": 0.7
+},
+{
+"id": "book",
+"who": "ALMA",
+"text": "Honey. You held your book upside down.",
+"gap": 0.6
+},
+{
+"id": "said",
+"who": "ARLO",
+"text": "So I finally said it.",
+"gap": 0.8
+},
+{
+"id": "cant",
+"who": "ARLO",
+"text": "I can't read.",
+"gap": 0.7,
+"sp": 0.88
+},
+{
+"id": "k4",
+"who": "TOWN",
+"text": "We know.",
+"gap": 1.0,
+"crowd": 1,
+"sp": 0.85,
+"p": 0.95
+},
+{
+"id": "look",
+"who": "ARLO",
+"text": "I looked at my town. There wasn't one word in it.",
+"gap": 0.9
+},
+{
+"id": "paint",
+"who": "ARLO",
+"text": "They'd painted over every sign, so I'd never feel lost.",
+"gap": 0.35
+},
+{
+"id": "but",
+"who": "ARLO",
+"text": "But that's a secret.",
+"gap": 0.6
+},
+{
+"id": "only",
+"who": "ALMA",
+"text": "It's the only one we ever kept.",
+"gap": 0.5
+},
+{
+"id": "desk",
+"who": "ARLO",
+"text": "She'd kept my old desk, too.",
+"gap": 0.6
+},
+{
+"id": "winter",
+"who": "ARLO",
+"text": "It took me all winter.",
+"gap": 0.4
+},
+{
+"id": "back",
+"who": "ARLO",
+"text": "And then one morning, the words came back.",
+"gap": 0.45
+},
+{
+"id": "hi",
+"who": "ARLO",
+"text": "Hi.",
+"gap": 1.1,
+"sp": 0.8
+},
+{
+"id": "hi2",
+"who": "ARLO",
+"text": "Arlo.",
+"gap": 0.6,
+"sp": 0.75
+},
+{
+"id": "now",
+"who": "ARLO",
+"text": "Now everybody gets one secret.",
+"gap": 1.3
+},
+{
+"id": "rab",
+"who": "ARLO",
+"text": "Nobody's seen the rabbit since.",
+"gap": 0.25
+},
+{
+"id": "face",
+"who": "ARLO",
+"text": "My neighbor finally got surprised. He's feeling better.",
+"gap": 0.3
+},
+{
+"id": "gone",
+"who": "ARLO",
+"text": "The spy is missing. We're so proud.",
+"gap": 0.3
+},
+{
+"id": "tat",
+"who": "ARLO",
+"text": "And yesterday, I read my own tattoo.",
+"gap": 0.45
+},
+{
+"id": "brave",
+"who": "ARLO",
+"text": "It was supposed to say brave.",
+"gap": 0.45
+},
+{
+"id": "k5",
+"who": "TOWN",
+"text": "We know!",
+"gap": 0.45,
+"shout": 1,
+"crowd": 1,
+"tail": 1.7
+}
+]

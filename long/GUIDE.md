@@ -1,0 +1,16 @@
+# How to make a long episode (10-12 min, 1920x1080, 24 fps)
+Read PLAN.md, then ep1/story.js, ep1/sets.js and ep1/film.js in full: ep1 is the model. Never copy its jokes or plot.
+
+1. `cd long; bash ../studio/setup.sh` if node_modules or models are missing; link them: `ln -sfn ../studio/node_modules node_modules; ln -sfn ../studio/models models`. pip: kokoro-onnx soundfile scipy faster-whisper.
+2. Write `epN/story.js`. `L(who,text,opts)` is a spoken shot, `B(seconds,opts)` a silent one, `scene(set,positions,opts)` starts a scene. Aim for 150-165 lines and 230+ shots; cut 20% and re-read for rhythm.
+   Options: c camera ('cu|mcu|ms|fs:NAME', 'two:A,B', 'wide', or [px,py,pz,tx,ty,tz,fov] or a pair of those for a move), a acts, f moods, lk look, to (who the speaker looks at), m moves, p position/state changes that stay, g pause before the line, d pause after, mu music cue, fx [[sound,seconds]], sh shake, fadeIn, fadeOut. Any other flag is read by the set's tick() or film.js.
+3. `python3 tts.py epN` prints the length. It must be 10:00-12:00 with real story, never padding.
+4. Sets in `epN/sets.js` (reuse spring, lobby, office from ep1 by importing; build at least four new ones). New acts go in ACT.
+5. `./sheet.sh epN 0 28`, 28 56, ... and LOOK at every shot. `./pick.sh epN .7 12 40` for chosen ones. Usual faults: big Moss blocks a face, a head is cropped, a face in full profile, brown on dark.
+6. `python3 mix.py epN` and `python3 check.py epN` (the transcriber misses one-word lines; longer unclear lines are real problems: turn the music down there).
+7. `nohup ./build.sh epN > epN/build.log 2>&1 &` renders in parts, about two hours. Keep polling with sleeps under 10 minutes; if the machine stops, run it again and finished parts are kept.
+8. `bash finish.sh epN` makes final.mp4 under 95 MB (the uploader's limit is 100 MB). Watch contact sheets of the finished file and score the checklist in PLAN.md terms: story, hook, faces, sound, pacing, runtime. Fix anything under 7.
+9. Three thumbnails like ep1_thumb/film.js, 1280x720 under 2 MB. Biggest contrast of feelings, almost no text.
+10. `bash host.sh epN/final.mp4 name.mp4` prints a public URL (branches long-0..3 are reused in turn; never touch media-*).
+11. Upload with Windsor.ai (connector youtube, account 250947, upload_video): category_id "1", private with publish_at, NO #Shorts, honest description saying AI tools were used in making it, 10-15 tags. made_for_kids must be decided truthfully from the finished video. Then update_video_thumbnail. Log it in long/log.json.
+Limits: original characters only, no real people, brands or songs, advertiser friendly, no paid tools, never delete videos.

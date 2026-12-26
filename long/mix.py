@@ -1,0 +1,47 @@
+# python3 mix.py ep1 -> mix.wav (stereo, ducked music, effects from story.js fx/mu tags, automatic footsteps)
+import json,sys,subprocess,hashlib,os,numpy as np,soundfile as sf
+from synth import *
+ep=sys.argv[1];tm=json.load(open(ep+'/timing.json'));T=tm['T'];N=int((T+3)*SR)
+I=json.loads(subprocess.run(['node','--input-type=module','-e',f"import I from './{ep}/story.js';console.log(JSON.stringify(I.map(i=>({{fx:i.fx,mu:i.mu}}))))"],capture_output=True,text=True,check=True).stdout)
+v=sf.read(ep+'/voice.wav')[0];v=np.pad(v,(0,max(0,N-len(v))))[:N];fx=np.zeros((N,2));mu=np.zeros((N,2))
+def put(b,t,s,g=1,p=0):
+    i=int(t*SR);s=s[:max(0,N-i)];b[i:i+len(s),0]+=s*g*np.sqrt((1-p)/2)*1.41;b[i:i+len(s),1]+=s*g*np.sqrt((1+p)/2)*1.41
+# human crowd sounds from the character voices
+_k=None
+def shout(x,vo,sp,p):
+    global _k
+    f=f"{ep}/vc/s{hashlib.md5(f'{x}{vo}{sp}{p}'.encode()).hexdigest()[:10]}.wav"
+    if not os.path.exists(f):
+        from kokoro_onnx import Kokoro
+        _k=_k or Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin');a,sr=_k.create(x,voice=vo,speed=sp/p,lang='en-us');sf.write('/tmp/b.wav',a/abs(a).max()*.8,sr);subprocess.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/b.wav','-af',f'asetrate={int(sr*p)},aresample={SR}',f],check=True)
+    a=sf.read(f)[0];nzz=np.where(abs(a)>.02)[0];return a[nzz[0]:nzz[-1]]
+def group(kind):
+    L={'cheer':[("Yay!",'af_bella',1,1.12),("Woohoo!",'am_puck',1,1.05),("Hooray!",'am_adam',1,.9),("Yes!",'am_fenrir',1,1),("Yeah!",'af_sky',1,1.15),("Hooray!",'bm_daniel',1,1.05)],'screams':[("Aaaah!",'am_puck',1,1.2),("Aaaaah!",'af_bella',1,1.15),("Nooo!",'am_adam',1,.9),("Aaah! Help!",'bm_daniel',1,1.05)]}[kind]
+    for j,q in enumerate(L):yield (.02+.11*j*(1+.3*(j%2)),shout(*q),(-.7+1.4*j/(len(L)-1)))
+cuts=[]
+for i,(q,m) in enumerate(zip(I,tm['items'])):
+    t0,t1=m['t0'],m['t1']
+    if q.get('mu'):cuts.append((t0,q['mu']))
+    for n,d in q.get('fx') or []:
+        if n in('cheer','screams'):
+            for a,s,p in group(n):put(fx,t0+d+a,s,.17,p)
+            put(fx,t0+d,FX['cheerbed']() if n=='cheer' else FX['argue']()*.6,.7)
+        elif n=='scream':put(fx,t0+d,shout("Aaaaaah!",'bm_george',1,1.0),.4)
+        elif n in('steps','steps2','slowsteps'):
+            g={'steps':.36,'steps2':.21,'slowsteps':.55}[n];x=t0+d
+            while x<t1-.1:put(fx,x,step(.8+.4*R.random()),1.2 if n!='steps2' else .9,.1*(R.random()-.5));x+=g
+        elif n in('rush','furnace','rain'):
+            s=FX[n]();s=np.tile(s,3)[:int((t1-t0+.3)*SR)] if t1-t0>len(s)/SR else s[:int((t1-t0+.3)*SR)];put(fx,t0+d,env(s,.12,.3))
+        else:put(fx,t0+d,FX[n](),1,.25*(R.random()-.5))
+cuts.append((T,'stop'))
+for (a,n),(b,_) in zip(cuts,cuts[1:]):
+    if n=='stop':continue
+    s=cue(n,b-a);L=s;put(mu,a,L,{'march':.62,'tense':.8,'chase':.85}.get(n,1))
+# small room for effects and music
+ir=np.exp(-tt(.9)*7)*nz(.9);ir=lp(ir,4200);ir/=np.sqrt((ir**2).sum())
+for b,w in((fx,.1),(mu,.2)):
+    for c in(0,1):b[:,c]+=fftconvolve(b[:,c],np.roll(ir,c*400),'full')[:N]*w
+e=lp((abs(v)>.015).astype(float),3);e=np.clip(e*1.5,0,1)
+rms=lambda x:np.sqrt((x[abs(x)>1e-4]**2).mean());mu*=.05/rms(mu)
+o=v[:,None]*1.0+fx*(.58*(1-.5*e))[:,None]+mu*(1.1*(1-.68*e))[:,None];o=o[:int(T*SR)];o[-SR:]*=np.linspace(1,0,SR)[:,None];o=np.tanh(o*1.15)*.9
+sf.write(ep+'/mix.wav',o,SR);print('voice',rms(v),'music',rms(mu),'fx',rms(fx),'peak',abs(o).max())

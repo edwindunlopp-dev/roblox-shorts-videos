@@ -8,3 +8,10 @@ studio/ep[2-9]*/scene.js
 studio/ep1[0-9]*/scene.js
 __pycache__/
 studio/ep*/l.txt
+long/node_modules
+long/models
+long/*/st/
+long/*/vc/
+long/*/l.txt
+long/*/pass*
+long/test/

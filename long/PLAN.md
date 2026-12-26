@@ -1,0 +1,71 @@
+# The Unbothered Capy - series plan
+
+One line: a capybara who is never worried walks into other people's emergencies, and his calm changes everything.
+
+## Why this direction (YouTube pages read on 2026-12-26)
+- A clear premise in the title wins. "The Cat Who Became a Tiger King!" (10:24, Mama Toons) had 30M views in 2 months. GNOME SHOW pilot (15:10) had 4.6M in 8 months. "That's Not My Patient" had 5.2M in 3 months.
+- Generic capybara cartoons do not travel: most results had 45 to 2,500 views. A cute animal is not a premise.
+- Leaders publish slowly: Alan Becker 11-33M views per long video, roughly one a month. Simon's Cat full compilations 170K-2.4M.
+- Adults watch when jokes are about their lives (work, bosses, being ignored).
+
+## Five niches considered
+1. Workplace and adult-life satire with animals (CHOSEN: strong premise, relatable, new sets every week)
+2. Rags-to-riches animal melodrama (huge views, but crowded and very repetitive)
+3. Wordless slapstick (travels well, needs much finer animation than we can do yet)
+4. Fantasy adventure serial (loyal fans, hard for new viewers to enter)
+5. Horror stories (big views, clashes with the channel's tone)
+
+## Cast (looks are locked in cast.js)
+- MOSS, capybara. Never worried. Speaks in one to four words. Folded striped towel on his head. It fell once, for Pim. Never let it fall for a joke.
+- PIM, raccoon. Worried since birth, brilliant at plans, now runs the bathhouse. Yellow tie.
+- MR. VELVET, cat. Built a tower because he was cold. Now soaks in the spring and keeps Moss's towel. Proud, dramatic, trying.
+- GWEN, goose, front desk. Takes everything literally. DOLORES, tortoise, paperwork, very slow, always right in the end.
+- BERT, frog, neighbour and gossip. Office animals: Pig, Rabbit, Duck, Bear, Fox, Sheep. The PLANT is vice president.
+
+## Story rules
+- One impossible situation, clear in one sentence. Cold open on the worst moment, then go back.
+- Moss wants one small thing. Everyone reads his calm as genius, menace or madness.
+- One real feeling per episode, planted early, paid off late. Never manufactured sadness.
+- Every episode: new main set, new problem, new shape. Do not reuse the "promoted by mistake" engine.
+
+## 30 episode ideas, ranked by my estimate of click appeal (an opinion, not data)
+1. This Capybara Can't Be Fired (made)
+2. The Door at the Bottom of the Pool (somebody has been knocking for 200 years, very politely)
+3. He Won a War by Falling Asleep
+4. This Capybara Accidentally Joined a Heist
+5. The Hotel That Won't Let You Leave (the owner is lonely)
+6. He Was Declared a King. He Wanted a Sandwich.
+7. The Bomb Squad's Calmest Member
+8. This Raccoon Has 400 Backup Plans (all are needed in one day)
+9. The Dragon Who Was Afraid of Visitors
+10. They Sent the Wrong Capybara to Space
+11. The Judge Who Couldn't Decide
+12. He Got Haunted. He Offered It Tea.
+13. The Restaurant With One Terrible Review
+14. The Town That Lost Tuesday
+15. The Cat Who Tried to Be Nice for One Day (Velvet)
+16. This Capybara Is on Trial for Sitting
+17. The Loudest Library in the World
+18. The Lighthouse Nobody Turned Off
+19. A Goose Follows Every Rule (Gwen gets an old rulebook)
+20. The Machine That Predicts Bad Days
+21. The Tortoise Who Started a Race in 1950
+22. The World's Worst Magician Is Actually Magic
+23. The Train With No Last Stop
+24. The Plant Runs for Mayor
+25. He Inherited a Haunted Vending Machine
+26. The Ghost Who Can't Scare Anyone
+27. The Villain's Day Off
+28. Everybody Forgot Pim's Birthday (nobody forgot)
+29. The Snowstorm That Moved In
+30. The Day Moss Was Worried (season finale: the towel falls again)
+
+## First 30 days (Sundays, 11:00 AM Mountain)
+| Date | Episode |
+|---|---|
+| Dec 27 | 1. This Capybara Can't Be Fired |
+| Jan 3 | 2. The Door at the Bottom of the Pool |
+| Jan 10 | 4. This Capybara Accidentally Joined a Heist |
+| Jan 17 | 5. The Hotel That Won't Let You Leave |
+| Jan 24 | 6. He Was Declared a King. He Wanted a Sandwich. |
+One a week, not one a day: each needs about two hours of rendering plus writing and checking, and YouTube removes monetization from whole channels for mass-produced, look-alike videos. Skip a week rather than publish a weak one.

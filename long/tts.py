@@ -1,0 +1,33 @@
+# python3 tts.py ep1  -> timing.json, voice.wav, captions.srt. Voices: local Kokoro, free.
+import json,sys,subprocess,hashlib,os,numpy as np,soundfile as sf
+from kokoro_onnx import Kokoro
+ep=sys.argv[1];FPS=24;SR=48000
+V={'MOSS':('am_onyx+bm_lewis',.92,.9),'PIM':('am_puck+am_liam',1.14,1.1),'VELVET':('bm_george+bm_fable',1.0,.98),'GWEN':('af_nova+bf_isabella',1.1,1.04),'DOLORES':('bf_emma',.68,.86),'BERT':('am_echo+bm_daniel',1.1,1.12),'PIG':('am_fenrir+am_adam',1.08,.92),'RAB':('af_bella+af_sky',1.12,1.1),'DUCK':('am_eric+bm_daniel',1.15,1.08),'BEAR':('am_adam+am_onyx',.96,.84),'SHEEP':('bm_lewis+am_echo',.98,1.1),'FOX':('am_liam',1.05,1.0)}
+GB={'VELVET','DOLORES'}
+items=json.loads(subprocess.run(['node','--input-type=module','-e',f"import I from './{ep}/story.js';console.log(JSON.stringify(I.map(i=>({{w:i.w,x:i.x,g:i.g,d:i.d}}))))"],capture_output=True,text=True,check=True).stdout)
+k=None;os.makedirs(ep+'/vc',exist_ok=True);t=0;out=[];voice=[];env=[];srt=[]
+def say(w,x):
+    global k
+    v,sp,p=V[w];h=hashlib.md5(f'{V[w]}{x}'.encode()).hexdigest()[:12];f=f'{ep}/vc/{h}.wav'
+    if not os.path.exists(f):
+        k=k or Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin')
+        st=sum(k.get_voice_style(q) for q in v.split('+'))/len(v.split('+'))
+        a,sr=k.create(x,voice=st,speed=sp/p,lang='en-gb' if w in GB else 'en-us')
+        nz=np.where(abs(a)>.012)[0];a=a[max(0,nz[0]-400):nz[-1]+1400];a[-600:]*=np.linspace(1,0,600);a=a*(.11/np.sqrt((a[abs(a)>.02]**2).mean()));sf.write('/tmp/a.wav',np.clip(a,-1,1),sr)
+        subprocess.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/a.wav','-af',f'asetrate={int(sr*p)},aresample={SR},highpass=f=70,treble=g=1.5:f=5000',f],check=True)
+    return sf.read(f)[0]
+q=lambda s:round(s*FPS)/FPS
+for i in items:
+    o={'t0':t}
+    if i.get('w'):
+        a=say(i['w'],i['x']);vs=q(t+(i.get('g') if i.get('g') is not None else .18));o['vs']=vs;o['ve']=vs+len(a)/SR;o['eo']=len(env);n=int(len(a)/SR*FPS)+2
+        e=[float(np.sqrt((a[int(j*SR/FPS):int((j+1)*SR/FPS)]**2).mean())) if int((j)*SR/FPS)<len(a)-10 else 0 for j in range(n)];mx=max(e);env+=[round(min(1,x/mx*1.15),2) if x/mx>.12 else 0 for x in e]
+        voice.append((vs,a));end=q(o['ve']+(i.get('d') if i.get('d') is not None else .22));srt.append((vs,o['ve'],i['x']))
+    else:end=q(t+i['d'])
+    o['t1']=end;t=end;out.append(o)
+T=t;b=np.zeros(int((T+1)*SR))
+for s,a in voice:j=int(s*SR);b[j:j+len(a)]+=a
+sf.write(ep+'/voice.wav',b,SR);json.dump({'T':T,'frames':round(T*FPS),'items':out,'env':env},open(ep+'/timing.json','w'))
+f=lambda s:f'{int(s//3600):02}:{int(s%3600//60):02}:{int(s%60):02},{int(s%1*1000):03}'
+open(ep+'/captions.srt','w').write('\n'.join(f'{i+1}\n{f(s)} --> {f(e+.15)}\n{x}\n' for i,(s,e,x) in enumerate(srt)))
+print('LENGTH',T,'=',int(T//60),'min',round(T%60,1),'s; lines',len(srt),'shots',len(out))

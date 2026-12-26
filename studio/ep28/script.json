@@ -1,0 +1,338 @@
+[
+ {
+  "id": "rule",
+  "who": "MARN",
+  "text": "In this town, nobody can open a present.",
+  "gap": 0.05,
+  "at": 0.05
+ },
+ {
+  "id": "you1",
+  "who": "TOWN",
+  "text": "You shouldn't have!",
+  "gap": 0.12,
+  "crowd": 1,
+  "shout": 1,
+  "at": 2.357,
+  "p": 1.04,
+  "sp": 0.93,
+  "post": 1500
+ },
+ {
+  "id": "car",
+  "who": "MARN",
+  "text": "My neighbor got a car.",
+  "gap": 0.2,
+  "at": 3.516
+ },
+ {
+  "id": "car2",
+  "who": "MARN",
+  "text": "He's pretty sure it's a car.",
+  "gap": 0.35,
+  "at": 5.015
+ },
+ {
+  "id": "hus",
+  "who": "MARN",
+  "text": "My cousin's husband is still wrapped.",
+  "gap": 0.25,
+  "at": 6.508
+ },
+ {
+  "id": "hus2",
+  "who": "MARN",
+  "text": "She says he's a great listener.",
+  "gap": 0.4,
+  "at": 8.669
+ },
+ {
+  "id": "bank",
+  "who": "MARN",
+  "text": "And the bank got something in 2004.",
+  "gap": 0.3,
+  "at": 10.526
+ },
+ {
+  "id": "bank2",
+  "who": "MARN",
+  "text": "It's bigger now.",
+  "gap": 0.55,
+  "at": 13.23
+ },
+ {
+  "id": "im",
+  "who": "MARN",
+  "text": "I'm Marnie. I'm 34. I run the returns desk.",
+  "gap": 0.45,
+  "at": 14.553
+ },
+ {
+  "id": "quiet",
+  "who": "MARN",
+  "text": "It's quiet.",
+  "gap": 0.5,
+  "at": 18.042
+ },
+ {
+  "id": "dad",
+  "who": "MARN",
+  "text": "My dad gave me this when I was eight.",
+  "gap": 0.35,
+  "at": 19.124
+ },
+ {
+  "id": "know",
+  "who": "MARN",
+  "text": "I just want to know what it is.",
+  "gap": 0.15,
+  "at": 21.031
+ },
+ {
+  "id": "shake",
+  "who": "MARN",
+  "text": "So I shook it.",
+  "gap": 0.3,
+  "at": 22.715
+ },
+ {
+  "id": "sound",
+  "who": "MARN",
+  "text": "It didn't make a sound.",
+  "gap": 1.15,
+  "at": 24.715
+ },
+ {
+  "id": "you2",
+  "who": "TOWN",
+  "text": "You shouldn't have!",
+  "gap": 0.2,
+  "crowd": 1,
+  "shout": 1,
+  "at": 25.965,
+  "p": 1.04,
+  "sp": 0.93,
+  "post": 1500
+ },
+ {
+  "id": "xray",
+  "who": "MARN",
+  "text": "So I got it an X-ray.",
+  "gap": 0.3,
+  "at": 27.224
+ },
+ {
+  "id": "xray2",
+  "who": "MARN",
+  "text": "The X-ray came back gift wrapped.",
+  "gap": 0.55,
+  "at": 29.004
+ },
+ {
+  "id": "burg",
+  "who": "MARN",
+  "text": "So I left my door open for a burglar.",
+  "gap": 0.35,
+  "at": 31.056
+ },
+ {
+  "id": "burg2",
+  "who": "MARN",
+  "text": "He left me a present.",
+  "gap": 0.9,
+  "at": 33.852
+ },
+ {
+  "id": "you3",
+  "who": "TOWN",
+  "text": "You shouldn't have!",
+  "gap": 0.3,
+  "crowd": 1,
+  "shout": 1,
+  "at": 35.238,
+  "p": 1.04,
+  "sp": 0.93,
+  "post": 1500
+ },
+ {
+  "id": "night",
+  "who": "MARN",
+  "text": "That night, one light was still on. The gift wrap counter.",
+  "gap": 0.6,
+  "at": 36.797
+ },
+ {
+  "id": "hat",
+  "who": "MARN",
+  "text": "Hattie has wrapped every present in this town.",
+  "gap": 0.3,
+  "at": 40.124
+ },
+ {
+  "id": "ask",
+  "who": "MARN",
+  "text": "I said, mine doesn't make a sound.",
+  "gap": 0.35,
+  "at": 42.538
+ },
+ {
+  "id": "fac",
+  "who": "HATT",
+  "text": "That was the year the factory closed.",
+  "gap": 1.0,
+  "at": 45.343
+ },
+ {
+  "id": "eve",
+  "who": "HATT",
+  "text": "Christmas Eve, your dad came in with an empty box.",
+  "gap": 0.5,
+  "at": 48.086
+ },
+ {
+  "id": "only",
+  "who": "RAY",
+  "text": "Don't tell anybody. I'm the only one.",
+  "gap": 0.5,
+  "at": 51.489
+ },
+ {
+  "id": "next",
+  "who": "HATT",
+  "text": "Then the next one came in.",
+  "gap": 0.7,
+  "at": 54.613
+ },
+ {
+  "id": "two",
+  "who": "HATT",
+  "text": "Two hundred empty boxes.",
+  "gap": 0.8,
+  "at": 57.076
+ },
+ {
+  "id": "each",
+  "who": "HATT",
+  "text": "And every one of them thought they were the only one.",
+  "gap": 0.35,
+  "at": 59.429
+ },
+ {
+  "id": "paint",
+  "who": "HATT",
+  "text": "So I painted a sign.",
+  "gap": 0.6,
+  "at": 62.691
+ },
+ {
+  "id": "emp",
+  "who": "MARN",
+  "text": "So it's empty.",
+  "gap": 0.9,
+  "at": 65.283
+ },
+ {
+  "id": "was",
+  "who": "HATT",
+  "text": "It was when he came in.",
+  "gap": 0.8,
+  "at": 66.979
+ },
+ {
+  "id": "wish",
+  "who": "HATT",
+  "text": "I asked him what he wished was in there. And I wrote it down.",
+  "gap": 0.5,
+  "at": 69.013
+ },
+ {
+  "id": "open",
+  "who": "HATT",
+  "text": "Open it, honey.",
+  "gap": 0.5,
+  "at": 73.14
+ },
+ {
+  "id": "read",
+  "who": "MARN",
+  "text": "Your dad wanted this to be a drum set.",
+  "gap": 2.2,
+  "at": 76.604
+ },
+ {
+  "id": "read2",
+  "who": "MARN",
+  "text": "He talked about you for an hour.",
+  "gap": 0.7,
+  "at": 79.152
+ },
+ {
+  "id": "morn",
+  "who": "MARN",
+  "text": "By morning, everybody was opening everything.",
+  "gap": 1.9,
+  "at": 82.511
+ },
+ {
+  "id": "too",
+  "who": "RAY",
+  "text": "You too?",
+  "gap": 1.7,
+  "at": 86.668
+ },
+ {
+  "id": "pcar",
+  "who": "MARN",
+  "text": "It was not a car.",
+  "gap": 1.5,
+  "at": 88.981
+ },
+ {
+  "id": "phus",
+  "who": "MARN",
+  "text": "The husband was a lamp.",
+  "gap": 0.6,
+  "at": 90.5
+ },
+ {
+  "id": "phus2",
+  "who": "MARN",
+  "text": "They're staying together.",
+  "gap": 0.4,
+  "at": 92.031
+ },
+ {
+  "id": "ppup",
+  "who": "MARN",
+  "text": "And in 2004, that was a puppy.",
+  "gap": 0.45,
+  "at": 93.546
+ },
+ {
+  "id": "last",
+  "who": "MARN",
+  "text": "Then Dad gave me one more present.",
+  "gap": 0.8,
+  "at": 96.469
+ },
+ {
+  "id": "last2",
+  "who": "MARN",
+  "text": "Twenty six years late.",
+  "gap": 0.3,
+  "at": 98.397
+ },
+ {
+  "id": "you4",
+  "who": "TOWN",
+  "text": "You shouldn't have!",
+  "gap": 2.6,
+  "crowd": 1,
+  "shout": 1,
+  "tail": 1.935,
+  "at": 102.234,
+  "p": 1.04,
+  "sp": 0.93,
+  "post": 1500
+ }
+]

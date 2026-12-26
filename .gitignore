@@ -15,3 +15,4 @@ long/*/vc/
 long/*/l.txt
 long/*/pass*
 long/test/
+!long/*_thumb/thumb*.jpg

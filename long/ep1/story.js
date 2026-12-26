@@ -293,8 +293,8 @@ B(1.8,{workers:8,plantvp:1,c:[[-6.2,1.7,2.4,-6.2,1.5,-3,30],[-6.2,1.7,1.8,-6.2,1
 scene('spring',{MOSS:at(-.9,.7,.15,{mode:'soak',y:-.35,mood:'soft'}),PIM:at(1.5,.7,-.25,{mode:'soak',y:-.05,mood:'soft'}),VELVETWET:at(-3.5,-.4,.35,{mode:'soak',y:.05,mood:'soft'}),BERT:at(3.9,-.2,-.45,{mode:'soak',y:-.1,mood:'happy'})},{night:1,vt:1,nohat2:1});
 B(3.4,{mu:'calm2',c:[[0,7,20,0,7,-14,38],[0,3.4,12.4,0,1.8,-2,34]],fx:[['crickets',0],['crickets',1.6]],fadeIn:.5});
 L('PIM',"Moss? When it was about to explode, were you worried? Even a little?",{c:'mcu:PIM',to:'MOSS',f:{PIM:'neutral'}});
-L('MOSS',"No.",{c:'cu:MOSS',to:'PIM',g:.8,d:.8});
-L('MOSS',"Just before that.",{c:'cu:MOSS',to:'PIM',f:{MOSS:'soft'},g:.3,d:.8});
+L('MOSS',"No.",{c:'mcu:MOSS',dy:-.2,to:'PIM',g:.8,d:.8});
+L('MOSS',"Just before that.",{c:'mcu:MOSS',z:.9,dy:-.2,to:'PIM',f:{MOSS:'soft'},g:.3,d:.8});
 B(3.0,{c:'cu:PIM',f:{PIM:'soft'},lk:{PIM:'MOSS'},tear:1});
 B(3.4,{c:[[.3,2.2,8.4,.3,1.4,0,32],[.3,2.2,7.9,.3,1.4,0,32]],lk:{PIM:[1,3,6],MOSS:[0,3,6]},a:{MOSS:'nap'}});
 // teaser

@@ -1,0 +1,4 @@
+-rw-r--r-- 1 root root 92990815 Dec 26 04:42 ep1/final.mp4
+stream|codec_name=h264|width=1920|height=1080|r_frame_rate=24/1
+stream|codec_name=aac|r_frame_rate=0/0
+format|duration=602.875000|size=92990815

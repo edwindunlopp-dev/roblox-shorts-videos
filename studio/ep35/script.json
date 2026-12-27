@@ -1,0 +1,352 @@
+[
+{
+"id": "rule",
+"who": "BARR",
+"gap": 0.05,
+"text": "In this town, nobody is allowed to lie."
+},
+{
+"id": "swe",
+"who": "BARR",
+"gap": 0.2,
+"text": "Nice sweater, right?"
+},
+{
+"id": "t1",
+"who": "TOWN",
+"gap": 0.3,
+"text": "Honestly? No!",
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "hou",
+"who": "BARR",
+"gap": 0.35,
+"text": "My neighbor's selling her house."
+},
+{
+"id": "sme",
+"who": "BARR",
+"gap": 0.25,
+"text": "The sign says, there's a smell."
+},
+{
+"id": "dog",
+"who": "BARR",
+"gap": 0.55,
+"text": "Our dog is not a good boy."
+},
+{
+"id": "med",
+"who": "BARR",
+"gap": 0.35,
+"text": "He's a medium boy."
+},
+{
+"id": "bir",
+"who": "BARR",
+"gap": 0.65,
+"text": "And our birthday cards just say,"
+},
+{
+"id": "fas",
+"who": "BARR",
+"gap": 0.3,
+"text": "that went fast."
+},
+{
+"id": "im",
+"who": "BARR",
+"gap": 0.6,
+"text": "I'm Barry. I'm 34. I knitted this sweater."
+},
+{
+"id": "hor",
+"who": "BARR",
+"gap": 0.55,
+"text": "It's a horse."
+},
+{
+"id": "one",
+"who": "BARR",
+"gap": 0.9,
+"text": "I just want one person to say it's nice."
+},
+{
+"id": "t2",
+"who": "TOWN",
+"gap": 0.25,
+"text": "Honestly? No!",
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "mom",
+"who": "BARR",
+"gap": 0.45,
+"text": "So I asked my mom."
+},
+{
+"id": "com",
+"who": "MAMA",
+"gap": 0.7,
+"text": "Compared to what?"
+},
+{
+"id": "sca",
+"who": "BARR",
+"gap": 0.75,
+"text": "So I gave it to a scarecrow."
+},
+{
+"id": "off",
+"who": "BARR",
+"gap": 0.5,
+"text": "By morning, he had taken it off."
+},
+{
+"id": "con",
+"who": "BARR",
+"gap": 0.7,
+"text": "So I entered a sweater contest."
+},
+{
+"id": "sec",
+"who": "BARR",
+"gap": 0.35,
+"text": "Nobody else entered. I came in second."
+},
+{
+"id": "yar",
+"who": "BARR",
+"gap": 0.65,
+"text": "First place was the yarn."
+},
+{
+"id": "nig",
+"who": "BARR",
+"gap": 0.65,
+"text": "That night, only the burger stand was open."
+},
+{
+"id": "ver",
+"who": "BARR",
+"gap": 0.35,
+"text": "And Vern was there. Like every Tuesday."
+},
+{
+"id": "who",
+"who": "BARR",
+"gap": 0.4,
+"text": "I asked him who made this rule."
+},
+{
+"id": "wif",
+"who": "VERN",
+"gap": 0.7,
+"text": "My wife."
+},
+{
+"id": "mea",
+"who": "VERN",
+"gap": 0.6,
+"text": "For thirty years, every Tuesday, she made me meatloaf."
+},
+{
+"id": "bes",
+"who": "VERN",
+"gap": 0.4,
+"text": "And I'd say, best in the world."
+},
+{
+"id": "rec",
+"who": "VERN",
+"gap": 0.45,
+"text": "Then she found the receipts."
+},
+{
+"id": "bur",
+"who": "BARR",
+"gap": 0.6,
+"text": "One burger. Every Tuesday. Nine o'clock."
+},
+{
+"id": "sig",
+"who": "VERN",
+"gap": 0.7,
+"text": "That sign went up the next morning."
+},
+{
+"id": "did",
+"who": "BARR",
+"gap": 0.7,
+"text": "Vern. Did you ever like the meatloaf?"
+},
+{
+"id": "hno",
+"who": "VERN",
+"gap": 1.0,
+"text": "Honestly? No.",
+"sp": 0.85
+},
+{
+"id": "why",
+"who": "BARR",
+"gap": 0.55,
+"text": "Then why did you eat it?"
+},
+{
+"id": "hap",
+"who": "VERN",
+"gap": 0.9,
+"text": "She looked so happy when I did.",
+"sp": 0.86
+},
+{
+"id": "vrn",
+"who": "MARG",
+"gap": 1.6,
+"text": "Vernon!",
+"caption": "Vernon."
+},
+{
+"id": "hat",
+"who": "MARG",
+"gap": 0.9,
+"text": "I hated making it."
+},
+{
+"id": "wha",
+"who": "VERN",
+"gap": 0.7,
+"text": "You what?"
+},
+{
+"id": "oni",
+"who": "MARG",
+"gap": 0.45,
+"text": "The onions. The smell."
+},
+{
+"id": "wmy",
+"who": "VERN",
+"gap": 0.6,
+"text": "Then why did you make it?"
+},
+{
+"id": "hp2",
+"who": "MARG",
+"gap": 1.1,
+"text": "You looked so happy when you ate it.",
+"sp": 0.86
+},
+{
+"id": "nob",
+"who": "BARR",
+"gap": 1.9,
+"text": "Thirty years."
+},
+{
+"id": "lik",
+"who": "BARR",
+"gap": 0.45,
+"text": "And nobody in that house ever liked meatloaf."
+},
+{
+"id": "loo",
+"who": "BARR",
+"gap": 1.3,
+"text": "Then Marge looked at my sweater."
+},
+{
+"id": "bea",
+"who": "MARG",
+"gap": 1.5,
+"text": "That's a beautiful horse.",
+"sp": 0.86
+},
+{
+"id": "fir",
+"who": "BARR",
+"gap": 1.3,
+"text": "That was the first lie in nine years."
+},
+{
+"id": "day",
+"who": "BARR",
+"gap": 0.45,
+"text": "I think about it every day."
+},
+{
+"id": "kep",
+"who": "BARR",
+"gap": 0.9,
+"text": "Marge kept the house."
+},
+{
+"id": "sti",
+"who": "BARR",
+"gap": 0.35,
+"text": "There's still a smell."
+},
+{
+"id": "goo",
+"who": "BARR",
+"gap": 0.55,
+"text": "Somebody finally told the dog he's a good boy."
+},
+{
+"id": "alr",
+"who": "BARR",
+"gap": 0.45,
+"text": "He already knew."
+},
+{
+"id": "nin",
+"who": "BARR",
+"gap": 0.6,
+"text": "Our cards say, you don't look a day over ninety."
+},
+{
+"id": "six",
+"who": "BARR",
+"gap": 0.4,
+"text": "He's fifty."
+},
+{
+"id": "fou",
+"who": "BARR",
+"gap": 0.3,
+"text": "Now everybody has a sweater. I made four hundred."
+},
+{
+"id": "qui",
+"who": "BARR",
+"gap": 0.45,
+"text": "Do you really like them?"
+},
+{
+"id": "t3",
+"who": "TOWN",
+"gap": 0.55,
+"text": "Honestly? Yes!",
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "ldk",
+"who": "BARR",
+"gap": 0.6,
+"text": "They look so happy."
+},
+{
+"id": "end",
+"who": "BARR",
+"gap": 1.0,
+"text": "I hate knitting.",
+"tail": 1.5,
+"sp": 0.94,
+"post": 200
+}
+]

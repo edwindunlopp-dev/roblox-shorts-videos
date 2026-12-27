@@ -1,0 +1,12 @@
+voice 0.08253609577603954 music 0.05010155519598846 fx 0.0798307358881418 peak 0.775644484208473
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+HTTP Error 429 thrown while requesting GET https://huggingface.co/api/models/Systran/faster-whisper-base.en/xet-read-token/3d3d5dee26484f91867d81cb899cfcf72b96be6c
+Rate limited. Waiting 47.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/Systran/faster-whisper-base.en/resolve/3d3d5dee26484f91867d81cb899cfcf72b96be6c/tokenizer.json
+Rate limited. Waiting 47.0s before retry [Retry 1/5].
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+ 184.6 0.50 | No. | no its
+ 397.8 0.18 | Oh. | everybody
+ 486.1 0.57 | Eat. | wait
+ 548.5 0.59 | ...spoon. | a spoon soon
+lines 175 unclear 4

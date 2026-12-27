@@ -39,6 +39,19 @@ def crowd(d,f=1,n=14):
     for k in range(n):o=o+bp(nz(d),(260+k*37)*f,(420+k*70)*f)*(.4+.6*np.maximum(0,np.sin(2*np.pi*(1.3+.37*k)*x+k*2)))
     return nm(env(o,.12,.5))
 FX={
+ # episode 3
+ 'ping':lambda:nm(join((0,bell(93,.5)),(.12,bell(98,.9))))*.42,'tap':lambda:sw(900,500,.05)*np.exp(-tt(.05)*60)*.3,
+ 'deflate':lambda:nm(sw(520,120,1.6)*(1+.5*np.sin(2*np.pi*18*tt(1.6)))*np.hanning(int(1.6*SR))+.3*bp(nz(1.6),600,2400)*np.hanning(int(1.6*SR)))*.28,'inflate':lambda:nm(sw(220,900,.35)*np.hanning(int(.35*SR)))*.4,
+ 'fanlow':lambda:nm(join(*[(a,brass(n,d)) for a,n,d in((0,55,.18),(.22,60,.18),(.44,64,.7))]))*.32,'hiss':lambda:nm(env(hp(nz(1.8),2500),.1,1))*.18,'pour':lambda:nm(env(bp(nz(.9),500,2600)*(1+.5*np.sin(2*np.pi*14*tt(.9))),.1,.3))*.25,
+ 'slurp':lambda:nm(bp(nz(.55),700,3600)*(.4+.6*(np.sin(2*np.pi*(26*tt(.55)+14*tt(.55)**2))>0))*np.linspace(.3,1,int(.55*SR))*np.minimum(1,(.55-tt(.55))*22))*.3,'gulp':lambda:nm(sw(300,130,.16)*np.exp(-tt(.16)*12))*.4,
+ 'honk':lambda:nm(env(np.sign(np.sin(2*np.pi*392*tt(.28)))+np.sign(np.sin(2*np.pi*494*tt(.28))),.01,.06))*.13,'skid':lambda:nm(env(bp(np.sign(np.sin(2*np.pi*np.cumsum(900+180*np.sin(2*np.pi*7*tt(.7)))/SR))+.6*nz(.7),700,3200),.03,.3))*.2,
+ 'engine':lambda:nm(env(lp(np.sign(np.sin(2*np.pi*np.cumsum(38+2.5*np.sin(2*np.pi*1.7*tt(5)))/SR))*(.6+.4*np.sin(2*np.pi*9.5*tt(5))),240),.12,.3))*.15,'wind':lambda:nm(env(bp(nz(5),260,1100)*(.5+.5*np.sin(2*np.pi*.35*tt(5)+1)),.25,.5))*.3,
+ 'windlow':lambda:nm(env(bp(nz(3),180,600)*(.4+.6*np.sin(2*np.pi*.33*tt(3))**2),.4,.9))*.25,'waves':lambda:nm(env(lp(nz(6),900)*(.25+.75*np.sin(np.pi*tt(6)/3)**2),.4,.6))*.2,'wavebig':lambda:nm(env(lp(nz(2.4),1600)*np.hanning(int(2.4*SR)),.2,.8))*.5,
+ 'fire':lambda:nm(env(.35*lp(nz(5),320)+sum((lambda q:np.pad(q,(int(a*SR),5*SR-int(a*SR)-len(q))))(bp(nz(.04),900,5000)*np.exp(-tt(.04)*110)*R.random()*2) for a in np.sort(R.uniform(0,4.8,34))),.2,.4))*.17,
+ 'gull':lambda:nm(join(*[(a,sw(1500,980,.26)*np.hanning(int(.26*SR))+.4*sw(3000,1960,.26)*np.hanning(int(.26*SR))) for a in(0,.32,.6)]))*.12,'chicks':lambda:nm(join(*[(a,sw(2700+400*(i%3),3500,.07)*np.hanning(int(.07*SR))) for i,a in enumerate((0,.13,.21,.4,.5,.72,.8))]))*.2,
+ 'stomp':lambda:nm(sw(90,30,.6)*np.exp(-tt(.6)*7)+.5*lp(nz(.6),240)*np.exp(-tt(.6)*12))*1.0,'stompy':lambda:nm(sw(120,45,.35)*np.exp(-tt(.35)*12)+.4*bp(nz(.35),200,1600)*np.exp(-tt(.35)*30)+.12*np.pad(bell(100,.25),(int(.05*SR),int(.05*SR))))*.7,
+ 'roar':lambda:nm(env(lp(np.sign(np.sin(2*np.pi*np.cumsum(82+20*np.sin(np.pi*tt(1.3)/1.3)+6*np.sin(2*np.pi*23*tt(1.3)))/SR))+.8*nz(1.3),900),.08,.5))*.75,
+ 'laugh':lambda:nm(join(*[(i*.17,bp(np.sign(np.sin(2*np.pi*(150-i*3)*tt(.12)))*np.hanning(int(.12*SR)),300,1400)) for i in range(9)]))*.16,
  'alarm':lambda:nm(np.concatenate([sw(520,880,.42),sw(880,520,.42)]*2)*.6+.25*np.sign(np.concatenate([sw(520,880,.42),sw(880,520,.42)]*2)))*.32,
  'thud':lambda:nm(sw(130,38,.5)*np.exp(-tt(.5)*8)+.4*lp(nz(.5),500)*np.exp(-tt(.5)*24))*.9,
  'birds':lambda:sum((lambda b:np.pad(b,(int(a*SR),int(2.2*SR)-int(a*SR)-len(b))))(np.sin(2*np.pi*(f*tt(.14)+240*np.sin(2*np.pi*24*tt(.14))/24))*np.sin(np.pi*tt(.14)/.14)) for a,f in((.1,3100),(.32,3500),(.5,3000),(1.3,2700),(1.5,3300)))*.12,
@@ -169,6 +182,31 @@ def cue(name,D):
             t+=3.1;i+=1
     elif name=='chase2':song(156,[Em,C,G,(47,(59,63,66))],[(76,.5),(79,.5),(78,.5),(76,.5),(83,1),(81,.5),(79,.5),(78,1),(74,1),(71,1),(None,1)],clar,.13,pizz,.13,sty='drive')
     elif name=='finale2':song(116,[(50,(62,66,69)),(43,(62,67,71)),(45,(61,64,69)),(50,(62,66,69))],[(78,.5),(79,.5),(81,1),(78,1),(74,1),(76,.5),(78,.5),(79,1),(76,2),(None,1),(81,.5),(83,.5),(86,2)],flute,.11,uke,.11,sty='bossa')
+    # ---- episode 3: a swinging bistro, a night detective, five kinds of road, and one tune ('heart') that the party plays fast
+    elif name=='bistro':song(172,[F,Dm,(43,(58,62,65)),C],[(77,1),(76,1),(77,1),(81,2),(77,1),(74,1),(72,1),(74,1),(77,3),(74,2),(70,1),(67,1),(70,1),(74,1),(72,2),(76,1),(79,3)],lambda n,d:clar(n,d)+.35*clar(n-.12,d),.085,pizz,.1,sty='waltz2')
+    elif name=='title':
+        for i,(q,n) in enumerate(((0,(41,53,60,65)),(.55,(40,52,58,64)),(1.1,(38,50,57,62)))):[a(q,brass(m,.5 if i<2 else 1.7),.1) for m in n];a(q,kick(),.6)
+    elif name=='case':song(88,[Dm,Dm,(43,(58,62,65)),(45,(57,61,67))],[(69,1.5),(68,.5),(65,1),(62,1),(None,2),(64,.5),(65,.5),(61,1),(62,3),(None,1)],lambda n,d:brass(n-5,d)*.7,.1,lambda n:marimba(n-12),.12,sty='walk')
+    elif name=='road':song(138,[(43,(59,62,67)),(48,(60,64,67)),(43,(59,62,67)),(50,(57,62,66))],[(74,.5),(76,.5),(79,1),(76,.5),(74,.5),(71,1),(72,.5),(74,.5),(76,1),(74,2),(79,1),(78,.5),(76,.5),(74,1),(71,1),(69,2),(None,2)],lambda n,d:flute(n+12,d),.075,uke,.12,sty='march2')
+    elif name=='desert':song(96,[Em,Em,(45,(60,64,69)),(47,(59,63,66))],[(64,1.5),(67,.5),(66,1),(64,1),(59,3),(None,1),(69,1.5),(67,.5),(66,1),(63,1),(64,3),(None,1)],lambda n,d:uke(n,d+.6),.24,lambda n:uke(n-12),.09,sty='bossa')
+    elif name=='night':song(58,[C,(45,(60,64,67)),F,(43,(59,62,65))],[(None,1),(79,1),(76,2),(None,1),(74,1),(72,2),(None,2),(69,1),(72,1),(74,3),(None,1)],lambda n,d:bell(n,d+1.5),.06,lambda n:piano(n-12,2.8),.1,bassf=False,sty='arp')
+    elif name=='snow':
+        song(104,[Am,(41,(60,65,69)),Dm,(40,(59,62,68))],[(88,1),(84,1),(81,1),(80,2),(83,1),(81,3),(None,3)],lambda n,d:bell(n,d+.8),.05,lambda n:pizz(n),.1,sty='waltz2')
+    elif name=='cozy':song(76,[F,(45,(60,64,67)),(46,(58,62,65)),C],[(None,1),(72,1),(77,1),(76,1),(72,2),(69,1),(None,2),(70,1),(74,1),(72,1),(67,3)],lambda n,d:clar(n-12,d),.1,lambda n:uke(n),.09,sty='waltz2')
+    elif name=='quiet':song(60,[Am,F,C,G],[(None,3),(76,1),(74,2),(None,2),(72,1),(71,3)],lambda n,d:piano(n,d+1.5),.13,lambda n:piano(n-12,2.6),.07,bassf=False,sty='arp')
+    elif name=='showdown':
+        t=0;i=0;B=60/76
+        while t<D:
+            [a(t+j*B,uke(n,1.6),.2) for j,n in enumerate(((45,57,60,64),(45,57,60,64),(41,57,60,65),(40,56,59,64))[i%4])];a(t,kick(),.35);a(t+2*B,kick(),.25)
+            for q,n,l in(((0,76,.5),(.5,81,.5),(1,76,.5),(1.5,81,2.3)) if i%2==0 else ((0,77,.8),(1,76,.8),(2,72,1.8))):a(t+q*B,flute(n+12,l*B),.09)
+            t+=4*B;i+=1
+    elif name in('heart','home','party'):
+        ML=[(72,1),(77,1),(81,1.5),(79,.5),(77,1),(74,1),(72,2),(70,1),(74,1),(77,1.5),(76,.5),(74,1),(72,1),(67,2)];CH=[F,Dm,(46,(58,62,65)),C]
+        if name=='heart':
+            song(63,CH,ML,lambda n,d:piano(n,d+1.7),.17,lambda n:piano(n-12,2.6),.075,bassf=False,sty='arp');t=0;B=60/63;i=0
+            while t<D:[a(t,strings(n-12,B*4.3),.045*min(1,.3+i*.12)) for n in CH[i%4][1]];i+=1;t+=B*4
+        elif name=='home':song(132,CH,ML,lambda n,d:flute(n+12,d)+.5*uke(n,d),.1,uke,.12,sty='march2')
+        else:song(150,CH,ML,lambda n,d:clar(n,d)+.5*marimba(n+12,d),.11,lambda n:pizz(n,.6)+.5*uke(n),.1,sty='bossa')
     n=int(D*SR);b=b[:n+int(1.2*SR)];k=int(1.2*SR);b[-k:]*=np.linspace(1,0,k)**1.5
     return b
 pizz_l=lambda n,d:pizz(n,.4)

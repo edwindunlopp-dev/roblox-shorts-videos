@@ -1,0 +1,6 @@
+1210 1210
+-rw-r--r-- 1 root root 92683056 Dec 27 11:13 ep3/final.mp4
+stream|codec_name=h264|width=1920|height=1080|r_frame_rate=24/1
+stream|codec_name=aac|r_frame_rate=0/0
+format|duration=605.208333|size=92683056
+PATCHED

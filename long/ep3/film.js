@@ -24,7 +24,7 @@ const conf=(t,u,y,z)=>{for(let i=0;i<150;i++){const q=u*1.0+hash(i)*.4;bit((hash
 let IT={};
 items.forEach(o=>{o.fn=c=>{const{t,u,d,now,it}=c;
  for(const n in now){const a=it.a?.[n]??it.S[n].act0;if(a==='eat'||(a==='slowspoon')||(it.spoon2&&(n==='CLEM'))){const g=SPN[sn++];if(!g)continue;hp(n,1);const s=now[n],ry=s.ry||0,k=CAST[n];g.visible=true;g.position.set(v.x-cos(ry)*(n==='MOSS'?.16:.06),v.y+(n==='MOSS'?.2:.12),v.z+sin(ry)*.06+(n==='MOSS'?.16:.08));g.rotation.set(-.2,ry,.55);g.scale.setScalar(.85*(k.o.s||1))}}
- if(it.phone&&now[it.phone])between(phone,it.phone,now[it.phone],.14,.08,-.25);
+ if(it.phone&&now[it.phone])between(phone,it.phone,now[it.phone],it.c==='cu:TILDA'?-.12:.14,.08,-.25);
  if(it.card&&now.TILDA)between(card,'TILDA',now.TILDA,.14,.1,-.3);if(it.cards&&now.TILDA)between(cards,'TILDA',now.TILDA,-.2,.2,-.2),cards.scale.setScalar(.82);
  if(it.frame&&now[it.frame]){between(frame,it.frame,now[it.frame],.3,.3,-.18);frame.scale.setScalar(1.25);f0.visible=false}else f0.visible=true;
  if(it.bottle&&now[it.bottle]){const n=it.bottle;hand(bot,n,1,0,.26,.12);bot.rotation.set(0,0,n==='ODO'?sin(t*8)*.15:.05)}

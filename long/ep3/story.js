@@ -17,9 +17,9 @@ L('ODO',"Not now, Tilda.",{c:'mcu:ODO',f:{ODO:'worry'},lk:{ODO:[-2.6,4.9,.4]},g:
 scene('dine',{PIG:at(-5.0,-1.5,.3,{mood:'joy',act0:'eat'}),RAB:at(-3.3,-1.6,-.2,{mood:'joy',act0:'eat'}),BEAR:at(.9,-1.7,.2,{mood:'soft',act0:'eat'}),DUCK:at(2.7,-1.7,-.25,{mood:'soft',act0:'eat'}),SHEEP:at(4.2,-.7,-.4,{mood:'soft',act0:'eat'}),MOSS:at(7.0,-3.0,-.5,{mood:'calm',act0:'eat',look:[6.4,1.4,0]})});
 B(4.0,{c:[[-3.4,4.2,13,0,2.4,-2,38],[3.0,3.4,11.4,1.6,2.1,-2,38]],look0:1,fx:[['slurp',.3],['slurp',1.6],['clink',2.3],['slurp',2.9]]});
 L('PIG',"I'm crying. It's soup, and I'm crying.",{c:'mcu:PIG',a:{PIG:'hold'},f:{PIG:'sad'},tear:'PIG',to:'RAB'});
-L('RAB',"I named my son after this soup.",{c:'mcu:RAB',an:.4,f:{RAB:'proud'},to:'PIG'});
+L('RAB',"I named my son after this soup.",{c:'mcu:RAB',an:.02,f:{RAB:'proud'},to:'PIG'});
 L('PIG',"You named him Soup?",{c:'mcu:PIG',f:{PIG:'neutral'},to:'RAB',g:.3});
-L('RAB',"Leek.",{c:'cu:RAB',an:.45,f:{RAB:'soft'},to:'PIG',g:.45,d:.6});
+L('RAB',"Leek.",{c:'cu:RAB',an:.05,f:{RAB:'soft'},to:'PIG',g:.45,d:.6});
 B(1.8,{rev:{n:'Pig',av:'pig',s:5,x:'I cried. In a good way.',grow:1},fx:[['tap',.15],['tap',.35],['tap',.55],['tap',.75],['tap',.95],['ding',1.1]]});
 scene('kit',{ODO:at(-.3,-.5,.1,{mood:'shock'}),TILDA:at(4.3,-.6,-.35,{y:.5,mood:'happy'})},{board:10000});
 B(2.6,{flip:1,confetti:1,mu:'stop',c:[[.6,3.4,10.6,-.2,3,-1,36],[.3,3.3,9.4,-.3,3,-1,36]],a:{ODO:'cheer',TILDA:'clap'},f:{ODO:'joy',TILDA:'joy'},fx:[['ding',0],['fanfare',.25],['cheerbed',.4]]});
@@ -94,7 +94,7 @@ L('ODO',"Water for the engine! Quickly!",{smoke:1,hatq:[.5,.5],c:[[-1.8,3.5,12.4
 L('CLEM',"Can't help you. Haven't seen any water since March.",{c:'mcu:CLEM',to:'ODO',g:.7});
 L('TILDA',"What do you drink?",{smoke:1,c:'mcu:TILDA',to:'CLEM',f:{TILDA:'worry'}});
 L('CLEM',"I had a drink. In March.",{c:'cu:CLEM',to:'TILDA',g:.6,d:.4});
-B(2.8,{smoke:1,c:[[-2.9,3.6,5.4,-3.0,2.9,-1.4,34],[-3.0,3.5,4.4,-3.0,2.9,-1.4,34]],lk:{TILDA:[-3,3,-1.5],ODO:[-3,3,-1.5]},fx:[['bubble',.4],['bubble',1.6]]});
+B(2.8,{c:[[-3.14,3.55,.65,-3.0,2.4,-1.7,46],[-3.12,3.25,.2,-3.0,2.35,-1.7,46]],lk:{TILDA:[-3,3,-1.5],ODO:[-3,3,-1.5]},fx:[['bubble',.4],['bubble',1.6]]});
 L('ODO',"No.",{smoke:1,c:'cu:ODO',f:{ODO:'firm'},to:'TILDA',g:.2});
 L('TILDA',"It's mostly water, Chef.",{smoke:1,c:'mcu:TILDA',to:'ODO',f:{TILDA:'neutral'}});
 L('ODO',"It is mostly leek!",{smoke:1,c:'mcu:ODO',f:{ODO:'shock'},to:'TILDA',a:{ODO:'gaspy'}});
@@ -246,7 +246,7 @@ L('BRENDA',"That's two. I have two! That's twice as many!",{c:'mcu:BRENDA',f:{BR
 L('BRENDA',"Will you tell me what it's like? Your place, with all the people?",{bowl:'BRENDA',a:{BRENDA:'hold'},c:'ms:BRENDA',f:{BRENDA:'soft'},to:'ODO',g:.3,fx:[['fire',0]]});
 L('ODO',"No.",{c:'mcu:ODO',f:{ODO:'neutral'},to:'BRENDA',g:.4,d:.5,fx:[['fire',0]]});
 L('ODO',"You said it smells like being invited somewhere. Well. You're invited.",{c:'mcu:ODO',f:{ODO:'happy'},to:'BRENDA',g:.2,d:.3,fx:[['fire',0]]});
-B(2.6,{c:'cu:BRENDA',f:{BRENDA:'worry'},tear:'BRENDA',lk:{BRENDA:'ODO'},fx:[['fire',0]]});
+B(2.6,{c:'cu:BRENDA',f:{BRENDA:'happy'},tear:'BRENDA',lk:{BRENDA:'ODO'},fx:[['fire',0]]});
 scene('gas',{CLEM:at(1.5,.9,-.3,{mood:'calm'}),ODO:at(-1.0,1.0,.4,{mood:'soft'}),TILDA:at(-3.0,1.4,.5,{mood:'happy'})},{home:1});
 L('ODO',"I believe you were saying something. There was only one...",{mile:340,bowl:'ODO',a:{ODO:'hold'},c:[[.4,3.3,11.2,.1,2.3,.8,34],[.3,3.2,10.4,.1,2.3,.8,34]],to:'CLEM'});
 L('CLEM',"...spoon.",{c:'mcu:CLEM',an:.02,f:{CLEM:'soft'},to:'ODO',g:.9,d:.5});

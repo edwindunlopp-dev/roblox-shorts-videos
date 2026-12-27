@@ -1,0 +1,19 @@
+import * as K from '../kit.js';import * as C from '../cast.js';import '../ep2/sets.js';
+const {P,SETS,grp,sc,cyl,box,ball,tor,Gl,CAST,run,puff,drop,hash,sin,cos,PI,T}=K;const at=(x,z,ry=0,o={})=>({x,z,ry,look:null,...o});
+const cup=P.cup=grp(sc);cyl(.17,.12,.28,0xffffff,0,.1,0,cup);cyl(.15,.15,.02,0x9a6a34,0,.235,0,cup);cyl(.26,.2,.04,0xffffff,0,-.06,0,cup);
+{const k=CAST.VELVET,h=grp(k.hb,0,.02,0);const a=new T.Mesh(new T.SphereGeometry(.98,48,32),new T.MeshPhongMaterial({color:0xd8f6ff,transparent:true,opacity:.1,shininess:160,specular:0xffffff,depthWrite:false}));const b=new T.Mesh(new T.SphereGeometry(.985,48,32),new T.ShaderMaterial({transparent:true,depthWrite:false,vertexShader:'varying vec3 n,p;void main(){vec4 q=modelViewMatrix*vec4(position,1.);n=normalMatrix*normal;p=-q.xyz;gl_Position=projectionMatrix*q;}',fragmentShader:'varying vec3 n,p;void main(){float f=pow(1.-abs(dot(normalize(n),normalize(p))),2.2);gl_FragColor=vec4(.85,1.,1.,f*.95);}'}));h.add(a,b);tor(.62,.12,Gl(0xe3b04b),0,-.72,0,h).rotation.x=PI/2;const ge=new T.Mesh(new T.SphereGeometry(.09,10,8),new T.MeshBasicMaterial({color:0xffffff}));ge.position.set(-.5,.52,.68);ge.scale.set(1.6,.9,.4);h.add(ge);k.post=s=>{h.visible=!!s.helm}}
+// water surface for the split picture
+const surf=P.surf=grp(sc);{const w=K.water(40,16,0x2fa8c8,0xdffcff);w.position.set(0,6.1,-1);surf.add(w);const back=new T.Mesh(new T.PlaneGeometry(60,14),new T.MeshBasicMaterial({color:0xffd9a0,toneMapped:false,fog:false}));back.position.set(0,13.1,-3);surf.add(back)}
+const tint=P.tint=new T.Mesh(new T.PlaneGeometry(60,20),new T.MeshBasicMaterial({color:0x1f8fb0,transparent:true,opacity:.22,depthWrite:false,toneMapped:false}));tint.position.set(0,-4.67,5);sc.add(tint);
+const who=P.who=grp(SETS.deep.D.g,0,0,.02);{const dk=new T.Mesh(new T.PlaneGeometry(2.05,3.0),new T.MeshBasicMaterial({color:0x04141f}));dk.position.set(0,1.45,0);who.add(dk);const d2=new T.Mesh(new T.CircleGeometry(1.02,32),dk.material);d2.position.set(0,2.66,0);who.add(d2);for(const s of[-1,1]){const e=ball(.36,new T.MeshBasicMaterial({color:0xfffbe8,toneMapped:false}),.1+s*.42,1.75,.05,who);e.scale.z=.4;const q=ball(.16,new T.MeshBasicMaterial({color:0x0a1a22}),.16+s*.42,1.72,.2,who);q.scale.z=.4}ball(.2,new T.MeshBasicMaterial({color:0xffe08a,toneMapped:false}),.2,2.75,.35,who)}
+const v=new T.Vector3();
+const gap=(on,x,z)=>{};
+const its=[
+// 1: the cat, the bowl, something behind the door
+{set:'deep',handle:1,open:1,S:{VELVET:at(1.55,3.0,-.3,{mood:'shock',helm:1})},a:{VELVET:'gaspy'},c:[.2,2.75,8.6,-.15,2.25,0,34],fn:()=>{who.visible=true;SETS.deep.D.hin.rotation.y=-2.25;K.hemi.intensity=1.2;K.lamp.intensity=30;K.lamp.position.set(-1.0,2.6,3.0);puff(-1.5,3.05,-.6,2.4,.4,0xffd070);for(let i=0;i<9;i++)drop(2.9+sin(i*2)*.2,3.5+i*.3,2.4,.06+hash(i)*.08,0xe0fbff)}},
+// 2: calm above, door below
+{set:'deep',S:{MOSS:at(2.7,1.6,-.25,{mode:'soak',y:4.35,mood:'soft'}),VELVET:at(.3,3.4,-.35,{mood:'scared',helm:1})},a:{VELVET:'gaspy',MOSS:'sip2'},c:[.2,4.4,14.6,.1,4.75,0,38],fn:()=>{surf.visible=true;K.hemi.intensity=1.5;CAST.MOSS.g.scale.setScalar(1.55);const h=CAST.MOSS.ar[1].h;h.updateWorldMatrix(true,false);h.getWorldPosition(v);cup.visible=true;cup.scale.setScalar(1.4);cup.position.set(v.x,v.y+.17,v.z+.2);puff(-2.0,2.4,-.6,4,.5,0xffc860);tint.visible=true}},
+// 3: the queue
+{set:'below',lights:1,S:{VELVET:at(1.3,2.6,-.35,{mood:'shock',helm:1}),PELL:at(-1.6,2.4,.4,{mood:'soft'})},a:{VELVET:'gaspy'},c:[0,2.9,9.4,-.1,2.5,-2,40],fn:()=>{CAST.MOSS.g.scale.setScalar(1.12);C.pell.lampO.getWorldPosition(v);puff(v.x,v.y,v.z+.2,2,.7,0xffd070)}}];
+K.ACT.sip2=(k,u,d,t)=>{const a=k.ar[1];a.rotation.x=-1.15;a.rotation.z=-.1;a.e.rotation.x=-1.65};K.ACT.gaspy=(k,u,d,t)=>{k.ar.forEach(a=>{a.rotation.x=-2.2;a.rotation.z=a.s*.35;a.e.rotation.x=-1.5});return{open:1,lid:-.25}};
+its.forEach((q,i)=>{q.t0=i*3+30;q.t1=q.t0+3;q.i=i;q.hold=1});run(its);

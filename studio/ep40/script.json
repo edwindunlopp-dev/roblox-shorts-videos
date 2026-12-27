@@ -1,0 +1,302 @@
+[
+{
+"id": "rule",
+"who": "NEDD",
+"text": "In this town, nobody is allowed to complain.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "Can't complain!",
+"gap": 0.1,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "soup",
+"who": "NEDD",
+"text": "This guy found a shoe in his soup.",
+"gap": 0.15
+},
+{
+"id": "soup2",
+"who": "NEDD",
+"text": "So he ordered the other one.",
+"gap": 0.25
+},
+{
+"id": "hot",
+"who": "NEDD",
+"text": "Our hotel has five stars.",
+"gap": 0.3
+},
+{
+"id": "hot2",
+"who": "NEDD",
+"text": "You can see them from the bed.",
+"gap": 0.25
+},
+{
+"id": "pia",
+"who": "NEDD",
+"text": "And a piano fell on my uncle.",
+"gap": 0.3
+},
+{
+"id": "pia2",
+"who": "NEDD",
+"text": "He's taking lessons.",
+"gap": 0.3
+},
+{
+"id": "c2",
+"who": "UNCL",
+"text": "Can't complain.",
+"gap": 0.35,
+"shout": 1
+},
+{
+"id": "sign",
+"who": "NEDD",
+"text": "The sign's from 2003. It also says, happy birthday, Dolores.",
+"gap": 0.45
+},
+{
+"id": "sign2",
+"who": "NEDD",
+"text": "Nobody knows a Dolores.",
+"gap": 0.2
+},
+{
+"id": "ned",
+"who": "NEDD",
+"text": "I'm Ned. I'm 34. My upstairs neighbor bowls.",
+"gap": 0.3
+},
+{
+"id": "up",
+"who": "NEDD",
+"text": "Upstairs.",
+"gap": 0.55
+},
+{
+"id": "ment",
+"who": "NEDD",
+"text": "I'd just like to mention it.",
+"gap": 0.3
+},
+{
+"id": "note",
+"who": "NEDD",
+"text": "First, I left him a nice note.",
+"gap": 0.3
+},
+{
+"id": "leag",
+"who": "NEDD",
+"text": "He was so touched, he started a league.",
+"gap": 1.35
+},
+{
+"id": "broom",
+"who": "NEDD",
+"text": "So I banged on the ceiling with a broom.",
+"gap": 0.45
+},
+{
+"id": "ball",
+"who": "NEDD",
+"text": "It went through. Now I'm the ball return.",
+"gap": 0.4
+},
+{
+"id": "move",
+"who": "NEDD",
+"text": "So I moved to the hotel. No roof, no upstairs.",
+"gap": 0.5
+},
+{
+"id": "away",
+"who": "NEDD",
+"text": "The league had an away game.",
+"gap": 0.55
+},
+{
+"id": "c3",
+"who": "TOWN",
+"text": "Can't complain!",
+"gap": 0.75,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "night",
+"who": "NEDD",
+"text": "That night, I went to city hall for a complaint form.",
+"gap": 0.45
+},
+{
+"id": "dol",
+"who": "NEDD",
+"text": "And there was Dolores. I asked how she'd been.",
+"gap": 0.35
+},
+{
+"id": "c4",
+"who": "DOLO",
+"text": "Can't complain.",
+"gap": 0.45
+},
+{
+"id": "cust",
+"who": "DOLO",
+"text": "I used to have one customer. Nine a.m., every morning, twenty years.",
+"gap": 0.5
+},
+{
+"id": "pig",
+"who": "NEDD",
+"text": "He complained about the pigeons. The moon. His own hat.",
+"gap": 0.3
+},
+{
+"id": "wish",
+"who": "DOLO",
+"text": "On my birthday, I wished for one day without complaints.",
+"gap": 0.35
+},
+{
+"id": "law",
+"who": "NEDD",
+"text": "The town made it a law.",
+"gap": 0.25
+},
+{
+"id": "nine",
+"who": "DOLO",
+"text": "The next morning, nine o'clock came.",
+"gap": 0.5
+},
+{
+"id": "didnt",
+"who": "DOLO",
+"text": "He didn't.",
+"gap": 0.55
+},
+{
+"id": "last",
+"who": "NEDD",
+"text": "She still had his last complaint. The bench in the square is too big.",
+"gap": 0.5
+},
+{
+"id": "half",
+"who": "NEDD",
+"text": "So they'd cut it in half.",
+"gap": 0.3
+},
+{
+"id": "stamp",
+"who": "NEDD",
+"text": "But her stamp had covered the rest. I held it up to the lamp.",
+"gap": 0.4
+},
+{
+"id": "one",
+"who": "DOLO",
+"text": "For one person.",
+"gap": 1.0
+},
+{
+"id": "thot",
+"who": "DOLO",
+"text": "Twenty years. I thought he was complaining.",
+"gap": 0.8
+},
+{
+"id": "apt",
+"who": "NEDD",
+"text": "I knew the address. It was right above mine.",
+"gap": 0.5
+},
+{
+"id": "knock",
+"who": "NEDD",
+"text": "At nine in the morning, somebody knocked on his door.",
+"gap": 0.6
+},
+{
+"id": "file",
+"who": "DOLO",
+"text": "I'd like to file a complaint.",
+"gap": 0.45
+},
+{
+"id": "what",
+"who": "FITC",
+"text": "About what?",
+"gap": 0.4
+},
+{
+"id": "stop",
+"who": "DOLO",
+"text": "You stopped coming.",
+"gap": 0.5
+},
+{
+"id": "agn",
+"who": "FITC",
+"text": "It was against the law.",
+"gap": 0.8
+},
+{
+"id": "new",
+"who": "NEDD",
+"text": "So they changed the sign.",
+"gap": 0.6
+},
+{
+"id": "p1",
+"who": "NEDD",
+"text": "The chef finally got his shoes back.",
+"gap": 0.35
+},
+{
+"id": "p2",
+"who": "NEDD",
+"text": "The hotel got a roof. Now it has no stars.",
+"gap": 0.25
+},
+{
+"id": "p3",
+"who": "NEDD",
+"text": "They lifted the piano off my uncle, and found my other uncle.",
+"gap": 0.25
+},
+{
+"id": "ben",
+"who": "NEDD",
+"text": "And they put the bench back together.",
+"gap": 0.35
+},
+{
+"id": "small",
+"who": "FITC",
+"text": "Now it's too small.",
+"gap": 0.35
+},
+{
+"id": "both",
+"who": "NEDD",
+"text": "Dolores moved in upstairs. Now they both bowl.",
+"gap": 0.5
+},
+{
+"id": "c5",
+"who": "NEDD",
+"text": "Can't complain.",
+"gap": 1.1,
+"tail": 1.3
+}
+]

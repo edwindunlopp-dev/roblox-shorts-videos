@@ -21,6 +21,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 - MR. VELVET, cat. Built a tower because he was cold. Now soaks in the spring and keeps Moss's towel. Proud, dramatic, trying.
 - GWEN, goose, front desk. Takes everything literally. DOLORES, tortoise, paperwork, very slow, always right in the end.
 - PELL, lantern fish, bowler hat, extremely polite; WICK, pufferfish, only wants to know if the queue is moving; DOLLY, Dolores 200 years ago, very quick (all from ep2).
+- ODO, walrus chef (his hat is his mood), TILDA, mole dishwasher who drives; on the road: DOT (hen, toll booth, six chicks), CLEM (dry camel, last gas), BRENDA (shy yeti), LEEK (small rabbit) (all from ep3).
 - BERT, frog, neighbour and gossip. Office animals: Pig, Rabbit, Duck, Bear, Fox, Sheep. The PLANT is vice president.
 
 ## Story rules
@@ -60,6 +61,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 28. Everybody Forgot Pim's Birthday (nobody forgot)
 29. The Snowstorm That Moved In
 30. The Day Moss Was Worried (season finale: the towel falls again)
+31. He Drove 900 Miles to Fight a One-Star Review (made, ep3)
 
 ## Schedule (owner's decision, 2026-12-26): two episodes a day, 11:00 AM and 7:00 PM Mountain
 `python3 slot.py` gives the next open slot. Quality still decides: a weak episode is not uploaded and its slot stays empty.

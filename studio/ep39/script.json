@@ -1,0 +1,326 @@
+[
+{
+"id": "rule",
+"who": "WAND",
+"text": "In this town, nobody is allowed to get lost.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "You are here!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1,
+"sp": 0.78
+},
+{
+"id": "house",
+"who": "WAND",
+"text": "My neighbor walked into the wrong house in 2016.",
+"gap": 0.2,
+"at": 3.456
+},
+{
+"id": "house2",
+"who": "WAND",
+"text": "He lives there now.",
+"gap": 0.3
+},
+{
+"id": "seat",
+"who": "WAND",
+"text": "My cousin sat in the wrong seat on a plane.",
+"gap": 0.35
+},
+{
+"id": "seat2",
+"who": "WAND",
+"text": "He's the pilot.",
+"gap": 0.35
+},
+{
+"id": "beach",
+"who": "WAND",
+"text": "And last summer, we all went to the beach.",
+"gap": 0.35
+},
+{
+"id": "beach2",
+"who": "WAND",
+"text": "It was a parking lot.",
+"gap": 0.35
+},
+{
+"id": "beach3",
+"who": "WAND",
+"text": "We had a lovely time.",
+"gap": 0.4
+},
+{
+"id": "wanda",
+"who": "WAND",
+"text": "I'm Wanda. I'm 34. I run the Lost and Found.",
+"gap": 0.4
+},
+{
+"id": "found",
+"who": "WAND",
+"text": "It's just the Found.",
+"gap": 0.3
+},
+{
+"id": "since",
+"who": "WAND",
+"text": "I have been lost since I was nineteen.",
+"gap": 0.35
+},
+{
+"id": "want",
+"who": "WAND",
+"text": "I just want somebody to tell me where I'm going.",
+"gap": 0.2
+},
+{
+"id": "map",
+"who": "WAND",
+"text": "So I bought a map.",
+"gap": 0.3
+},
+{
+"id": "map2",
+"who": "WAND",
+"text": "It's a dot.",
+"gap": 0.55
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "You are here!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1,
+"sp": 0.78
+},
+{
+"id": "gps",
+"who": "WAND",
+"text": "So I bought a GPS.",
+"gap": 0.3,
+"at": 29.467
+},
+{
+"id": "arr",
+"who": "GPS",
+"text": "You have arrived.",
+"gap": 0.35
+},
+{
+"id": "gps2",
+"who": "WAND",
+"text": "I was still in the store.",
+"gap": 0.45
+},
+{
+"id": "turn",
+"who": "WAND",
+"text": "So I turned myself in to the Lost and Found.",
+"gap": 0.35
+},
+{
+"id": "claim",
+"who": "WAND",
+"text": "And a man claimed me.",
+"gap": 0.3
+},
+{
+"id": "umb",
+"who": "WAND",
+"text": "He'd lost an umbrella.",
+"gap": 0.45
+},
+{
+"id": "thu",
+"who": "WAND",
+"text": "I got home Thursday.",
+"gap": 0.9
+},
+{
+"id": "night",
+"who": "WAND",
+"text": "That night, I sat in the old car under the sign.",
+"gap": 0.7
+},
+{
+"id": "gin",
+"who": "WAND",
+"text": "Ginny was in the passenger seat. Her husband built this town.",
+"gap": 0.2
+},
+{
+"id": "lost",
+"who": "WAND",
+"text": "I said, Ginny, I'm lost.",
+"gap": 0.5
+},
+{
+"id": "so",
+"who": "GINN",
+"text": "Oh, honey. So are we.",
+"gap": 0.6
+},
+{
+"id": "ocean",
+"who": "GINN",
+"text": "We were driving to the ocean. And Lloyd made a wrong turn.",
+"gap": 0.6
+},
+{
+"id": "ask",
+"who": "WAND",
+"text": "Did he ask for directions?",
+"gap": 0.4
+},
+{
+"id": "built",
+"who": "GINN",
+"text": "He built a town.",
+"gap": 1.1
+},
+{
+"id": "here",
+"who": "LLOY",
+"text": "We're not lost. We're here.",
+"gap": 0.7
+},
+{
+"id": "pull",
+"who": "GINN",
+"text": "Then somebody else pulled over. And somebody else.",
+"gap": 0.5
+},
+{
+"id": "purp",
+"who": "GINN",
+"text": "Nobody ever came here on purpose, honey.",
+"gap": 0.4
+},
+{
+"id": "glove",
+"who": "WAND",
+"text": "Then she opened the glove box.",
+"gap": 0.6
+},
+{
+"id": "had",
+"who": "WAND",
+"text": "You had a map?",
+"gap": 0.8
+},
+{
+"id": "whole",
+"who": "GINN",
+"text": "The whole time.",
+"gap": 0.5
+},
+{
+"id": "why",
+"who": "WAND",
+"text": "Why didn't you tell him?",
+"gap": 0.5
+},
+{
+"id": "liked",
+"who": "GINN",
+"text": "I looked around. And I liked where we were.",
+"gap": 0.8
+},
+{
+"id": "dont",
+"who": "WAND",
+"text": "I don't know where I'm going, Ginny.",
+"gap": 0.8
+},
+{
+"id": "nob",
+"who": "GINN",
+"text": "Nobody does.",
+"gap": 0.5
+},
+{
+"id": "c3",
+"who": "GINN",
+"text": "You are here.",
+"gap": 1.0
+},
+{
+"id": "sign",
+"who": "WAND",
+"text": "So we changed the sign.",
+"gap": 1.2
+},
+{
+"id": "p1",
+"who": "WAND",
+"text": "My neighbor went home. There was a guy in there. Wrong house.",
+"gap": 0.4
+},
+{
+"id": "p2",
+"who": "WAND",
+"text": "My cousin told everybody he's not a pilot.",
+"gap": 0.4
+},
+{
+"id": "p2b",
+"who": "WAND",
+"text": "Neither was the other guy.",
+"gap": 0.35
+},
+{
+"id": "p3",
+"who": "WAND",
+"text": "And the ocean? It was behind the parking lot.",
+"gap": 0.4
+},
+{
+"id": "late",
+"who": "WAND",
+"text": "Lloyd got there forty two years late.",
+"gap": 0.6
+},
+{
+"id": "knew",
+"who": "LLOY",
+"text": "See? I knew where I was going.",
+"gap": 0.6
+},
+{
+"id": "drive",
+"who": "WAND",
+"text": "Then he drove us home.",
+"gap": 0.7
+},
+{
+"id": "still",
+"who": "WAND",
+"text": "I still don't know where I'm going.",
+"gap": 0.3
+},
+{
+"id": "nei",
+"who": "WAND",
+"text": "Neither does Lloyd.",
+"gap": 0.5
+},
+{
+"id": "c4",
+"who": "TOWN",
+"text": "You are here!",
+"gap": 0.6,
+"crowd": 1,
+"shout": 1,
+"tail": 2.325,
+"sp": 0.78
+}
+]

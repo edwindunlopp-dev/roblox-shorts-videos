@@ -20,6 +20,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 - PIM, raccoon. Worried since birth, brilliant at plans, now runs the bathhouse. Yellow tie.
 - MR. VELVET, cat. Built a tower because he was cold. Now soaks in the spring and keeps Moss's towel. Proud, dramatic, trying.
 - GWEN, goose, front desk. Takes everything literally. DOLORES, tortoise, paperwork, very slow, always right in the end.
+- PELL, lantern fish, bowler hat, extremely polite; WICK, pufferfish, only wants to know if the queue is moving; DOLLY, Dolores 200 years ago, very quick (all from ep2).
 - BERT, frog, neighbour and gossip. Office animals: Pig, Rabbit, Duck, Bear, Fox, Sheep. The PLANT is vice president.
 
 ## Story rules
@@ -30,7 +31,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 
 ## 30 episode ideas, ranked by my estimate of click appeal (an opinion, not data)
 1. This Capybara Can't Be Fired (made)
-2. The Door at the Bottom of the Pool (somebody has been knocking for 200 years, very politely)
+2. The Door at the Bottom of the Pool (made, ep2)
 3. He Won a War by Falling Asleep
 4. This Capybara Accidentally Joined a Heist
 5. The Hotel That Won't Let You Leave (the owner is lonely)

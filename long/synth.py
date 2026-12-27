@@ -62,6 +62,11 @@ FX={
  'rain':lambda:nm(env(hp(nz(6.5),1500)*.5+lp(nz(6.5),400),.25,.6))*.22,'knock':lambda:nm(sum((lambda q:np.pad(q,(int(a*SR),int(.8*SR)-int(a*SR)-len(q))))(sw(260,120,.12)*np.exp(-tt(.12)*32)) for a in(0,.19,.38)))*.6,
  'shut':lambda:nm(lp(nz(.6),300)*np.exp(-tt(.6)*12)+sw(110,50,.6)*np.exp(-tt(.6)*10))*.9,'crickets':lambda:np.sin(2*np.pi*4200*tt(1.4))*(np.sin(2*np.pi*22*tt(1.4))>.3)*(np.sin(2*np.pi*1.45*tt(1.4))>0)*np.hanning(int(1.4*SR))*.06,
  'sigh':lambda:nm(bp(nz(1),300,1400)*np.hanning(int(1*SR))**1.5)*.22,'cheerbed':lambda:crowd(1.9,1.3)*.5,'argue':lambda:crowd(1.8,.9)*.55,
+ 'bubble':lambda:nm(join(*[(a,sw(260+f,620+f*1.6,.09)*np.hanning(int(.09*SR))) for a,f in((0,0),(.1,60),(.17,140),(.27,40),(.36,220))]))*.4,
+ 'chalk':lambda:nm(np.concatenate([bp(nz(.16),2200,7000)*np.hanning(int(.16*SR))*g for g in(.8,.0,1,.6)]))*.22,
+ 'deep':lambda:nm(env(lp(nz(6),180)*(1+.4*np.sin(2*np.pi*.23*tt(6)))+.10*bp(nz(6),300,700)*(.5+.5*np.sin(2*np.pi*.4*tt(6))),.3,.4))*.3,
+ 'knock1':lambda:nm(sw(230,110,.16)*np.exp(-tt(.16)*26))*.4,
+ 'alarmlow':lambda:nm(join(*[(a,bell(81,.3)) for a in(0,.4,.8,1.2)]))*.3,
  'fanfare':lambda:nm(sum((lambda q:np.pad(q,(int(a*SR),int(1.7*SR)-int(a*SR)-len(q))))(sum(brass(n+s,d) for s in(0,4,7))) for a,n,d in((0,67,.13),(.15,67,.13),(.3,67,.13),(.45,72,.9))))*.42}
 step=lambda s=1:nm(lp(nz(.09),700*s)*np.exp(-tt(.09)*55))*.22
 # music. cue(name,duration) -> mono array
@@ -71,7 +76,7 @@ def cue(name,D):
         i=int(t*SR)
         if 0<=i<len(b)-1:s=s[:len(b)-i];b[i:i+len(s)]+=s*g
     def song(bpm,ch,mel,lead,lg,comp,cg,bassf=True,sty='swing',up=0):
-        B=60/bpm;t=0;q=0;bar=4 if sty!='waltz' else 3
+        B=60/bpm;t=0;q=0;bar=3 if sty in('waltz','waltz2') else 4
         while t<D:
             r,c=ch[(q//bar)%len(ch)];k=q%bar
             if bassf:
@@ -85,6 +90,11 @@ def cue(name,D):
             elif sty=='walk':
                 if k in(1,3):[a(t,comp(n+up),cg) for n in c];a(t,brush(),.3)
                 a(t+B*.66,hat(),.1)
+            elif sty=='waltz2':
+                if k:[a(t,comp(n+up),cg) for n in c];a(t,hat(),.05)
+            elif sty=='march2':
+                if k in(1,3):[a(t,comp(n+up),cg) for n in c];a(t,brush(),.3)
+                a(t+B/2,clave(),.05);k==0 and a(t,kick(),.25)
             elif sty=='arp':
                 for j in range(2):a(t+j*B/2,comp(c[(q*2+j)%len(c)]+up),cg)
             elif sty=='march':
@@ -129,6 +139,36 @@ def cue(name,D):
         t=0;i=0
         while t<D:[a(t,strings(n,3.3),.05) for n in[C,G,Am,F][i%4][1]];t+=3;i+=1
     elif name=='finale':song(124,[C,Am,F,G],[(76,.5),(79,.5),(84,1),(83,.5),(81,.5),(79,1),(81,.5),(79,.5),(77,1),(74,1),(None,1),(79,1)],clar,.12,marimba,.09,sty='bossa')
+    # ---- episode 2: a night-time ghost waltz, a slow dive, and one 'waiting' tune (promise) that comes home in 'moment'
+    elif name=='mystery':song(92,[Am,(41,(60,65,68)),Am,(40,(59,62,68))],[(81,2),(80,1),(76,3),(77,2),(76,1),(71,3),(None,3)],lambda n,d:bell(n,d+1),.1,lambda n:pizz(n-12),.13,sty='waltz2')
+    elif name=='door':
+        for i,ns in enumerate(((33,45,60,64,68),)):
+            for j,n in enumerate(ns):a(.05*j,strings(n,min(D,3.4)),.12)
+        [a(.6+i*.28,bell(n,2),.09) for i,n in enumerate((88,87,84,80))]
+    elif name=='sneak2':song(92,[Dm,Dm,(43,(58,62,67)),(45,(57,61,64))],[(62,1),(None,.5),(65,.5),(64,1),(None,1),(62,.5),(61,.5),(62,1),(None,2)],clar,.12,lambda n:marimba(n-12),.11,sty='walk')
+    elif name in('plan','plan2'):song(138 if name=='plan' else 150,[F,Dm,(43,(58,62,65)),(48,(58,64,67))],[(72,.5),(None,.5),(69,.5),(72,.5),(77,1),(None,1),(74,.5),(72,.5),(70,.5),(67,.5),(69,1),(None,1)],lambda n,d:marimba(n,.5),.17,pizz,.1,sty='march2',up=0 if name=='plan' else 2)
+    elif name=='promise':
+        song(66,[(50,(62,66,69)),(47,(62,66,71)),(43,(62,67,71)),(45,(61,64,69))],[(None,1),(78,1),(79,1),(81,1),(78,3),(None,1),(74,1),(76,1),(78,1),(76,3),(None,2)],lambda n,d:piano(n,d+1.6),.19,lambda n:piano(n-12,2.4),.08,bassf=False,sty='arp')
+    elif name=='moment':
+        song(66,[(50,(62,66,69)),(47,(62,66,71)),(43,(62,67,71)),(45,(61,64,69))],[(None,1),(78,1),(79,1),(81,1),(78,3),(None,1),(74,1),(76,1),(78,1),(76,3),(None,2)],lambda n,d:strings(n,d+.5),.13,lambda n:piano(n-12,2.4),.09,bassf=True,sty='arp')
+        t=0;B=60/66;i=0
+        while t<D:[a(t,strings(n-12,B*4.3),.05) for n in((62,66,69),(62,66,71),(62,67,71),(61,64,69))[i%4]];i+=1;t+=B*4
+    elif name=='tense2':song(120,[Em,Em,C,(47,(59,63,66))],[(64,1),(None,.5),(64,.5),(67,1),(66,1),(64,1),(63,1),(None,2)],brass,.1,pizz,.12,sty='drive')
+    elif name=='descent':
+        t=0;i=0
+        while t<D:
+            for n in((33,45,52,59),(29,41,48,55),(31,43,50,57),(28,40,47,54))[i%4]:a(t,strings(n,5.4),.085)
+            for j in range(3):a(t+.7+j*1.3,bell((76,83,79,88,74,81)[(i*3+j)%6],2.4),.05)
+            t+=4.6;i+=1
+    elif name=='awe':
+        t=0;i=0
+        while t<D:
+            q=((38,50,57,62,66),(43,50,59,62,67),(47,54,59,62,66),(45,52,57,61,64))[i%4];g=min(1,.45+i*.25)
+            for n in q:a(t,strings(n,3.6),.085*g)
+            for j in range(8):a(t+j*.39,bell(q[1+j%4]+24+(12 if j>4 else 0),1.6),.035*g)
+            t+=3.1;i+=1
+    elif name=='chase2':song(156,[Em,C,G,(47,(59,63,66))],[(76,.5),(79,.5),(78,.5),(76,.5),(83,1),(81,.5),(79,.5),(78,1),(74,1),(71,1),(None,1)],clar,.13,pizz,.13,sty='drive')
+    elif name=='finale2':song(116,[(50,(62,66,69)),(43,(62,67,71)),(45,(61,64,69)),(50,(62,66,69))],[(78,.5),(79,.5),(81,1),(78,1),(74,1),(76,.5),(78,.5),(79,1),(76,2),(None,1),(81,.5),(83,.5),(86,2)],flute,.11,uke,.11,sty='bossa')
     n=int(D*SR);b=b[:n+int(1.2*SR)];k=int(1.2*SR);b[-k:]*=np.linspace(1,0,k)**1.5
     return b
 pizz_l=lambda n,d:pizz(n,.4)

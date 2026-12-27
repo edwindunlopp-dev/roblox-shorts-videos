@@ -4,7 +4,7 @@ from kokoro_onnx import Kokoro
 ep=sys.argv[1];FPS=24;SR=48000
 V={'MOSS':('am_onyx+bm_lewis',.92,.9),'PIM':('am_puck+am_liam',1.14,1.1),'VELVET':('bm_george+bm_fable',1.0,.98),'GWEN':('af_nova+bf_isabella',1.1,1.04),'DOLORES':('bf_emma',.68,.86),'BERT':('am_echo+bm_daniel',1.1,1.12),'PIG':('am_fenrir+am_adam',1.08,.92),'RAB':('af_bella+af_sky',1.12,1.1),'DUCK':('am_eric+bm_daniel',1.15,1.08),'BEAR':('am_adam+am_onyx',.96,.84),'SHEEP':('bm_lewis+am_echo',.98,1.1),'FOX':('am_liam',1.05,1.0),
    # NARR = Velvet's voice-over; PELLB = Pell inside a bubble, PELLM = Pell behind a door (4th value: extra ffmpeg filter)
-   'NARR':('bm_george+bm_fable',.96,.96),'PELL':('bm_fable',.9,1.13),'PELLB':('bm_fable',.9,1.13,'lowpass=f=4200,equalizer=f=900:g=4:w=600,tremolo=f=7:d=0.12'),'PELLM':('bm_fable',.9,1.13,'lowpass=f=2600,equalizer=f=1200:g=4:w=800'),'WICK':('bf_lily',1.08,1.1),'DOLLY':('bf_emma',1.12,1.08)}
+   'NARR':('bm_george+bm_fable',.96,.96),'PELL':('bm_fable',.9,1.13),'PELLB':('bm_fable',.9,1.13,'lowpass=f=4200,equalizer=f=900:g=4:w=600,tremolo=f=7:d=0.12'),'PELLM':('bm_fable',.9,1.13,'lowpass=f=3800,equalizer=f=1800:g=4:w=1200'),'WICK':('bf_lily',1.08,1.1),'DOLLY':('bf_emma',1.12,1.08)}
 GB={'VELVET','DOLORES','NARR','PELL','PELLB','PELLM','WICK','DOLLY'}
 items=json.loads(subprocess.run(['node','--input-type=module','-e',f"import I from './{ep}/story.js';console.log(JSON.stringify(I.map(i=>({{w:i.w,x:i.x,g:i.g,d:i.d}}))))"],capture_output=True,text=True,check=True).stdout)
 k=None;os.makedirs(ep+'/vc',exist_ok=True);t=0;out=[];voice=[];env=[];srt=[]

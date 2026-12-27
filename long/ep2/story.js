@@ -9,8 +9,8 @@ const up=(x,o={},z=-5.9,ry=0)=>({x,z,ry,y:.5,...o});// standing on the deck behi
 // ===== 1. TWO IN THE MORNING
 scene('hall',{},{clock:2});
 L('NARR',"There is a door at the bottom of our swimming pool.",{mu:'mystery',fadeIn:1.2,g:1.6,d:.4,c:[[0,7.5,17,0,2.4,-3,38],[0,5,12.5,0,1.6,-1.6,36]],fx:[['drip',.6],['drip',2.4]]});
-L('NARR',"Nobody remembers building it. Nobody has ever used it.",{c:[[2.5,3.4,6.2,0,.8,-1,34],[1.2,2.6,4.6,0,.8,-1,32]],g:.2,d:.3,fx:[['drip',1.4]]});
-L('NARR',"And on Tuesday, at two in the morning...",{c:[[4.6,6.3,-3.4,4.6,6.3,-9,30],[4.6,6.3,-4.6,4.6,6.3,-9,30]],d:.3,fx:[['tick',0],['tick',1],['tick',2]]});
+L('NARR',"Nobody remembers building it. Nobody has ever used it.",{set:'deep',c:[[2.6,3.6,9.4,-1.2,2,-1,38],[.1,2.5,4.6,-2,2.1,-1.4,34]],g:.2,d:.3,fx:[['deep',0],['bubble',1.6]]});
+L('NARR',"And on Tuesday, at two in the morning...",{set:'hall',c:[[4.5,6.3,-3.4,4.5,6.35,-9,27],[4.5,6.3,-4.4,4.5,6.35,-9,27]],d:.3,fx:[['tick',0],['tick',1],['tick',2]]});
 B(2.4,{mu:'stop',knk:1,lin:1,c:[[.4,3.2,3.6,0,.8,-.8,34],[.3,2.8,2.6,0,.8,-.8,34]],fx:[['knock',.4]]});
 L('NARR',"...somebody knocked.",{knk:2,c:[[.3,2.8,2.6,0,.8,-.8,34],[.2,2.4,1.9,0,.8,-.8,34]],g:.1,d:.7});
 B(3.6,{title:1,mu:'door',c:[[0,5,12.5,0,1.6,-1.6,36],[0,5.6,14,0,1.8,-1.6,36]],fx:[['thud',.1]]});
@@ -18,7 +18,7 @@ B(3.6,{title:1,mu:'door',c:[[0,5,12.5,0,1.6,-1.6,36],[0,5.6,14,0,1.8,-1.6,36]],f
 L('NARR',"My name is Mister Velvet. I used to own a hundred floors. Now I mop this one.",{mu:'sneak2',p:{VELVET:at(-3.4,5.6,.45,{mood:'tired',act0:'mop'}),MOSS:at(1.7,.3,-.1,{mode:'soak',y:-.35,mood:'soft'})},mop:1,c:[[-6.4,2.8,12.4,-3,2,4.6,32],[-5,2.8,11.6,-2.8,2,4.6,32]],lk:{VELVET:[-2.6,0,8],MOSS:[0,2,9]},d:.3});
 L('NARR',"I work nights. It is part of my apology.",{mop:1,c:'ms:VELVET',f:{VELVET:'tired'},lk:{VELVET:[-2.6,.4,8]}});
 B(1.7,{mop:1,c:[-3.0,2.9,10.4,-3.3,2.3,5.6,32],a:{VELVET:'gasp'},f:{VELVET:'shock'},lk:{VELVET:[-3,0,7]},dripon:1,fx:[['drip',.1],['gasp',.3]]});
-L('NARR',"I am a cat. I hate water. Please remember that for later.",{mop:1,c:'cu:VELVET',f:{VELVET:'suspicious'},lk:{VELVET:[-3.2,2.5,12]},d:.4});
+L('NARR',"I am a cat. I hate water. Please remember that for later.",{c:'cu:VELVET',f:{VELVET:'suspicious'},lk:{VELVET:[-3.2,2.5,12]},d:.4});
 L('VELVET',"We closed at ten.",{mop:1,cup:1,c:'mcu:VELVET',lk:{VELVET:'MOSS'},f:{VELVET:'firm'},to:'MOSS'});
 L('MOSS',"Okay.",{c:'mcu:MOSS',dy:-.2,cup:1,lk:{MOSS:[-1,2.6,6]},g:.4,d:.4});
 L('VELVET',"It is two in the morning.",{mop:1,c:'mcu:VELVET',f:{VELVET:'angry'},to:'MOSS'});

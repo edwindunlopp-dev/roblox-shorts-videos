@@ -2,19 +2,21 @@
 import json,sys,subprocess,hashlib,os,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 ep=sys.argv[1];FPS=24;SR=48000
-V={'MOSS':('am_onyx+bm_lewis',.92,.9),'PIM':('am_puck+am_liam',1.14,1.1),'VELVET':('bm_george+bm_fable',1.0,.98),'GWEN':('af_nova+bf_isabella',1.1,1.04),'DOLORES':('bf_emma',.68,.86),'BERT':('am_echo+bm_daniel',1.1,1.12),'PIG':('am_fenrir+am_adam',1.08,.92),'RAB':('af_bella+af_sky',1.12,1.1),'DUCK':('am_eric+bm_daniel',1.15,1.08),'BEAR':('am_adam+am_onyx',.96,.84),'SHEEP':('bm_lewis+am_echo',.98,1.1),'FOX':('am_liam',1.05,1.0)}
-GB={'VELVET','DOLORES'}
+V={'MOSS':('am_onyx+bm_lewis',.92,.9),'PIM':('am_puck+am_liam',1.14,1.1),'VELVET':('bm_george+bm_fable',1.0,.98),'GWEN':('af_nova+bf_isabella',1.1,1.04),'DOLORES':('bf_emma',.68,.86),'BERT':('am_echo+bm_daniel',1.1,1.12),'PIG':('am_fenrir+am_adam',1.08,.92),'RAB':('af_bella+af_sky',1.12,1.1),'DUCK':('am_eric+bm_daniel',1.15,1.08),'BEAR':('am_adam+am_onyx',.96,.84),'SHEEP':('bm_lewis+am_echo',.98,1.1),'FOX':('am_liam',1.05,1.0),
+   # NARR = Velvet's voice-over; PELLB = Pell inside a bubble, PELLM = Pell behind a door (4th value: extra ffmpeg filter)
+   'NARR':('bm_george+bm_fable',.96,.96),'PELL':('bm_fable',.9,1.13),'PELLB':('bm_fable',.9,1.13,'lowpass=f=4200,equalizer=f=900:g=4:w=600,tremolo=f=7:d=0.12'),'PELLM':('bm_fable',.9,1.13,'lowpass=f=2600,equalizer=f=1200:g=4:w=800'),'WICK':('bf_lily',1.08,1.1),'DOLLY':('bf_emma',1.12,1.08)}
+GB={'VELVET','DOLORES','NARR','PELL','PELLB','PELLM','WICK','DOLLY'}
 items=json.loads(subprocess.run(['node','--input-type=module','-e',f"import I from './{ep}/story.js';console.log(JSON.stringify(I.map(i=>({{w:i.w,x:i.x,g:i.g,d:i.d}}))))"],capture_output=True,text=True,check=True).stdout)
 k=None;os.makedirs(ep+'/vc',exist_ok=True);t=0;out=[];voice=[];env=[];srt=[]
 def say(w,x):
     global k
-    v,sp,p=V[w];h=hashlib.md5(f'{V[w]}{x}'.encode()).hexdigest()[:12];f=f'{ep}/vc/{h}.wav'
+    v,sp,p=V[w][:3];xf=','+V[w][3] if len(V[w])>3 else '';h=hashlib.md5(f'{V[w]}{x}'.encode()).hexdigest()[:12];f=f'{ep}/vc/{h}.wav'
     if not os.path.exists(f):
         k=k or Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin')
         st=sum(k.get_voice_style(q) for q in v.split('+'))/len(v.split('+'))
         a,sr=k.create(x,voice=st,speed=sp/p,lang='en-gb' if w in GB else 'en-us')
         nz=np.where(abs(a)>.012)[0];a=a[max(0,nz[0]-400):nz[-1]+1400];a[-600:]*=np.linspace(1,0,600);a=a*(.11/np.sqrt((a[abs(a)>.02]**2).mean()));sf.write('/tmp/a.wav',np.clip(a,-1,1),sr)
-        subprocess.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/a.wav','-af',f'asetrate={int(sr*p)},aresample={SR},highpass=f=70,treble=g=1.5:f=5000',f],check=True)
+        subprocess.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/a.wav','-af',f'asetrate={int(sr*p)},aresample={SR},highpass=f=70,treble=g=1.5:f=5000{xf}',f],check=True)
     return sf.read(f)[0]
 q=lambda s:round(s*FPS)/FPS
 for i in items:

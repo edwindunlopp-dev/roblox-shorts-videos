@@ -1,0 +1,297 @@
+[
+ {
+  "id": "rule",
+  "who": "DANA",
+  "text": "In this town, nobody is allowed to use the good plates.",
+  "gap": 0.05
+ },
+ {
+  "id": "c1",
+  "who": "TOWN",
+  "text": "That's for company!",
+  "gap": 0.12,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "couch",
+  "who": "DANA",
+  "text": "My neighbor has a good couch.",
+  "gap": 0.2
+ },
+ {
+  "id": "couch2",
+  "who": "DANA",
+  "text": "He sits next to it.",
+  "gap": 0.2
+ },
+ {
+  "id": "bridge",
+  "who": "DANA",
+  "text": "We have a good bridge.",
+  "gap": 0.3
+ },
+ {
+  "id": "swim",
+  "who": "DANA",
+  "text": "We swim.",
+  "gap": 0.35
+ },
+ {
+  "id": "doc",
+  "who": "DANA",
+  "text": "There's a good doctor, too.",
+  "gap": 0.35
+ },
+ {
+  "id": "doc2",
+  "who": "DANA",
+  "text": "I got the other one.",
+  "gap": 0.15
+ },
+ {
+  "id": "knee",
+  "who": "ODOC",
+  "text": "Is this your knee?",
+  "gap": 0.3
+ },
+ {
+  "id": "dana",
+  "who": "DANA",
+  "text": "I'm Dana. I'm 34. I married into this town nine years ago.",
+  "gap": 0.45
+ },
+ {
+  "id": "bev",
+  "who": "DANA",
+  "text": "My mother-in-law, Bev, is in charge of the plates.",
+  "gap": 0.15
+ },
+ {
+  "id": "first",
+  "who": "DANA",
+  "text": "My first night here, they used everything.",
+  "gap": 0.3
+ },
+ {
+  "id": "all",
+  "who": "DANA",
+  "text": "The good plates. The good bridge. The good doctor came.",
+  "gap": 0.15
+ },
+ {
+  "id": "dino",
+  "who": "DANA",
+  "text": "The next morning, I got the dinosaur plate.",
+  "gap": 0.45
+ },
+ {
+  "id": "nine",
+  "who": "DANA",
+  "text": "It's been the dinosaur for nine years.",
+  "gap": 0.25
+ },
+ {
+  "id": "want",
+  "who": "DANA",
+  "text": "I just want one dinner on a good plate.",
+  "gap": 0.25
+ },
+ {
+  "id": "c2",
+  "who": "TOWN",
+  "text": "That's for company!",
+  "gap": 0.1,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "stache",
+  "who": "DANA",
+  "text": "So I put on a mustache and rang the bell.",
+  "gap": 0.25
+ },
+ {
+  "id": "st2",
+  "who": "DANA",
+  "text": "The mustache got a good plate.",
+  "gap": 0.4
+ },
+ {
+  "id": "st3",
+  "who": "DANA",
+  "text": "I got the dinosaur.",
+  "gap": 0.35
+ },
+ {
+  "id": "move",
+  "who": "DANA",
+  "text": "So I moved away for a week, so I could come back and visit.",
+  "gap": 0.35
+ },
+ {
+  "id": "set",
+  "who": "DANA",
+  "text": "They set my place every night.",
+  "gap": 0.25
+ },
+ {
+  "id": "set2",
+  "who": "DANA",
+  "text": "With the dinosaur.",
+  "gap": 0.3
+ },
+ {
+  "id": "mid",
+  "who": "DANA",
+  "text": "So at midnight, I just took one.",
+  "gap": 0.4
+ },
+ {
+  "id": "bottom",
+  "who": "DANA",
+  "text": "It was the bottom one.",
+  "gap": 0.75
+ },
+ {
+  "id": "robe",
+  "who": "DANA",
+  "text": "Bev came down in her robe.",
+  "gap": 2.3
+ },
+ {
+  "id": "floor",
+  "who": "DANA",
+  "text": "She didn't yell. She sat down on the floor with me.",
+  "gap": 0.25
+ },
+ {
+  "id": "what",
+  "who": "DANA",
+  "text": "I said, that first night. What did I do wrong?",
+  "gap": 0.45
+ },
+ {
+  "id": "noth",
+  "who": "BEV",
+  "text": "Nothing, honey.",
+  "gap": 0.6
+ },
+ {
+  "id": "stay",
+  "who": "BEV",
+  "text": "You stayed.",
+  "gap": 0.45
+ },
+ {
+  "id": "goes",
+  "who": "BEV",
+  "text": "Company goes home.",
+  "gap": 0.7
+ },
+ {
+  "id": "son",
+  "who": "BEV",
+  "text": "That dinosaur was my son's. I don't give it to just anybody.",
+  "gap": 0.5
+ },
+ {
+  "id": "sign",
+  "who": "BEV",
+  "text": "I even changed the sign.",
+  "gap": 0.4
+ },
+ {
+  "id": "saw",
+  "who": "DANA",
+  "text": "I saw the sign. I went from a one to a zero.",
+  "gap": 0.35
+ },
+ {
+  "id": "other",
+  "who": "BEV",
+  "text": "Read the other line.",
+  "gap": 0.6
+ },
+ {
+  "id": "fam",
+  "who": "DANA",
+  "text": "Family. Four hundred and thirteen.",
+  "gap": 1.7
+ },
+ {
+  "id": "why",
+  "who": "DANA",
+  "text": "So why do the people who leave get the good plates?",
+  "gap": 1.0
+ },
+ {
+  "id": "huh",
+  "who": "BEV",
+  "text": "No idea.",
+  "gap": 0.957
+ },
+ {
+  "id": "new",
+  "who": "DANA",
+  "text": "So now we use the good stuff.",
+  "gap": 0.3
+ },
+ {
+  "id": "pc",
+  "who": "DANA",
+  "text": "My neighbor sat on the good couch. It's not a good couch.",
+  "gap": 0.25
+ },
+ {
+  "id": "pb",
+  "who": "DANA",
+  "text": "We crossed the good bridge. On the other side, there's a better bridge.",
+  "gap": 0.25
+ },
+ {
+  "id": "pd",
+  "who": "GDOC",
+  "text": "That's an elbow.",
+  "gap": 0.3
+ },
+ {
+  "id": "glue",
+  "who": "DANA",
+  "text": "And we glued the plates back together. Now they look like family.",
+  "gap": 0.35
+ },
+ {
+  "id": "one",
+  "who": "DANA",
+  "text": "Only one of them never broke.",
+  "gap": 0.3
+ },
+ {
+  "id": "tire",
+  "who": "DANA",
+  "text": "Then last night, a guy got a flat tire. Company.",
+  "gap": 0.35
+ },
+ {
+  "id": "reach",
+  "who": "DANA",
+  "text": "He reached for the dinosaur.",
+  "gap": 0.25
+ },
+ {
+  "id": "c3",
+  "who": "TOWN",
+  "text": "That's for family!",
+  "gap": 0.12,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "poor",
+  "who": "DANA",
+  "text": "He got the good one. Poor guy.",
+  "gap": 0.35,
+  "tail": 1.6
+ }
+]

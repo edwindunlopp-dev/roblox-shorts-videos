@@ -1,0 +1,318 @@
+[
+{
+"id": "rule",
+"who": "PETE",
+"text": "In this town, nobody is allowed to let go.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "Don't let go!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1,
+"cg": 0.13
+},
+{
+"id": "hand",
+"who": "PETE",
+"text": "Two guys shook hands in 2014.",
+"gap": 0.2
+},
+{
+"id": "hand2",
+"who": "PETE",
+"text": "They sleep in shifts.",
+"gap": 0.3
+},
+{
+"id": "trap",
+"who": "PETE",
+"text": "A trapeze guy caught a trapeze girl in 2006.",
+"gap": 0.25
+},
+{
+"id": "trap2",
+"who": "PETE",
+"text": "They have two kids.",
+"gap": 0.3
+},
+{
+"id": "door",
+"who": "PETE",
+"text": "And this man held the door for somebody, in 2009.",
+"gap": 0.3
+},
+{
+"id": "door2",
+"who": "PETE",
+"text": "She was pretty far away.",
+"gap": 0.45
+},
+{
+"id": "frank",
+"who": "PETE",
+"text": "We have a sign. Frank's holding it.",
+"gap": 0.35
+},
+{
+"id": "pete",
+"who": "PETE",
+"text": "I'm Pete. I'm 34. I'm learning to ride a bike.",
+"gap": 0.45
+},
+{
+"id": "mom",
+"who": "PETE",
+"text": "That's my mom. She's had the seat since I was six.",
+"gap": 0.25
+},
+{
+"id": "g1",
+"who": "CONN",
+"text": "I got you!",
+"gap": 0.15
+},
+{
+"id": "date",
+"who": "PETE",
+"text": "I went on a date last week.",
+"gap": 0.3
+},
+{
+"id": "date2",
+"who": "PETE",
+"text": "Mom had the soup.",
+"gap": 0.3
+},
+{
+"id": "want",
+"who": "PETE",
+"text": "I'd just like to go around the block once. Alone.",
+"gap": 0.4
+},
+{
+"id": "fast",
+"who": "PETE",
+"text": "So I pedaled as fast as I could.",
+"gap": 0.35
+},
+{
+"id": "fast2",
+"who": "PETE",
+"text": "Mom got a speeding ticket.",
+"gap": 0.55
+},
+{
+"id": "ex",
+"who": "PETE",
+"text": "So I got an exercise bike. It doesn't go anywhere.",
+"gap": 0.4
+},
+{
+"id": "g2",
+"who": "CONN",
+"text": "I got you!",
+"gap": 0.45
+},
+{
+"id": "wire",
+"who": "PETE",
+"text": "So I rode across a canyon, on a wire.",
+"gap": 0.4
+},
+{
+"id": "wire2",
+"who": "PETE",
+"text": "Nobody would follow me out there.",
+"gap": 0.2
+},
+{
+"id": "g3",
+"who": "CONN",
+"text": "I got you!",
+"gap": 0.55
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "Don't let go!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1,
+"cg": 0.13
+},
+{
+"id": "night",
+"who": "PETE",
+"text": "That night, we rode home. There was one streetlight.",
+"gap": 0.7
+},
+{
+"id": "shad",
+"who": "PETE",
+"text": "And I saw our shadows.",
+"gap": 0.35
+},
+{
+"id": "nots",
+"who": "PETE",
+"text": "She wasn't holding the seat.",
+"gap": 1.5
+},
+{
+"id": "when",
+"who": "PETE",
+"text": "Mom? When did you let go?",
+"gap": 0.9
+},
+{
+"id": "c98",
+"who": "CONN",
+"text": "Nineteen ninety-eight.",
+"gap": 0.8
+},
+{
+"id": "start",
+"who": "PETE",
+"text": "That's when we started.",
+"gap": 0.5
+},
+{
+"id": "good",
+"who": "CONN",
+"text": "You were good, honey.",
+"gap": 0.35
+},
+{
+"id": "onw",
+"who": "PETE",
+"text": "What about the wire?",
+"gap": 0.5
+},
+{
+"id": "sand",
+"who": "CONN",
+"text": "I had a sandwich.",
+"gap": 0.45
+},
+{
+"id": "why",
+"who": "PETE",
+"text": "Then why are you still running?",
+"gap": 0.7
+},
+{
+"id": "said",
+"who": "CONN",
+"text": "You said, don't let go.",
+"gap": 0.8
+},
+{
+"id": "kid",
+"who": "KIDP",
+"text": "Don't let go!",
+"gap": 0.45
+},
+{
+"id": "town",
+"who": "PETE",
+"text": "I said it so loud, the whole town made a sign.",
+"gap": 0.7
+},
+{
+"id": "easy",
+"who": "CONN",
+"text": "I let go of the bike, honey. That part was easy.",
+"gap": 0.6
+},
+{
+"id": "hands",
+"who": "CONN",
+"text": "I just never figured out what to do with my hands.",
+"gap": 0.6
+},
+{
+"id": "off",
+"who": "PETE",
+"text": "So I got off. And I gave her something to hold.",
+"gap": 1.3
+},
+{
+"id": "never",
+"who": "CONN",
+"text": "I never learned how.",
+"gap": 0.7
+},
+{
+"id": "got",
+"who": "PETE",
+"text": "I got you.",
+"gap": 0.35
+},
+{
+"id": "dont",
+"who": "CONN",
+"text": "Don't let go!",
+"gap": 0.7
+},
+{
+"id": "chg",
+"who": "PETE",
+"text": "So we changed the sign.",
+"gap": 1.7
+},
+{
+"id": "nail",
+"who": "PETE",
+"text": "Frank let go of it. It had nails.",
+"gap": 0.3
+},
+{
+"id": "net",
+"who": "PETE",
+"text": "The trapeze family came down. There was a net.",
+"gap": 0.3
+},
+{
+"id": "lady",
+"who": "PETE",
+"text": "And the lady finally got to the door.",
+"gap": 0.3
+},
+{
+"id": "lady2",
+"who": "PETE",
+"text": "She wasn't going in.",
+"gap": 0.45
+},
+{
+"id": "port",
+"who": "PETE",
+"text": "I let go of my mom on Sunday. She's in Portugal.",
+"gap": 0.4
+},
+{
+"id": "now",
+"who": "PETE",
+"text": "Now I don't know what to do with my hands.",
+"gap": 1.0
+},
+{
+"id": "shake",
+"who": "PETE",
+"text": "So I shook a guy's hand.",
+"gap": 0.4
+},
+{
+"id": "c5",
+"who": "TOWN",
+"text": "Don't let go!",
+"gap": 0.45,
+"crowd": 1,
+"shout": 1,
+"cg": 0.13,
+"tail": 1.6
+}
+]

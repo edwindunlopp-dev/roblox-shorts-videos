@@ -1,0 +1,293 @@
+[
+{
+"id": "rule",
+"who": "PAM",
+"text": "In this town, nobody is allowed to touch the thermostat.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "Put on a coat!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1,
+"cg": 0.13
+},
+{
+"id": "deg",
+"who": "PAM",
+"text": "It's forty-eight degrees. It's July.",
+"gap": 0.2
+},
+{
+"id": "cats",
+"who": "PAM",
+"text": "My neighbor has eleven cats.",
+"gap": 0.2
+},
+{
+"id": "cats2",
+"who": "PAM",
+"text": "He's wearing them.",
+"gap": 0.3
+},
+{
+"id": "soup",
+"who": "PAM",
+"text": "The ice cream truck sells soup.",
+"gap": 0.2
+},
+{
+"id": "soup2",
+"who": "PAM",
+"text": "In a cone.",
+"gap": 0.25
+},
+{
+"id": "film",
+"who": "PAM",
+"text": "And the movie theater only shows a fireplace.",
+"gap": 0.25
+},
+{
+"id": "film2",
+"who": "PAM",
+"text": "I've seen it nine times. It holds up.",
+"gap": 0.15
+},
+{
+"id": "pam",
+"who": "PAM",
+"text": "I'm Pam. I'm 34. I'm a hand model.",
+"gap": 0.35
+},
+{
+"id": "coat",
+"who": "PAM",
+"text": "I've had this coat since I was six. I'm still growing into it.",
+"gap": 0.6
+},
+{
+"id": "want",
+"who": "PAM",
+"text": "And I'd just like it one degree warmer.",
+"gap": 0.2
+},
+{
+"id": "dad",
+"who": "PAM",
+"text": "That's my dad. He guards the thermostat. No coat.",
+"gap": 0.25
+},
+{
+"id": "hot",
+"who": "BURT",
+"text": "I run hot.",
+"gap": 0.3
+},
+{
+"id": "ask",
+"who": "PAM",
+"text": "So I asked him nicely.",
+"gap": 0.3
+},
+{
+"id": "a2",
+"who": "BURT",
+"text": "I'm not heating the whole outdoors!",
+"gap": 0.15
+},
+{
+"id": "a3",
+"who": "PAM",
+"text": "Dad. It's outdoors.",
+"gap": 0.25
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "Put on a coat!",
+"gap": 0.2,
+"crowd": 1,
+"shout": 1,
+"cg": 0.13
+},
+{
+"id": "ice",
+"who": "PAM",
+"text": "So I put ice on it, so it would think it was cold.",
+"gap": 0.25
+},
+{
+"id": "ice2",
+"who": "PAM",
+"text": "By morning, somebody had put a coat on it.",
+"gap": 0.3
+},
+{
+"id": "rep",
+"who": "PAM",
+"text": "So I called a repairman. He opened it. He closed it.",
+"gap": 0.35
+},
+{
+"id": "rep2",
+"who": "REPA",
+"text": "No charge.",
+"gap": 0.6
+},
+{
+"id": "rep3",
+"who": "PAM",
+"text": "I have never been so scared.",
+"gap": 0.35
+},
+{
+"id": "night",
+"who": "PAM",
+"text": "So that night, I took off my glove, and I touched it.",
+"gap": 0.6
+},
+{
+"id": "one",
+"who": "PAM",
+"text": "One degree. Nothing.",
+"gap": 0.55
+},
+{
+"id": "nin",
+"who": "PAM",
+"text": "Ninety degrees. Nothing.",
+"gap": 0.35
+},
+{
+"id": "off",
+"who": "PAM",
+"text": "And then it came off in my hand.",
+"gap": 0.4
+},
+{
+"id": "who",
+"who": "BURT",
+"text": "Who touched it?",
+"gap": 1.0,
+"sp": 0.88
+},
+{
+"id": "b1",
+"who": "BURT",
+"text": "It broke in 1998. You were six.",
+"gap": 1.0
+},
+{
+"id": "why",
+"who": "PAM",
+"text": "Why didn't you fix it?",
+"gap": 0.4
+},
+{
+"id": "b2",
+"who": "BURT",
+"text": "With what?",
+"gap": 0.7,
+"sp": 0.88
+},
+{
+"id": "b3",
+"who": "BURT",
+"text": "So I told everybody it was a rule.",
+"gap": 0.9
+},
+{
+"id": "warm",
+"who": "PAM",
+"text": "But I was warm, Dad. That whole winter, I was warm.",
+"gap": 0.6
+},
+{
+"id": "tag",
+"who": "PAM",
+"text": "And then I looked at the tag in my coat.",
+"gap": 0.8
+},
+{
+"id": "nohot",
+"who": "PAM",
+"text": "You don't run hot.",
+"gap": 3.6,
+"sp": 0.88
+},
+{
+"id": "b4",
+"who": "BURT",
+"text": "No.",
+"gap": 0.8,
+"sp": 0.88
+},
+{
+"id": "put",
+"who": "PAM",
+"text": "Put on a coat, Dad.",
+"gap": 0.7,
+"sp": 0.88
+},
+{
+"id": "fit",
+"who": "PAM",
+"text": "It was never too big. It was just his.",
+"gap": 1.0
+},
+{
+"id": "fix",
+"who": "PAM",
+"text": "The whole town chipped in. We fixed it by lunch.",
+"gap": 0.7
+},
+{
+"id": "p1",
+"who": "PAM",
+"text": "The cats moved out. They said he was clingy.",
+"gap": 0.25
+},
+{
+"id": "p2",
+"who": "PAM",
+"text": "The truck has ice cream again. Everybody asks for the soup.",
+"gap": 0.25
+},
+{
+"id": "p3",
+"who": "PAM",
+"text": "And the movie got a sequel. It's a fan.",
+"gap": 0.25
+},
+{
+"id": "end",
+"who": "PAM",
+"text": "Now my dad picks the temperature. It's a hundred and four.",
+"gap": 0.35
+},
+{
+"id": "cool",
+"who": "PAM",
+"text": "Dad? One degree cooler?",
+"gap": 0.3
+},
+{
+"id": "cold",
+"who": "BURT",
+"text": "I run cold.",
+"gap": 0.4
+},
+{
+"id": "c5",
+"who": "TOWN",
+"text": "Take off a coat!",
+"gap": 0.35,
+"crowd": 1,
+"shout": 1,
+"tail": 1.5,
+"cg": 0.13
+}
+]

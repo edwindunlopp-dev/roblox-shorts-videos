@@ -32,7 +32,7 @@ Write it out and cut 20% before voicing. If the reveal does not make you feel so
 
 ## Voices and sound
 - `NARR` am_michael. Vary the narrator between episodes (am_puck, am_fenrir, af_heart, af_bella, bm_george) by adding a new `who` in `tts.py` and using it in `talk()`.
-- `town/sound.py`: `bounce(a,b)` is the town tune; vary its tune and bpm. Night scenes: `piano` and `pad`. Go silent for a beat before the big line. End with `finish()`.
+- `town/sound.py`: `bounce(a,b)` is the town tune; vary its tune and bpm. Night scenes: `piano` and `pad`. `town/laugh.py` (exec it after sound.py) has tested laughs, crowd laughter and duck quacks. Go silent for a beat before the big line. End with `finish()`.
 
 ## Build
 `TAIL=1.3 python3 tts.py epN` → write `epN/town.js` → `bash sheet.sh epN ...` → `nohup ./build.sh epN > epN/build.log 2>&1 &`, then poll with short sleeps until `BUILT` (5-15 min) → `bash check.sh epN` → look at `epN/f.jpg`.

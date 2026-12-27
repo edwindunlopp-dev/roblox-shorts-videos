@@ -1,0 +1,300 @@
+[
+{
+"id": "rule",
+"who": "STU",
+"gap": 0.05,
+"text": "In this town, nobody is allowed to laugh."
+},
+{
+"id": "t1",
+"who": "TOWN",
+"gap": 0.12,
+"text": "Not funny!",
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "ban",
+"who": "STU",
+"gap": 0.2,
+"text": "My neighbor slipped on a banana peel."
+},
+{
+"id": "sil",
+"who": "STU",
+"gap": 0.35,
+"text": "We had a moment of silence."
+},
+{
+"id": "law",
+"who": "STU",
+"gap": 0.9,
+"text": "Our clowns are all lawyers now."
+},
+{
+"id": "car",
+"who": "STU",
+"gap": 0.25,
+"text": "They still share one car."
+},
+{
+"id": "hye",
+"who": "STU",
+"gap": 0.4,
+"text": "And we put the hyena in jail."
+},
+{
+"id": "hil",
+"who": "STU",
+"gap": 0.3,
+"text": "He thinks it's hilarious."
+},
+{
+"id": "im",
+"who": "STU",
+"gap": 0.95,
+"text": "I'm Stu. I'm 34. I'm a comedian."
+},
+{
+"id": "gre",
+"who": "STU",
+"gap": 0.25,
+"text": "I think it's going great."
+},
+{
+"id": "ele",
+"who": "STU",
+"gap": 0.45,
+"text": "In eleven years, I've never heard a laugh."
+},
+{
+"id": "one",
+"who": "STU",
+"gap": 0.3,
+"text": "I just want to hear one."
+},
+{
+"id": "bes",
+"who": "STU",
+"gap": 0.35,
+"text": "So I told my best joke."
+},
+{
+"id": "pur",
+"who": "STU",
+"gap": 0.25,
+"text": "The whole front row turned purple."
+},
+{
+"id": "t2",
+"who": "TOWN",
+"gap": 0.4,
+"text": "Not funny!",
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "cop",
+"who": "STU",
+"gap": 0.35,
+"text": "So I tickled a cop with a feather."
+},
+{
+"id": "duc",
+"who": "STU",
+"gap": 0.45,
+"text": "Now I can't go within fifty feet of a duck."
+},
+{
+"id": "own",
+"who": "STU",
+"gap": 0.55,
+"text": "So I laughed at my own joke. I got arrested."
+},
+{
+"id": "jur",
+"who": "STU",
+"gap": 0.3,
+"text": "They read my joke to the jury."
+},
+{
+"id": "t3",
+"who": "TOWN",
+"gap": 0.6,
+"text": "Not funny!",
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "fre",
+"who": "STU",
+"gap": 0.35,
+"text": "So I was free to go."
+},
+{
+"id": "nig",
+"who": "STU",
+"gap": 0.8,
+"text": "That night, there was one person left in the club."
+},
+{
+"id": "dot",
+"who": "STU",
+"gap": 0.35,
+"text": "Dot. Front row. Every single show."
+},
+{
+"id": "ask",
+"who": "STU",
+"gap": 0.4,
+"text": "I said, Dot. Why do you even come?"
+},
+{
+"id": "mur",
+"who": "DOTT",
+"gap": 0.6,
+"text": "My husband Murray used to do this."
+},
+{
+"id": "bak",
+"who": "DOTT",
+"gap": 0.45,
+"text": "I sat in the back, so he couldn't pick on me."
+},
+{
+"id": "say",
+"who": "DOTT",
+"gap": 0.45,
+"text": "And he'd say, one day, Dot, I'll get you in the front row."
+},
+{
+"id": "did",
+"who": "DOTT",
+"gap": 0.6,
+"text": "It took him forty years."
+},
+{
+"id": "fun",
+"who": "DOTT",
+"gap": 0.7,
+"text": "It was his funeral."
+},
+{
+"id": "crd",
+"who": "DOTT",
+"gap": 0.7,
+"text": "There was a card on my chair."
+},
+{
+"id": "lau",
+"who": "DOTT",
+"gap": 2.6,
+"text": "And I laughed.",
+"sp": 0.9
+},
+{
+"id": "lou",
+"who": "DOTT",
+"gap": 0.5,
+"text": "So loud. And everybody just stared at me."
+},
+{
+"id": "nic",
+"who": "DOTT",
+"gap": 0.5,
+"text": "They put up that sign the next day. To be nice."
+},
+{
+"id": "sin",
+"who": "DOTT",
+"gap": 0.45,
+"text": "And nobody's laughed around me since."
+},
+{
+"id": "frt",
+"who": "STU",
+"gap": 0.9,
+"text": "Dot. He worked on that joke for forty years."
+},
+{
+"id": "kil",
+"who": "STU",
+"gap": 0.6,
+"text": "And it killed.",
+"sp": 0.92
+},
+{
+"id": "ntf",
+"who": "DOTT",
+"gap": 1.5,
+"text": "Not funny.",
+"sp": 0.8
+},
+{
+"id": "lik",
+"who": "STU",
+"gap": 2.7,
+"text": "It turns out, Dot laughs like a duck."
+},
+{
+"id": "leg",
+"who": "STU",
+"gap": 0.45,
+"text": "So, legally, I had to leave."
+},
+{
+"id": "okb",
+"who": "STU",
+"gap": 0.9,
+"text": "My neighbor said we could laugh about the banana now."
+},
+{
+"id": "mar",
+"who": "STU",
+"gap": 0.25,
+"text": "We'd been holding that since March."
+},
+{
+"id": "cl2",
+"who": "STU",
+"gap": 2.0,
+"text": "The lawyers went back to being clowns."
+},
+{
+"id": "tel",
+"who": "STU",
+"gap": 0.4,
+"text": "Nobody could tell."
+},
+{
+"id": "bk2",
+"who": "STU",
+"gap": 0.7,
+"text": "And Dot sat in the back again."
+},
+{
+"id": "mu2",
+"who": "STU",
+"gap": 0.35,
+"text": "We saved the front row for Murray."
+},
+{
+"id": "tol",
+"who": "STU",
+"gap": 0.5,
+"text": "So I told my best joke."
+},
+{
+"id": "imf",
+"who": "STU",
+"gap": 2.4,
+"text": "Turns out, I'm funny."
+},
+{
+"id": "end",
+"who": "HYEN",
+"gap": 0.75,
+"text": "Not funny.",
+"tail": 1.7
+}
+]

@@ -1,0 +1,270 @@
+[
+ {
+  "id": "rule",
+  "who": "GLEN",
+  "text": "In this town, nobody is allowed to forget.",
+  "gap": 0.05
+ },
+ {
+  "id": "s1",
+  "who": "TOWN",
+  "text": "Hi, Mom!",
+  "gap": 0.15,
+  "shout": 1,
+  "crowd": 1
+ },
+ {
+  "id": "once",
+  "who": "GLEN",
+  "text": "When I was seven, I called my teacher Mom.",
+  "gap": 0.25
+ },
+ {
+  "id": "kid",
+  "who": "KIDG",
+  "text": "Mom?",
+  "gap": 0.35
+ },
+ {
+  "id": "time",
+  "who": "GLEN",
+  "text": "One time. In 1999.",
+  "gap": 0.9
+ },
+ {
+  "id": "wait",
+  "who": "GLEN",
+  "text": "A waiter told my neighbor, enjoy your meal.",
+  "gap": 0.45
+ },
+ {
+  "id": "you",
+  "who": "YOUT",
+  "text": "You too!",
+  "gap": 0.25
+ },
+ {
+  "id": "day",
+  "who": "GLEN",
+  "text": "We all get the day off for that.",
+  "gap": 0.45
+ },
+ {
+  "id": "wave",
+  "who": "GLEN",
+  "text": "This guy waved at somebody who wasn't waving at him.",
+  "gap": 0.3
+ },
+ {
+  "id": "coin",
+  "who": "GLEN",
+  "text": "He's on our money.",
+  "gap": 0.35
+ },
+ {
+  "id": "glen",
+  "who": "GLEN",
+  "text": "I'm Glenn. I'm 34. I'm a firefighter.",
+  "gap": 0.35
+ },
+ {
+  "id": "save",
+  "who": "GLEN",
+  "text": "I have saved nineteen people.",
+  "gap": 0.15
+ },
+ {
+  "id": "s2",
+  "who": "RESQ",
+  "text": "Hi, Mom!",
+  "gap": 0.4,
+  "shout": 1
+ },
+ {
+  "id": "want",
+  "who": "GLEN",
+  "text": "I just wanted them to forget it.",
+  "gap": 0.4
+ },
+ {
+  "id": "a1",
+  "who": "GLEN",
+  "text": "So I did something worse. I fell in a wedding cake.",
+  "gap": 0.25
+ },
+ {
+  "id": "a1b",
+  "who": "GLEN",
+  "text": "They called it the sequel.",
+  "gap": 0.55
+ },
+ {
+  "id": "a2",
+  "who": "GLEN",
+  "text": "So I moved to Antarctica.",
+  "gap": 0.45
+ },
+ {
+  "id": "a2b",
+  "who": "GLEN",
+  "text": "It took the penguins a week.",
+  "gap": 0.3
+ },
+ {
+  "id": "s3",
+  "who": "PENG",
+  "text": "Hi, Mom!",
+  "gap": 0.35,
+  "shout": 1,
+  "crowd": 1
+ },
+ {
+  "id": "a3",
+  "who": "GLEN",
+  "text": "So I hired a hypnotist, to make the whole town forget.",
+  "gap": 0.4
+ },
+ {
+  "id": "a3b",
+  "who": "GLEN",
+  "text": "And it worked. They forgot everything.",
+  "gap": 0.35
+ },
+ {
+  "id": "s4",
+  "who": "TOWN",
+  "text": "Hi, Mom!",
+  "gap": 1.0,
+  "shout": 1,
+  "crowd": 1
+ },
+ {
+  "id": "night",
+  "who": "GLEN",
+  "text": "That night, I went to unplug the sign.",
+  "gap": 0.6
+ },
+ {
+  "id": "some",
+  "who": "GLEN",
+  "text": "Somebody was already up there, changing a light bulb.",
+  "gap": 0.25
+ },
+ {
+  "id": "her",
+  "who": "GLEN",
+  "text": "It was her. The teacher.",
+  "gap": 0.5
+ },
+ {
+  "id": "why",
+  "who": "GLEN",
+  "text": "I asked her why she'd keep this going.",
+  "gap": 0.35
+ },
+ {
+  "id": "j1",
+  "who": "JOAN",
+  "text": "I was a substitute, honey. I had you for one day.",
+  "gap": 0.5
+ },
+ {
+  "id": "j2",
+  "who": "JOAN",
+  "text": "I never had any kids.",
+  "gap": 0.5
+ },
+ {
+  "id": "j3",
+  "who": "JOAN",
+  "text": "Nobody ever called me that before.",
+  "gap": 0.6
+ },
+ {
+  "id": "j4",
+  "who": "JOAN",
+  "text": "And nobody has since.",
+  "gap": 0.5
+ },
+ {
+  "id": "j5",
+  "who": "JOAN",
+  "text": "I was so scared I'd forget it. So I made a rule.",
+  "gap": 0.7
+ },
+ {
+  "id": "thought",
+  "who": "GLEN",
+  "text": "Twenty seven years, I thought that sign was about me.",
+  "gap": 0.7
+ },
+ {
+  "id": "j6",
+  "who": "JOAN",
+  "text": "They all laughed so hard, I never got to answer you.",
+  "gap": 0.6
+ },
+ {
+  "id": "mom",
+  "who": "GLEN",
+  "text": "Mom?",
+  "gap": 1.7
+ },
+ {
+  "id": "yes",
+  "who": "JOAN",
+  "text": "Yes, Glenn?",
+  "gap": 1.0
+ },
+ {
+  "id": "new",
+  "who": "GLEN",
+  "text": "So now, everybody's allowed to forget.",
+  "gap": 1.7
+ },
+ {
+  "id": "bday",
+  "who": "GLEN",
+  "text": "My neighbor went out for dinner. The waiter said, happy birthday.",
+  "gap": 0.35
+ },
+ {
+  "id": "you2",
+  "who": "YOUT",
+  "text": "You too!",
+  "gap": 0.25
+ },
+ {
+  "id": "back",
+  "who": "GLEN",
+  "text": "The guy on our money waved again. Somebody waved back.",
+  "gap": 0.45
+ },
+ {
+  "id": "cards",
+  "who": "GLEN",
+  "text": "And on Mother's Day, I buy two cards.",
+  "gap": 0.45
+ },
+ {
+  "id": "boss",
+  "who": "GLEN",
+  "text": "Then yesterday, I got off the phone with my boss. And I said",
+  "gap": 0.6
+ },
+ {
+  "id": "love",
+  "who": "GLEN",
+  "text": "Love you, bye.",
+  "gap": 0.18
+ },
+ {
+  "id": "s5",
+  "who": "TOWN",
+  "text": "Love you, bye!",
+  "gap": 1.3,
+  "shout": 1,
+  "crowd": 1,
+  "tail": 2.0
+ }
+]

@@ -1,0 +1,281 @@
+[
+{
+"id": "rule",
+"who": "VIN",
+"text": "In this town, nobody is allowed to change.",
+"gap": 0.05
+},
+{
+"id": "s1",
+"who": "TOWN",
+"text": "Same as always!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "bulb",
+"who": "VIN",
+"text": "The lightbulb at our diner died in 2004.",
+"gap": 0.2
+},
+{
+"id": "bulb2",
+"who": "VIN",
+"text": "This is our diner.",
+"gap": 0.55
+},
+{
+"id": "lane",
+"who": "VIN",
+"text": "My neighbor isn't allowed to change lanes.",
+"gap": 0.75
+},
+{
+"id": "lane2",
+"who": "VIN",
+"text": "He was going to the bakery. He's in Canada.",
+"gap": 0.2
+},
+{
+"id": "hall",
+"who": "VIN",
+"text": "And the day they passed it was Halloween.",
+"gap": 0.4
+},
+{
+"id": "judge",
+"who": "VIN",
+"text": "That's our judge.",
+"gap": 0.3
+},
+{
+"id": "vin",
+"who": "VIN",
+"text": "I'm Vince. I'm 34. I have been a bee for twenty five years.",
+"gap": 0.45
+},
+{
+"id": "want",
+"who": "VIN",
+"text": "I would just like to wear a shirt.",
+"gap": 0.25
+},
+{
+"id": "a1",
+"who": "VIN",
+"text": "The shirt was nineteen dollars. I had a twenty.",
+"gap": 0.3
+},
+{
+"id": "a1b",
+"who": "VIN",
+"text": "They're not allowed to give change.",
+"gap": 0.35
+},
+{
+"id": "s2",
+"who": "TOWN",
+"text": "Same as always!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "a2",
+"who": "VIN",
+"text": "So I changed at the diner, in the dark.",
+"gap": 0.3
+},
+{
+"id": "a2b",
+"who": "VIN",
+"text": "And I grabbed the wrong pile.",
+"gap": 0.2
+},
+{
+"id": "a2c",
+"who": "VIN",
+"text": "I was a lobster.",
+"gap": 0.75
+},
+{
+"id": "a3",
+"who": "VIN",
+"text": "So I built a cocoon. You can't outlaw nature.",
+"gap": 0.5
+},
+{
+"id": "a3b",
+"who": "VIN",
+"text": "Three weeks later, I came out.",
+"gap": 0.25
+},
+{
+"id": "a3c",
+"who": "VIN",
+"text": "A bigger bee.",
+"gap": 1.0
+},
+{
+"id": "s3",
+"who": "TOWN",
+"text": "Same as always!",
+"gap": 0.2,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "night",
+"who": "VIN",
+"text": "That night, I sat with Abe. He wrote the rule.",
+"gap": 0.6
+},
+{
+"id": "only",
+"who": "VIN",
+"text": "He's the only guy in town without a costume.",
+"gap": 0.2
+},
+{
+"id": "ring",
+"who": "VIN",
+"text": "His phone was ringing. It rings every night.",
+"gap": 0.9
+},
+{
+"id": "get",
+"who": "VIN",
+"text": "You gonna get that?",
+"gap": 0.5
+},
+{
+"id": "never",
+"who": "ABE",
+"text": "Never have.",
+"gap": 0.4
+},
+{
+"id": "boy",
+"who": "ABE",
+"text": "My boy Danny used to make us costumes. Every Halloween.",
+"gap": 0.7
+},
+{
+"id": "salt",
+"who": "ABE",
+"text": "Salt and pepper. I never wore mine.",
+"gap": 0.3
+},
+{
+"id": "grew",
+"who": "VIN",
+"text": "Then Danny grew up, and he left.",
+"gap": 0.4
+},
+{
+"id": "kept",
+"who": "ABE",
+"text": "I kept it all the same, so he'd know it was home.",
+"gap": 0.4
+},
+{
+"id": "asked",
+"who": "VIN",
+"text": "I asked what Danny said, the day he left.",
+"gap": 0.4
+},
+{
+"id": "said",
+"who": "ABE",
+"text": "He said, you're never going to change.",
+"gap": 0.7
+},
+{
+"id": "town",
+"who": "VIN",
+"text": "Abe. I don't think he meant the town.",
+"gap": 1.5
+},
+{
+"id": "still",
+"who": "VIN",
+"text": "The phone was still ringing.",
+"gap": 0.9
+},
+{
+"id": "hello",
+"who": "ABE",
+"text": "Hello?",
+"gap": 1.9
+},
+{
+"id": "dad",
+"who": "DANP",
+"text": "Dad? You picked up.",
+"gap": 0.6
+},
+{
+"id": "sign",
+"who": "VIN",
+"text": "So we changed the sign.",
+"gap": 1.0
+},
+{
+"id": "light",
+"who": "VIN",
+"text": "We changed the lightbulb.",
+"gap": 0.3
+},
+{
+"id": "laun",
+"who": "VIN",
+"text": "It's a laundromat.",
+"gap": 0.75
+},
+{
+"id": "lane3",
+"who": "VIN",
+"text": "My neighbor finally changed lanes. The bakery closed at five.",
+"gap": 0.45
+},
+{
+"id": "sun",
+"who": "VIN",
+"text": "And on Sunday, Danny came home.",
+"gap": 0.4
+},
+{
+"id": "porch",
+"who": "VIN",
+"text": "His dad was waiting on the porch.",
+"gap": 0.3
+},
+{
+"id": "chg",
+"who": "DAN",
+"text": "You changed.",
+"gap": 1.5
+},
+{
+"id": "itch",
+"who": "ABE",
+"text": "It itches.",
+"gap": 0.7
+},
+{
+"id": "me",
+"who": "VIN",
+"text": "And me? I could finally pick any shirt in the store.",
+"gap": 0.7
+},
+{
+"id": "s4",
+"who": "TOWN",
+"text": "Same as always!",
+"gap": 1.0,
+"crowd": 1,
+"shout": 1,
+"tail": 1.5
+}
+]

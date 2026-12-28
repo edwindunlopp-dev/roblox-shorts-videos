@@ -1,0 +1,304 @@
+[
+ {
+  "id": "rule",
+  "who": "TOBY",
+  "text": "In this town, nobody is allowed to push the button.",
+  "gap": 0.05
+ },
+ {
+  "id": "c1",
+  "who": "TOWN",
+  "text": "Don't push it!",
+  "gap": 0.12,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "ba",
+  "who": "TOBY",
+  "text": "The door at the bank says push. So we use the window.",
+  "gap": 0.15
+ },
+ {
+  "id": "el",
+  "who": "TOBY",
+  "text": "I live on the ninth floor. The elevator has a button.",
+  "gap": 0.15
+ },
+ {
+  "id": "el2",
+  "who": "TOBY",
+  "text": "I hear it's nice up there.",
+  "gap": 0.1
+ },
+ {
+  "id": "si",
+  "who": "TOBY",
+  "text": "And my sister has been in labor since March.",
+  "gap": 0.2
+ },
+ {
+  "id": "c2",
+  "who": "MIDW",
+  "text": "Don't push it!",
+  "gap": 0.12,
+  "shout": 1
+ },
+ {
+  "id": "to",
+  "who": "TOBY",
+  "text": "I'm Toby. I'm 34. I guard the button.",
+  "gap": 0.3
+ },
+ {
+  "id": "to2",
+  "who": "TOBY",
+  "text": "There's a manual. It's one page.",
+  "gap": 0.15
+ },
+ {
+  "id": "to3",
+  "who": "TOBY",
+  "text": "Twelve years. I just want to know what it does.",
+  "gap": 0.2
+ },
+ {
+  "id": "a1",
+  "who": "TOBY",
+  "text": "So I called an expert. She studied it for nine days.",
+  "gap": 0.2
+ },
+ {
+  "id": "a1x",
+  "who": "XPRT",
+  "text": "It's a button.",
+  "gap": 0.35
+ },
+ {
+  "id": "a2",
+  "who": "TOBY",
+  "text": "So I set up nine thousand dominoes.",
+  "gap": 0.3
+ },
+ {
+  "id": "a2b",
+  "who": "TOBY",
+  "text": "The last one was Gary.",
+  "gap": 1.35
+ },
+ {
+  "id": "c3",
+  "who": "GARY",
+  "text": "Don't push it.",
+  "gap": 0.3,
+  "shout": 1
+ },
+ {
+  "id": "a3",
+  "who": "TOBY",
+  "text": "So I pushed it in a dream.",
+  "gap": 0.35
+ },
+ {
+  "id": "a3b",
+  "who": "TOBY",
+  "text": "When I woke up, they were all there.",
+  "gap": 0.35
+ },
+ {
+  "id": "c4",
+  "who": "TOWN",
+  "text": "Don't push it!",
+  "gap": 0.1,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "n1",
+  "who": "TOBY",
+  "text": "Every night, an old man comes by and polishes it.",
+  "gap": 0.5
+ },
+ {
+  "id": "n2",
+  "who": "TOBY",
+  "text": "I always figured he was the janitor.",
+  "gap": 0.12
+ },
+ {
+  "id": "e1",
+  "who": "EMME",
+  "text": "You ever want to push it?",
+  "gap": 0.45
+ },
+ {
+  "id": "n3",
+  "who": "TOBY",
+  "text": "Every day.",
+  "gap": 0.3
+ },
+ {
+  "id": "e2",
+  "who": "EMME",
+  "text": "So why don't you?",
+  "gap": 0.3
+ },
+ {
+  "id": "n4",
+  "who": "TOBY",
+  "text": "The sign says don't push it.",
+  "gap": 0.35
+ },
+ {
+  "id": "e3",
+  "who": "EMME",
+  "text": "I know what it says. I wrote it.",
+  "gap": 0.5
+ },
+ {
+  "id": "e4",
+  "who": "EMME",
+  "text": "I was new here. I didn't know how to meet people.",
+  "gap": 1.15
+ },
+ {
+  "id": "e5",
+  "who": "EMME",
+  "text": "So I built a button. And a sign that said don't.",
+  "gap": 0.3
+ },
+ {
+  "id": "e6",
+  "who": "EMME",
+  "text": "I gave it five minutes.",
+  "gap": 0.4
+ },
+ {
+  "id": "n5",
+  "who": "TOBY",
+  "text": "That was forty years ago.",
+  "gap": 0.7
+ },
+ {
+  "id": "e7",
+  "who": "EMME",
+  "text": "I never saw such a polite town.",
+  "gap": 0.45
+ },
+ {
+  "id": "n6",
+  "who": "TOBY",
+  "text": "What does it do?",
+  "gap": 0.55
+ },
+ {
+  "id": "e8",
+  "who": "EMME",
+  "text": "It turns on a light in my kitchen.",
+  "gap": 0.6
+ },
+ {
+  "id": "e8b",
+  "who": "EMME",
+  "text": "So I'd know somebody was there.",
+  "gap": 0.3
+ },
+ {
+  "id": "e9",
+  "who": "EMME",
+  "text": "And then they hired a guard.",
+  "gap": 0.8
+ },
+ {
+  "id": "n7",
+  "who": "TOBY",
+  "text": "Twelve years. I was so good at it.",
+  "gap": 0.9
+ },
+ {
+  "id": "n8",
+  "who": "TOBY",
+  "text": "He went home. And I looked down.",
+  "gap": 0.7
+ },
+ {
+  "id": "n9",
+  "who": "TOBY",
+  "text": "I'd been standing on the welcome mat.",
+  "gap": 0.9
+ },
+ {
+  "id": "p0",
+  "who": "TOBY",
+  "text": "So I pushed it.",
+  "gap": 0.7
+ },
+ {
+  "id": "p1",
+  "who": "TOBY",
+  "text": "He came right out. He was already wearing the tie.",
+  "gap": 2.3
+ },
+ {
+  "id": "e10",
+  "who": "EMME",
+  "text": "Hello.",
+  "gap": 0.6
+ },
+ {
+  "id": "p2",
+  "who": "TOBY",
+  "text": "He'd been practicing that for forty years.",
+  "gap": 0.6
+ },
+ {
+  "id": "s1",
+  "who": "TOBY",
+  "text": "In the morning, we changed the sign.",
+  "gap": 0.6
+ },
+ {
+  "id": "q1",
+  "who": "TOBY",
+  "text": "We finally pushed the door at the bank. It's a pull.",
+  "gap": 0.25
+ },
+ {
+  "id": "q2",
+  "who": "TOBY",
+  "text": "I saw my apartment. I have a balcony.",
+  "gap": 0.25
+ },
+ {
+  "id": "q3",
+  "who": "TOBY",
+  "text": "And my sister had the baby. He carried the bags.",
+  "gap": 0.25
+ },
+ {
+  "id": "q4",
+  "who": "TOBY",
+  "text": "Emmett's kitchen light hasn't gone off since.",
+  "gap": 0.3
+ },
+ {
+  "id": "q5",
+  "who": "TOBY",
+  "text": "Yesterday, he built a second button.",
+  "gap": 0.3
+ },
+ {
+  "id": "q6",
+  "who": "TOBY",
+  "text": "What does this one do?",
+  "gap": 0.3
+ },
+ {
+  "id": "c5",
+  "who": "EMME",
+  "text": "Don't push it.",
+  "gap": 0.4,
+  "shout": 1,
+  "tail": 2.1
+ }
+]

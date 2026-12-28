@@ -1,0 +1,295 @@
+[
+{
+"id": "rule",
+"who": "GABE",
+"text": "In this town, nobody is allowed on the grass.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "Get off the lawn!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "he",
+"who": "GABE",
+"text": "My neighbor mows his from a helicopter.",
+"gap": 0.25
+},
+{
+"id": "he2",
+"who": "GABE",
+"text": "He's on his fourth helicopter.",
+"gap": 0.25
+},
+{
+"id": "so",
+"who": "GABE",
+"text": "Our soccer team plays on the sidewalk.",
+"gap": 0.3
+},
+{
+"id": "so2",
+"who": "GABE",
+"text": "The field is two feet wide, and four miles long.",
+"gap": 0.2
+},
+{
+"id": "co",
+"who": "GABE",
+"text": "And the cows order in.",
+"gap": 0.3
+},
+{
+"id": "gabe",
+"who": "GABE",
+"text": "I'm Gabe. I'm 34. I own one picnic blanket.",
+"gap": 0.5
+},
+{
+"id": "gabe2",
+"who": "GABE",
+"text": "I would like to use it.",
+"gap": 0.25
+},
+{
+"id": "a1",
+"who": "GABE",
+"text": "So I brought my own grass. One square foot.",
+"gap": 0.35
+},
+{
+"id": "a1b",
+"who": "GABE",
+"text": "By lunch, it had a fence.",
+"gap": 0.35
+},
+{
+"id": "a2",
+"who": "GABE",
+"text": "So I climbed the tree at Howard's. Best lawn in town.",
+"gap": 0.4
+},
+{
+"id": "a2x",
+"who": "GABE",
+"text": "Except for one spot.",
+"gap": 0.2
+},
+{
+"id": "a2b",
+"who": "GABE",
+"text": "I fell out. The whole town caught me.",
+"gap": 0.55
+},
+{
+"id": "ok1",
+"who": "LADA",
+"text": "Is it okay?",
+"gap": 0.3
+},
+{
+"id": "ok2",
+"who": "MAIG",
+"text": "The grass is fine!",
+"gap": 0.2
+},
+{
+"id": "a3",
+"who": "GABE",
+"text": "So I jumped out of an airplane.",
+"gap": 0.5
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "Get off the lawn!",
+"gap": 0.35,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "a3b",
+"who": "GABE",
+"text": "I'm not on it yet!",
+"gap": 0.25
+},
+{
+"id": "a3c",
+"who": "GABE",
+"text": "They rolled it up.",
+"gap": 0.45
+},
+{
+"id": "night",
+"who": "GABE",
+"text": "That night, I went back to Howard's. Just to look.",
+"gap": 1.0
+},
+{
+"id": "n2",
+"who": "GABE",
+"text": "He was standing on it. In his socks.",
+"gap": 0.35
+},
+{
+"id": "q",
+"who": "GABE",
+"text": "Get off the lawn?",
+"gap": 0.6
+},
+{
+"id": "h1",
+"who": "HOWD",
+"text": "You didn't see this.",
+"gap": 0.5
+},
+{
+"id": "w",
+"who": "GABE",
+"text": "What happened to that spot?",
+"gap": 0.5
+},
+{
+"id": "h2",
+"who": "HOWD",
+"text": "That's home plate. My boys wore it down.",
+"gap": 0.5
+},
+{
+"id": "h3",
+"who": "HOWD",
+"text": "Ten years, I yelled at them. Get off the lawn.",
+"gap": 0.4
+},
+{
+"id": "h4",
+"who": "HOWD",
+"text": "And then one summer, they did.",
+"gap": 0.6
+},
+{
+"id": "g",
+"who": "GABE",
+"text": "Where did they go?",
+"gap": 1.0
+},
+{
+"id": "h5",
+"who": "HOWD",
+"text": "One's a dentist.",
+"gap": 0.45
+},
+{
+"id": "g2",
+"who": "GABE",
+"text": "And the grass never grew back.",
+"gap": 0.6
+},
+{
+"id": "h6",
+"who": "HOWD",
+"text": "It grew back that spring.",
+"gap": 0.7
+},
+{
+"id": "h7",
+"who": "HOWD",
+"text": "I dig it out every year.",
+"gap": 1.3
+},
+{
+"id": "h8",
+"who": "HOWD",
+"text": "I kept yelling, too. The town thought I meant them.",
+"gap": 1.2
+},
+{
+"id": "h9",
+"who": "HOWD",
+"text": "You know what I'd give to yell it at somebody?",
+"gap": 0.6
+},
+{
+"id": "soft",
+"who": "HOWD",
+"text": "Get off the lawn.",
+"gap": 3.4,
+"sp": 0.82
+},
+{
+"id": "chg",
+"who": "GABE",
+"text": "In the morning, there was a new sign.",
+"gap": 1.7
+},
+{
+"id": "p1",
+"who": "GABE",
+"text": "My neighbor mows on foot now. He misses the sky.",
+"gap": 0.35
+},
+{
+"id": "p2",
+"who": "GABE",
+"text": "The soccer team got a real field.",
+"gap": 0.3
+},
+{
+"id": "p2b",
+"who": "GABE",
+"text": "They only know how to go straight.",
+"gap": 0.2
+},
+{
+"id": "p3",
+"who": "GABE",
+"text": "The cows tried the grass. They sent it back.",
+"gap": 0.35
+},
+{
+"id": "boys",
+"who": "GABE",
+"text": "And Howard's boys came home.",
+"gap": 0.4
+},
+{
+"id": "yell",
+"who": "HOWD",
+"text": "Get off the lawn!",
+"gap": 0.9,
+"shout": 1,
+"sp": 1.05,
+"p": 1.02
+},
+{
+"id": "hap",
+"who": "GABE",
+"text": "I've never seen him so happy.",
+"gap": 0.35
+},
+{
+"id": "end",
+"who": "GABE",
+"text": "And I finally had my picnic.",
+"gap": 0.4
+},
+{
+"id": "end2",
+"who": "GABE",
+"text": "It's wet.",
+"gap": 0.6
+},
+{
+"id": "c5",
+"who": "TOWN",
+"text": "Get off the lawn!",
+"gap": 0.5,
+"crowd": 1,
+"shout": 1,
+"tail": 1.9
+}
+]

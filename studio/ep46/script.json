@@ -1,0 +1,327 @@
+[
+{
+"id": "rule",
+"who": "ROBI",
+"text": "In this town, nobody is allowed to brag.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "It was nothing!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "tr",
+"who": "ROBI",
+"text": "My neighbor lifted a truck off a guy.",
+"gap": 0.22
+},
+{
+"id": "tr2",
+"who": "ROBI",
+"text": "He says he was looking for his keys.",
+"gap": 0.25
+},
+{
+"id": "st",
+"who": "ROBI",
+"text": "We built a statue of the town hero.",
+"gap": 0.3
+},
+{
+"id": "st2",
+"who": "ROBI",
+"text": "He asked for a bush in front of it.",
+"gap": 0.25
+},
+{
+"id": "mo",
+"who": "ROBI",
+"text": "And my uncle walked on the moon.",
+"gap": 0.3
+},
+{
+"id": "mo2",
+"who": "ROBI",
+"text": "He told my aunt he was getting milk.",
+"gap": 0.25
+},
+{
+"id": "rob",
+"who": "ROBI",
+"text": "I'm Robin. I'm 34. I want my mom to say she's proud of me.",
+"gap": 0.35
+},
+{
+"id": "rob2",
+"who": "ROBI",
+"text": "Just once.",
+"gap": 0.22
+},
+{
+"id": "fi",
+"who": "ROBI",
+"text": "But every Friday, the whole town goes fishing.",
+"gap": 0.3
+},
+{
+"id": "fi2",
+"who": "ROBI",
+"text": "We don't have a lake.",
+"gap": 0.35
+},
+{
+"id": "a1",
+"who": "ROBI",
+"text": "So I climbed the tallest mountain in the world.",
+"gap": 0.35
+},
+{
+"id": "a1b",
+"who": "DEBB",
+"text": "Did you bring a jacket?",
+"gap": 0.45
+},
+{
+"id": "a2",
+"who": "ROBI",
+"text": "So I discovered a planet. I named it after her.",
+"gap": 0.35
+},
+{
+"id": "a2b",
+"who": "DEBB",
+"text": "That's a long drive.",
+"gap": 0.5
+},
+{
+"id": "a3",
+"who": "ROBI",
+"text": "Then the dam cracked. I held it up myself.",
+"gap": 0.35
+},
+{
+"id": "a3x",
+"who": "ROBI",
+"text": "For nine hours.",
+"gap": 0.3
+},
+{
+"id": "c3",
+"who": "TOWN",
+"text": "It was nothing!",
+"gap": 0.35,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "a3b",
+"who": "DEBB",
+"text": "Honey. You're slouching.",
+"gap": 0.5
+},
+{
+"id": "night",
+"who": "ROBI",
+"text": "So that Friday, I followed her.",
+"gap": 0.55
+},
+{
+"id": "n2",
+"who": "ROBI",
+"text": "Past the last house. One step over the town line.",
+"gap": 0.3
+},
+{
+"id": "n3",
+"who": "ROBI",
+"text": "Everybody was there.",
+"gap": 0.4
+},
+{
+"id": "b1",
+"who": "WHIS",
+"text": "My son can whistle!",
+"gap": 0.55
+},
+{
+"id": "b2",
+"who": "AUNN",
+"text": "My husband walked on the moon!",
+"gap": 0.2
+},
+{
+"id": "b3",
+"who": "DEBB",
+"text": "My daughter climbed the tallest mountain in the world!",
+"gap": 0.3
+},
+{
+"id": "b3b",
+"who": "DEBB",
+"text": "With no jacket!",
+"gap": 0.15
+},
+{
+"id": "b4",
+"who": "DEBB",
+"text": "She held up a dam for nine hours!",
+"gap": 0.3
+},
+{
+"id": "b4b",
+"who": "DEBB",
+"text": "Perfect posture!",
+"gap": 0.15
+},
+{
+"id": "b5",
+"who": "DEBB",
+"text": "And on Tuesday, she parallel parked. First try!",
+"gap": 0.35
+},
+{
+"id": "no",
+"who": "TOLL",
+"text": "No.",
+"gap": 0.4
+},
+{
+"id": "mom",
+"who": "ROBI",
+"text": "Mom?",
+"gap": 0.7
+},
+{
+"id": "fsh",
+"who": "TOWN",
+"text": "We're fishing!",
+"gap": 0.5,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "why",
+"who": "ROBI",
+"text": "Why didn't you ever tell me?",
+"gap": 0.7
+},
+{
+"id": "d1",
+"who": "DEBB",
+"text": "You were seven. I told everybody you'd win the science fair.",
+"gap": 0.55
+},
+{
+"id": "d2",
+"who": "DEBB",
+"text": "You got fourth.",
+"gap": 0.45
+},
+{
+"id": "d2b",
+"who": "DEBB",
+"text": "And you said sorry. To me.",
+"gap": 0.5
+},
+{
+"id": "d3",
+"who": "DEBB",
+"text": "Every parent had a story like that. We made a rule.",
+"gap": 0.7
+},
+{
+"id": "d4",
+"who": "DEBB",
+"text": "We'd only say it where you couldn't hear.",
+"gap": 0.4
+},
+{
+"id": "ev",
+"who": "ROBI",
+"text": "Every Friday? For twenty seven years?",
+"gap": 0.7
+},
+{
+"id": "soft",
+"who": "DEBB",
+"text": "It was nothing.",
+"gap": 0.7
+},
+{
+"id": "hat",
+"who": "ROBI",
+"text": "Her hat. One of those isn't a lure.",
+"gap": 0.9
+},
+{
+"id": "four",
+"who": "ROBI",
+"text": "Fourth place.",
+"gap": 0.75
+},
+{
+"id": "pr",
+"who": "DEBB",
+"text": "I was so proud of fourth.",
+"gap": 1.9
+},
+{
+"id": "chg",
+"who": "ROBI",
+"text": "So we changed the sign.",
+"gap": 1.7
+},
+{
+"id": "p1",
+"who": "ROBI",
+"text": "My neighbor admits he lifted the truck.",
+"gap": 0.3
+},
+{
+"id": "p1b",
+"who": "ROBI",
+"text": "He also parked it there.",
+"gap": 0.25
+},
+{
+"id": "p2",
+"who": "ROBI",
+"text": "We cut the bush. Now we know why he wanted it.",
+"gap": 0.3
+},
+{
+"id": "p3",
+"who": "ROBI",
+"text": "My uncle told my aunt about the moon.",
+"gap": 0.35
+},
+{
+"id": "p3b",
+"who": "AUNN",
+"text": "Where's the milk?",
+"gap": 0.4
+},
+{
+"id": "now",
+"who": "ROBI",
+"text": "And now my mom says it where I can hear.",
+"gap": 0.35
+},
+{
+"id": "end",
+"who": "DEBB",
+"text": "That's my daughter! First try!",
+"gap": 0.5
+},
+{
+"id": "c5",
+"who": "ROBI",
+"text": "It was nothing!",
+"gap": 1.4,
+"shout": 1
+}
+]

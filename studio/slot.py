@@ -1,7 +1,7 @@
 """Prints the next open publish slot (America/Denver) as ISO time. Slots already in log.json are taken."""
 import json,datetime as d,os
 from zoneinfo import ZoneInfo
-Z=ZoneInfo('America/Denver');SLOTS=['07:00','10:00','12:30','14:00','15:30','17:00','18:30','20:00']
+Z=ZoneInfo('America/Denver');SLOTS=['07:00','10:00','12:30','14:00','15:30','17:00','20:00']
 FIRST=d.datetime(2026,12,23,10,0,tzinfo=Z)
 log=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'log.json')))
 taken={d.datetime.fromisoformat(e['publish_at']) for e in log if e.get('publish_at')}

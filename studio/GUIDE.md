@@ -52,3 +52,6 @@ Every NEW video is written for teens and adults who grew up on Roblox, not for c
 - **The log entry must include `video_url`** (the hosting.sh URL) next to `video_id` and `publish_at`. A separate task posts the same video to TikTok after its YouTube time, using `tiktok.py`. Do not post to TikTok from this run.
 - Other runs also change `log.json`: `git pull --rebase` right before you push, and keep their entries.
 - Add the episode to `log.json` and push `script.json, body.js, ui.js, mix.py`, `log.json`, `tts.py` and `mk.py` to `main`.
+
+## Daily limit (owner's decision, 2026-12-28)
+Windsor.ai accepted only 9 uploads a day on 2026-12-27, so the plan is 7 Shorts and 2 full-length videos. Full-length videos come first. The day resets at 1:00 AM Mountain. The 18:30 slot was dropped because a full-length video goes out at 19:00. A Short held back by the limit replaces the next new one; it is not made up with an extra one.

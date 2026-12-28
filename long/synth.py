@@ -38,7 +38,25 @@ def crowd(d,f=1,n=14):
     x=tt(d);o=0
     for k in range(n):o=o+bp(nz(d),(260+k*37)*f,(420+k*70)*f)*(.4+.6*np.maximum(0,np.sin(2*np.pi*(1.3+.37*k)*x+k*2)))
     return nm(env(o,.12,.5))
+# the ice cream van's tune (ours). The whole of episode 5 grows out of it: broken in the street, slow in the confessions, a full band at the end
+def ad(*q):
+    o=np.zeros(max(map(len,q)))
+    for x in q:o[:len(x)]+=x
+    return o
+JM=[(67,1),(72,1),(76,1),(79,2),(76,1),(77,1),(74,1),(71,1),(72,2),(None,1),(69,1),(74,1),(77,1),(76,2),(72,1),(74,1),(71,1),(67,1),(72,2),(None,1)]
+JC=[(48,(60,64,67)),(48,(60,64,67)),(43,(59,62,65)),(48,(60,64,67)),(50,(62,65,69)),(45,(60,64,69)),(43,(59,62,65)),(48,(60,64,67))]
+def jing(B=.235):
+    t=0
+    for n,l in JM:
+        if n:yield (t,bell(n+12+.18*np.sin(t*3),1.0));yield (t,.35*bell(n+24,.5))
+        t+=l*B
 FX={
+ # episode 5
+ 'clunk':lambda:nm(sw(420,180,.12)*np.exp(-tt(.12)*34)+.6*bp(nz(.12),900,4200)*np.exp(-tt(.12)*60))*.45,'zip':lambda:nm(sw(420,1500,1.3)*np.hanning(int(1.3*SR))*.3+bp(nz(1.3),1500,5200)*np.hanning(int(1.3*SR)))*.2,
+ 'boom':lambda:nm(sw(110,26,1.4)*np.exp(-tt(1.4)*3.4)+.8*lp(nz(1.4),900)*np.exp(-tt(1.4)*4.5))*1.0,'crunch':lambda:nm(join(*[(a,bp(nz(.09),1400,6500)*np.exp(-tt(.09)*38)) for a in(0,.07,.16,.34,.43)]))*.32,
+ 'ringing':lambda:nm(env((np.sin(2*np.pi*440*tt(1.0))+np.sin(2*np.pi*480*tt(1.0)))*(.6+.4*np.sin(2*np.pi*20*tt(1.0))),.02,.05))*.13,
+ 'siren':lambda:nm(env(np.sin(2*np.pi*np.cumsum(np.where((tt(3.2)*1.25)%1<.5,587,440))/SR)+.25*np.sin(6*np.pi*np.cumsum(np.where((tt(3.2)*1.25)%1<.5,587,440))/SR),.05,.2))*.1,
+ 'jingle':lambda:nm(join(*jing()))*.3,
  # episode 4
  'rocket':lambda:nm(env(lp(nz(5),420)*(1+.35*np.sin(2*np.pi*11*tt(5)))+.25*bp(nz(5),500,2600),.25,.5))*.62,'hum':lambda:nm(env(np.sin(2*np.pi*98*tt(6))+.5*np.sin(2*np.pi*147*tt(6)+.6*np.sin(2*np.pi*.4*tt(6)))+.12*lp(nz(6),500),.3,.5))*.05,
  'radio':lambda:nm(join((0,np.sin(2*np.pi*2400*tt(.1))*np.hanning(int(.1*SR))*.7),(.09,bp(nz(.2),1200,3600)*np.exp(-tt(.2)*16)*.5)))*.1,'static':lambda:nm(env(bp(nz(2.6),900,4200)*(.5+.5*np.abs(np.sin(2*np.pi*3.1*tt(2.6))*np.sin(2*np.pi*7.7*tt(2.6)))),.05,.5))*.13,
@@ -134,6 +152,40 @@ def cue(name,D):
             t+=l*B;i+=1
     C,Am,F,G,Dm,Em=(48,(60,64,67)),(45,(60,64,69)),(41,(60,65,69)),(43,(59,62,67)),(50,(62,65,69)),(52,(59,64,67))
     Cm,Ab,Eb,Bb,Fm,G7=(48,(60,63,67)),(44,(60,63,68)),(51,(58,63,67)),(46,(58,62,65)),(41,(60,65,68)),(43,(59,62,65))
+    # ---- episode 5: a night caper in D minor, three ways of remembering it, and the van's tune
+    NC=[(50,(60,65,69)),(50,(59,65,69)),(43,(58,62,65)),(45,(61,64,67))]
+    def jz(b,ld,lg,cp,cg,sty='waltz2',up=0):song(b,JC,JM,ld,lg,cp,cg,sty=sty,up=up)
+    if name=='noir':song(84,NC,[(None,1),(69,.66),(72,.34),(74,2),(None,1),(73,.66),(74,.34),(70,2),(None,1),(67,.66),(69,.34),(65,2.5),(None,3.5)],lambda n,d:clar(n-12,d)+.3*brass(n-12,d),.11,lambda n:piano(n,1.2),.05,sty='walk')
+    elif name in('caper','caper2'):song(138 if name=='caper' else 164,NC,[(62,.66),(65,.34),(69,.66),(74,.34),(None,1),(72,.66),(69,.34),(70,1),(None,1),(67,.66),(70,.34),(69,1),(None,2),(62,.66),(65,.34),(68,1),(69,1.5),(None,.5),(76,.66),(74,.34),(73,1),(None,2)],lambda n,d:brass(n,d)*.8+.4*marimba(n+12,d),.13,pizz,.11,sty='walk',up=0 if name=='caper' else 2)
+    elif name=='caper2intro':
+        for i in range(max(1,int(D/.44))):a(i*.44,pizz((50,53,57,62,65,69)[min(5,i)]),.22);a(i*.44+.29,hat(),.2)
+    elif name=='tango':
+        song(118,[Am,Am,Dm,(40,(59,62,68))],[(76,1.5),(75,.25),(76,.25),(81,1),(76,1),(74,.5),(72,.5),(71,.5),(72,.5),(74,2),(77,1.5),(76,.25),(77,.25),(80,1),(77,1),(76,3),(None,1)],lambda n,d:strings(n,d)+.4*clar(n,d),.12,lambda n:ad(pizz(n),.4*piano(n,.5)),.12,sty='march2')
+    elif name=='dainty':song(132,[F,C,Dm,(43,(59,62,65))],[(84,1),(81,1),(77,1),(79,2),(76,1),(77,1),(81,1),(84,1),(83,2),(None,1)],lambda n,d:bell(n,d+.6),.075,lambda n:pizz(n+12),.09,sty='waltz2')
+    elif name=='action':song(176,[Em,Em,C,(47,(59,63,66))],[(64,.5),(67,.5),(71,1),(None,.5),(70,.5),(71,1),(76,1.5),(74,.5),(71,2),(64,.5),(67,.5),(72,1),(None,.5),(71,.5),(69,1),(66,1),(71,3)],lambda n,d:brass(n,d)+.4*np.tanh(3*brass(n-12,d)),.13,lambda n:np.tanh(2.5*pizz(n-12)),.12,sty='drive')
+    elif name=='sneak5':song(98,[(50,(57,62,65)),(48,(57,60,65)),(43,(58,62,67)),(45,(57,61,64))],[(74,.5),(None,.5),(73,.5),(74,.5),(None,2),(69,.5),(None,.5),(67,.5),(69,.5),(None,2)],lambda n,d:clar(n-12,d*.7),.13,lambda n:marimba(n-12),.12,sty='walk')
+    elif name=='drumroll':
+        t=0
+        while t<D:a(t,snare(),.05+.16*t/max(D,1));t+=.055
+        [a(0,strings(n,D),.05) for n in(45,57,61,64)]
+    elif name=='hold':song(108,[(48,(64,67,71)),(45,(60,64,67)),(50,(60,65,69)),(43,(59,65,69))],[(76,1.5),(79,.5),(83,1),(81,1),(79,3),(None,1),(77,1.5),(76,.5),(74,1),(72,1),(74,3),(None,1)],lambda n,d:bp(ad(clar(n,d),.4*bell(n,d+.3)),400,3200),.13,lambda n:bp(marimba(n),400,3200),.1,sty='bossa')
+    elif name=='attic':
+        jz(76,lambda n,d:ad(bell(n+12,d+1.2),.5*piano(n,d+1)),.06,lambda n:piano(n-12,2.2),.07);t=0;i=0;B=60/76
+        while t<D:[a(t,strings(n-12,B*3.3),.03) for n in JC[i%8][1]];i+=1;t+=B*3
+    elif name=='jslow':
+        song(66,JC,JM,lambda n,d:piano(n,d+1.8),.19,lambda n:piano(n-12,2.6),.06,sty='waltz2',bassf=False);t=0;i=0;B=60/66
+        while t<D:[a(t,strings(n-12,B*3.4),.045*min(1,.4+i*.15)) for n in JC[i%8][1]];i+=1;t+=B*3
+    elif name=='dawnup':
+        song(104,JC,JM,lambda n,d:ad(flute(n+12,d),.5*piano(n,d+.5)),.1,lambda n:pizz(n),.1);t=0;i=0;B=60/104
+        while t<D:[a(t,strings(n,B*3.2),.02+.05*min(1,t/max(D*.8,1))) for n in JC[i%8][1]];i+=1;t+=B*3
+    elif name=='jband':
+        jz(196,lambda n,d:ad(clar(n+12,d)*.7,brass(n,d),.5*bell(n+12,d+.3)),.12,lambda n:ad(pizz(n),.5*uke(n)),.11);t=0;i=0
+        while t<D:a(t,kick(),.4);a(t+60/196,snare(),.08);a(t+120/196,snare(),.08);t+=180/196
+    elif name=='jend':
+        jz(92,lambda n,d:ad(clar(n,d),.4*bell(n+12,d+.8)),.09,lambda n:uke(n,.9),.1);t=0;i=0;B=60/92
+        while t<D:[a(t,strings(n,B*3.3),.04) for n in JC[i%8][1]];i+=1;t+=B*3
+    elif name=='title5':
+        for i,(q,n) in enumerate(((0,(38,50,57,62)),(.32,(38,50,58,64)),(.64,(37,49,57,64)),(1.1,(38,50,60,65,69)))):[a(q,brass(m,.25 if i<3 else 1.7),.09) for m in n];a(q,kick(),.55);a(q,snare(),.2)
     # ---- episode 4: one brave tune (HR). Rusk plays it too big in the mirror, it hides in the basement, holds its breath at 52, and only fits him at the very end
     HR=[(62,1.5),(69,.5),(74,2),(73,.5),(74,.5),(76,1),(69,2),(67,1.5),(71,.5),(74,1),(71,1),(69,3),(None,1),(62,1.5),(69,.5),(74,2),(76,.5),(78,.5),(79,1),(78,2),(76,1.5),(74,.5),(73,1),(71,1),(74,3),(None,1)]
     HC=[(50,(62,66,69)),(45,(61,64,69)),(43,(62,67,71)),(45,(61,64,69)),(47,(62,66,71)),(43,(62,67,71)),(45,(61,64,69)),(50,(62,66,69))]

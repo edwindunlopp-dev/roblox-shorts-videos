@@ -7,14 +7,14 @@ const push=q=>{if(cur){q.set=cur.set;q.reset=cur.p;Object.assign(q,{...cur.o,...
 const L=(w,x,o={})=>push({w,x,...o}),B=(d,o={})=>push({d,...o});export default I;
 const at=(x,z,ry=0,o={})=>({x,z,ry,...o});
 // room
-const mags=(o={})=>at(-1.95,-.35,.08,{mode:'sit',y:.55,mood:'smug',...o}),tiny=(o={})=>at(.15,-.6,0,{mode:'sit',y:.3,mood:'worry',...o}),nood=(o={})=>at(2.1,-.35,-.08,{mode:'sit',y:.62,mood:'worry',...o}),droop=(o={})=>at(-4.3,1.2,1.0,{mood:'tired',...o}),moss=(o={})=>at(4.7,-.9,-.35,{mode:'sit',y:.95,mood:'calm',...o});
+const mags=(o={})=>at(-1.95,-.35,.08,{mode:'sit',y:.55,mood:'smug',...o}),tiny=(o={})=>at(.15,-.6,0,{mode:'sit',y:.3,mood:'worry',...o}),nood=(o={})=>at(2.1,-.35,-.08,{mode:'sit',y:.62,mood:'worry',...o}),droop=(o={})=>at(-4.3,1.2,.72,{mood:'tired',...o}),moss=(o={})=>at(4.7,-.9,-.35,{mode:'sit',y:.95,mood:'calm',...o});
 const trio=(o={})=>({MAGS:mags(o),TINY:tiny(o),NOODLE:nood(o),DROOP:droop(),MOSS:moss()});
 const solo=(n,o={})=>({[n]:n==='MAGS'?mags({x:0,...o}):n==='TINY'?tiny({x:0,...o}):nood({x:0,...o}),DROOP:droop({x:-3.3}),MOSS:moss()});
 const RW=[[-.5,3.7,12.6,0,2.2,-1,38],[0,3.5,11.6,0,2.2,-1,38]];
 
 // ===== 1. COLD OPEN
 scene('room',{MAGS:mags({mood:'smug'}),TINY:tiny(),NOODLE:nood({mood:'scared'}),DROOP:droop()},{evs:1});
-L('DROOP',"Let me see if I have this right.",{mu:'noir',fadeIn:.5,g:1.5,c:[[-.8,4.0,13.6,0,2.4,-1,38],[-.3,3.6,11.8,0,2.2,-1,38]],to:'MAGS',fx:[['thunder',0],['fluoro',0]]});
+L('DROOP',"Let me see if I have this right.",{mu:'noir',fadeIn:.5,g:1.5,c:[[-.8,4.0,13.6,0,2.4,-1,38],[-.3,3.6,11.8,0,2.2,-1,38]],to:'MAGS',fx:[['fluoro',0]]});
 L('DROOP',"On Tuesday night, you three broke into the best guarded museum in the world.",{c:'mcu:DROOP',to:'MAGS'});
 L('MAGS',"Allegedly.",{c:'cu:MAGS',to:'DROOP',f:{MAGS:'smug'},g:.3,d:.2});
 L('DROOP',"Past the guard. Past the lasers. And out through the roof, with this.",{c:'two:DROOP,MAGS',dx:.1,to:'MAGS',lk:{MAGS:'DROOP'}});
@@ -57,7 +57,7 @@ L('MAGS',"One last job.",{holo:0,c:'cu:MAGS',an:0,f:{MAGS:'neutral'},lk:{MAGS:[.
 L('TINY',"Hooray.",{holo:0,c:'cu:TINY',an:-.3,f:{TINY:'sad'},lk:{TINY:[0,1.4,6]},g:.3,d:.1});
 L('NOODLE',"Hooray.",{holo:0,c:'cu:NOODLE',an:.3,f:{NOODLE:'worry'},lk:{NOODLE:[0,1.4,6]},g:.1,d:.5});
 scene('roof',{MAGS:at(-6.4,.3,1.57,{mood:'proud',y:.0})},{ver:1});
-L('MAGSV',"I crossed the roof like a whisper.",{mu:'caper',c:[[-2,2.4,12.5,0,3.0,-3,40],[1,2.4,12.0,.6,3.0,-3,40]],lin:1,flip:1,p:{TINY:at(2.6,-.4,.2,{mood:'worry'}),NOODLE:null},fx:[['whoosh',.3],['whoosh',1.2]]});
+L('MAGSV',"I crossed the roof like a whisper.",{mu:'caper',c:[[-2,2.4,12.5,0,3.0,-3,40],[1,2.4,12.0,.6,3.0,-3,40]],lin:1,a:{MAGS:'flip'},m:{MAGS:{x:-1.0,z:.6,lin:1}},p:{TINY:at(2.6,-.4,.2,{mood:'worry'}),NOODLE:null},fx:[['whoosh',.3],['whoosh',1.2]]});
 L('MAGSV',"Tiny had one job. One small lock. It took him forty minutes.",{c:[[1.2,2.8,8.0,1.4,1.9,.4,36],[1.3,2.8,7.4,1.5,1.9,.4,36]],p:{MAGS:at(-.7,1.1,.7,{mood:'firm',act0:'hips'}),TINY:at(2.7,1.0,-.35,{mode:'sit',y:0,mood:'worry',act0:'picklock'})},lk:{MAGS:'TINY',TINY:[1.7,.6,1.4]},fx:[['tick',.4],['tick',.8],['clunk',1.7]]});
 L('MAGS',"Tiny?",{c:'mcu:MAGS',an:0,f:{MAGS:'firm'},to:'TINY',g:.1});
 L('TINY',"Nearly.",{c:'mcu:TINY',an:0,f:{TINY:'worry'},lk:{TINY:[1.4,.6,2.4]},g:.2,d:.3,fx:[['clunk',.1]]});
@@ -87,9 +87,9 @@ L('TINYV',"And I had made everybody a sweater. So we would match.",{c:[[.9,1.4,8
 L('NOODLEB',"WHY DO WE MATCH?",{as:'NOODLE',c:'mcu:NOODLE',an:.2,f:{NOODLE:'suspicious'},to:'TINY',sh:.03});
 L('TINYS',"Because we're a team.",{as:'TINY',c:'cu:TINY',an:.1,f:{TINY:'soft'},lk:{TINY:[1.6,3.2,2]},g:.3,d:.9,mu:'stop'});
 scene('room',solo('TINY',{act0:'knit'}),{evs:3,rec:1,knit:1});
-L('DROOP',"And the lock? Forty minutes?",{c:'mcu:DROOP',f:{DROOP:'suspicious'},to:'TINY'});
+L('DROOP',"And the lock? Forty minutes?",{c:'two:DROOP,TINY',f:{DROOP:'suspicious'},to:'TINY'});
 L('TINY',"It was a very difficult lock.",{c:'mcu:TINY',an:-.1,f:{TINY:'scared'},lk:{TINY:[1.6,1.8,5]},g:.3,d:.1});
-B(2.2,{set:'roof',reset:{},ver:0,rec:0,knit:0,evs:0,hook:1,c:[[1.6,2.0,3.4,1.6,1.12,1.42,30],[1.6,1.8,2.7,1.6,1.12,1.42,30]],fx:[['windlow',0],['tink',1.0]]});
+B(2.2,{set:'roof',reset:{},ver:0,rec:0,knit:0,evs:0,hook:1,c:[[1.75,1.35,4.0,1.62,.8,1.2,24],[1.7,1.2,3.3,1.6,.72,1.2,24]],fx:[['windlow',0],['tink',1.0]]});
 scene('gal',{GUARD:at(-6.6,1.6,1.57,{mood:'tired'}),MAGS:at(1.5,-.4,-.35,{mood:'firm'}),NOODLE:at(3.9,-.4,-.5,{mood:'neutral'}),TINY:at(2.7,.7,-.4,{mood:'soft'})},{ver:2,night:1,sheets:1,torch:1,sz:{TINY:.38,MAGS:1.25,NOODLE:1.3}});
 L('TINYV',"Then there was the guard. Mags said, count how many times he goes past.",{mu:'dainty',c:[[-1.2,3.2,13,-.4,2.2,-.5,40],[-.6,3.1,12.2,-.2,2.2,-.5,40]],m:{GUARD:{x:-1.2,z:1.6,lin:1}},lk:{MAGS:'GUARD',NOODLE:'GUARD',TINY:'GUARD'},fx:[['slowsteps',0]]});
 L('NOODLE',"One sheep.",{c:[[.2,2.9,10.4,1.0,2.0,0,38],[.4,2.9,10.0,1.2,2.0,0,38]],p:{GUARD:{x:-3.2}},m:{GUARD:{x:0,z:2.0,lin:1}},to:'GUARD',f:{NOODLE:'tired'},g:.2,fx:[['slowsteps',0]]});
@@ -119,7 +119,7 @@ L('NOODLEH',"Hold on to something, babies. I was born in third gear.",{as:'NOODL
 L('MAGSS',"You are the bravest one of all of us!",{as:'MAGS',c:'two:MAGS,NOODLE',f:{MAGS:'joy'},a:{MAGS:'clasp'},to:'NOODLE',lk:{NOODLE:[1.2,3,9]},sh:.03,fx:[['engine',0]]});
 L('DROOP',"Noodle. It's an ice cream van.",{set:'room',reset:solo('NOODLE',{act0:'jitter'}),evs:3,rec:1,ver:0,sz:null,shades:0,mu:'stop',c:'cu:DROOP',f:{DROOP:'tired'},to:'NOODLE',g:.4,d:.2});
 L('NOODLE',"It's a disguise.",{evs:3,rec:1,c:'cu:NOODLE',an:.05,f:{NOODLE:'worry'},to:'DROOP',g:.2});
-L('DROOP',"It plays a song.",{evs:3,rec:1,c:'mcu:DROOP',f:{DROOP:'suspicious'},to:'NOODLE'});
+L('DROOP',"It plays a song.",{evs:3,rec:1,c:'two:DROOP,NOODLE',f:{DROOP:'suspicious'},to:'NOODLE'});
 L('NOODLE',"That part's broken! It comes on by itself!",{evs:3,rec:1,c:'mcu:NOODLE',f:{NOODLE:'scared'},lk:{NOODLE:[1.4,1.8,5]},d:.1});
 scene('street',{},{sp:.55,jing:1});
 B(3.8,{mu:'stop',c:[[-3.6,2.6,15,-.2,2.8,-1,38],[-1.6,2.6,13.6,.2,2.8,-1,38]],wins:1,fx:[['jingle',0]]});
@@ -127,9 +127,9 @@ scene('van',{NOODLE:at(1.35,.2,-.05,{mode:'sit',y:.75,mood:'worry',act0:'steer1'
 L('MAGS',"Turn it off! We are being sneaky!",{c:'mcu:MAGS',f:{MAGS:'angry'},to:'NOODLE',fx:[['jingle',0]]});
 L('NOODLE',"It's stuck! It's completely stuck!",{c:'mcu:NOODLE',f:{NOODLE:'worry'},a:{NOODLE:'fakefix'},lk:{NOODLE:[.6,1.6,3]},fx:[['jingle',0]]});
 L('TINY',"Mags? There's a queue.",{c:[[0,2.9,8.0,0,2.4,-.5,38],[0,2.9,7.6,0,2.5,-.5,38]],f:{TINY:'happy'},lk:{TINY:[-5,2.4,2],MAGS:'TINY',NOODLE:'TINY'},g:.2,fx:[['jingle',0]]});
-scene('street',{BEAR:at(2.6,1.9,-.55,{mood:'happy',look:null}),RAB:at(4.5,2.0,-.6,{mood:'happy'}),DUCK:at(6.2,2.1,-.6,{mood:'happy'}),TINY:at(-.35,-1.35,.35,{y:.75,mood:'happy'})},{sp:0,jing:1,pj:1,hatch:1});
+scene('street',{BEAR:at(2.6,1.9,-.55,{mood:'happy',look:null}),RAB:at(4.5,2.0,-.6,{mood:'happy'}),DUCK:at(6.2,2.1,-.6,{mood:'happy'}),TINY:at(-1.0,.15,.35,{y:-.42,mood:'happy'})},{sp:0,jing:1,pj:1,hatch:1});
 L('BEAR',"Two vanillas, please.",{c:[[.8,3.0,11.4,1.2,2.4,-.5,38],[.9,3.0,10.8,1.2,2.4,-.5,38]],to:'TINY',lk:{TINY:'BEAR'},g:.4,fx:[['jingle',0]]});
-L('TINY',"Sprinkles?",{c:'mcu:TINY',an:0,f:{TINY:'joy'},to:'BEAR',a:{TINY:'hold'},cone:1,d:.3,fx:[['jingle',0]]});
+L('TINY',"Sprinkles?",{c:'mcu:TINY',an:0,f:{TINY:'joy'},to:'BEAR',a:{TINY:'holdUp'},cone:1,d:.3,fx:[['jingle',0]]});
 scene('room',solo('NOODLE',{act0:'jitter'}),{evs:3,rec:1});
 L('DROOP',"From the museum to your hideout is four minutes. You took two hours.",{mu:'noir',c:'mcu:DROOP',a:{DROOP:'write'},pad:1,to:'NOODLE',f:{DROOP:'suspicious'}});
 L('NOODLE',"There was traffic.",{c:'cu:NOODLE',an:.05,f:{NOODLE:'worry'},to:'DROOP',g:.2});
@@ -144,7 +144,7 @@ scene('room',solo('TINY',{act0:'knit'}),{evs:3,rec:1,knit:1});
 L('TINY',"And we all stood around it.",{c:'mcu:TINY',an:-.05,to:'DROOP',f:{TINY:'worry'},g:.05,d:.05});
 scene('room',solo('NOODLE',{act0:'jitter'}),{evs:3,rec:1});
 L('NOODLE',"And then we took off the sheet.",{c:'mcu:NOODLE',an:.05,to:'DROOP',f:{NOODLE:'scared'},g:.05,d:.3});
-scene('hide',{MAGS:at(-2.2,1.0,.5,{mood:'proud'}),TINY:at(2.9,-.1,-.45,{mood:'worry'}),NOODLE:at(2.0,1.7,-.7,{mood:'worry'}),MOSS:at(0,-.5,0,{mode:'loaf',y:1.0,mood:'sleep',act0:'nap'})},{lump:1});
+scene('hide',{MAGS:at(-2.2,1.0,.5,{mood:'proud'}),TINY:at(3.3,-.3,-.45,{mood:'worry'}),NOODLE:at(1.75,2.1,-.8,{mood:'worry'}),MOSS:at(0,-.5,0,{mode:'loaf',y:1.0,mood:'sleep',act0:'nap'})},{lump:1});
 L('MAGS',"Twenty-two years. Two hundred and eleven jobs. And now, my friends, the last one.",{mu:'drumroll',c:[[-2.4,3.6,12.4,0,2.6,-1,38],[-1.2,3.4,11.0,0,2.5,-1,38]],lk:{MAGS:[0,3,9],TINY:[0,2,0],NOODLE:[0,2,0]},g:.4});
 B(1.5,{lump:2,mu:'stop',c:[[0,3.0,9.4,0,2.5,-.5,38],[0,3.0,9.0,0,2.5,-.5,38]],a:{MAGS:'yank'},f:{MAGS:'joy'},lk:{TINY:'MOSS',NOODLE:'MOSS'},fx:[['fanfare',.1],['whoosh',.2],['towel',1.1]]});
 B(2.0,{lump:0,c:[[0,2.8,7.6,0,2.4,-.5,36],[0,2.8,7.0,0,2.4,-.5,36]],f:{MAGS:'shock',TINY:'shock',NOODLE:'shock'},lk:{MAGS:'MOSS',TINY:'MOSS',NOODLE:'MOSS'},fx:[['snore',.3]]});
@@ -183,7 +183,7 @@ L('MAGS',"Four hours. I quite like the song.",{c:'mcu:MAGS',an:0,f:{MAGS:'tired'
 
 // ===== 8. FORTY MILLION
 scene('hide',{MAGS:at(-1.9,1.2,.35,{mood:'neutral'}),TINY:at(-3.5,-.5,.5,{mood:'neutral'}),NOODLE:at(2.4,1.3,-.5,{mood:'neutral'}),MOSS:at(0,-.5,0,{mode:'loaf',y:1.0,mood:'soft'})},{radio:1,toast:1});
-L('NEWS',"The museum was robbed last night. The Golden Bear was not touched. But the thieves took the most beloved piece in the building. It is called, Capybara, Resting.",{mu:'stop',c:[[2.6,3.0,9.2,1.2,2.3,-.3,38],[1.4,3.0,8.2,.6,2.3,-.3,38]],lk:{MAGS:[3.8,1.5,.6],TINY:[3.8,1.5,.6],NOODLE:[3.8,1.5,.6],MOSS:[3.8,1.5,.6]},fx:[['radio',0]],g:.4});
+L('NEWS',"The museum was robbed last night. The Golden Bear was not touched. But the thieves took the most beloved piece in the building. It is called, Capybara, Resting.",{mu:'stop',c:[[2.6,3.0,9.2,1.2,2.3,-.3,38],[1.4,3.0,8.2,.6,2.3,-.3,38]],lk:{MAGS:[5,1.5,.6],TINY:[5,1.5,.6],NOODLE:[5,1.5,.6],MOSS:[5,1.5,.6]},fx:[['radio',0]],g:.4});
 L('NOODLE',"They think he's a statue!",{c:'mcu:NOODLE',an:.2,f:{NOODLE:'shock'},to:'MOSS'});
 L('NEWS',"Four thousand people came to see it yesterday. One of them cried. It is worth forty million.",{c:'cu:MOSS',an:0,lk:{MOSS:[1.4,2.6,8]},fx:[['radio',0]]});
 L('TINY',"Four thousand people? Did you notice?",{c:'mcu:TINY',an:-.2,f:{TINY:'worry'},to:'MOSS'});
@@ -194,7 +194,7 @@ L('NOODLE',"Hooray.",{c:'cu:NOODLE',an:.2,f:{NOODLE:'sad'},lk:{NOODLE:[1,1.2,5]}
 B(1.6,{c:'cu:MOSS',an:0,lk:{MOSS:'NOODLE'},f:{MOSS:'neutral'},fx:[['crunch',.3]]});
 
 // ===== 9. WHAT'S THIS ONE
-scene('hide',{MAGS:at(-1.35,.2,.35,{mode:'sit',y:.72,mood:'tired'}),MOSS:at(1.15,.15,-.3,{mode:'sit',y:.66,mood:'calm'}),TINY:at(-5.6,1.0,.5,{mode:'sit',y:0,mood:'sleep',act0:'nap'}),NOODLE:at(-4.7,2.0,.6,{mode:'sit',y:0,mood:'sleep',act0:'nap'})},{dark:1});
+scene('hide',{MAGS:at(-1.35,.2,.35,{mode:'sit',y:.72,mood:'tired'}),MOSS:at(1.15,.15,-.3,{mode:'sit',y:.66,mood:'calm'}),TINY:at(-6.7,1.9,.5,{mode:'sit',y:0,mood:'sleep',act0:'nap'}),NOODLE:at(-5.5,3.0,.6,{mode:'sit',y:0,mood:'sleep',act0:'nap'})},{dark:1});
 L('MOSS',"What's this one?",{mu:'attic',c:[[-1.4,3.8,13.4,-.8,2.6,-1,38],[-.6,3.4,10.8,-.2,2.4,-1,38]],a:{MOSS:'offer2'},hold5:'crown',to:'MAGS',g:1.5});
 L('MAGS',"The Crown of Ostrova. Noodle got stuck in the chimney. We laughed so hard, the king came down to see if we were all right.",{hold5:'crown',c:'mcu:MAGS',an:-.05,f:{MAGS:'soft'},a:{},to:'MOSS'});
 L('MOSS',"And this?",{hold5:'pot',c:'mcu:MOSS',an:.05,a:{MOSS:'offer2'},to:'MAGS',g:.3,d:.2});
@@ -207,11 +207,11 @@ L('MAGS',"Oh, that's under the rug somewhere. I never look at it.",{c:'mcu:MAGS'
 B(2.0,{c:'cu:MOSS',an:.05,f:{MOSS:'neutral'},lk:{MOSS:'MAGS'}});
 L('MAGS',"Don't look at me like that. Everybody stops one day. Tiny will have his wool shop. Noodle will live by the sea. We'll send each other cards.",{c:[[-.9,2.9,7.6,-1.0,2.4,0,34],[-1.0,2.9,6.6,-1.1,2.45,0,34]],f:{MAGS:'sad'},lk:{MAGS:[-3.6,1.4,3]},d:.4});
 L('MOSS',"And you?",{c:'cu:MOSS',an:.05,to:'MAGS',g:.6,d:.4});
-B(3.2,{c:[[-4.4,2.7,9.4,-5.0,1.5,1.2,34],[-4.6,2.6,8.2,-5.1,1.5,1.2,34]],fx:[['snore',.3]]});
+B(3.2,{c:[[-5.0,2.7,10.6,-6.0,1.5,2,34],[-5.2,2.6,9.4,-6.1,1.5,2,34]],fx:[['snore',.3]]});
 L('MAGS',"Go to sleep, capybara.",{c:'cu:MAGS',an:-.05,f:{MAGS:'sad'},lk:{MAGS:[-3.6,1.4,3]},g:.4,d:1.0});
 
 // ===== 10. PUT HIM BACK
-scene('hide',{MAGS:at(-2.1,1.0,.45,{mood:'tired'}),TINY:at(3.3,-.2,-.45,{mood:'neutral'}),NOODLE:at(2.0,1.6,-.6,{mood:'tired'}),MOSS:at(0,-.5,0,{mode:'loaf',y:1.0,mood:'calm'})},{toast:1});
+scene('hide',{MAGS:at(-2.1,1.0,.45,{mood:'tired'}),TINY:at(3.4,-.3,-.45,{mood:'neutral'}),NOODLE:at(1.75,2.0,-.7,{mood:'tired'}),MOSS:at(0,-.5,0,{mode:'loaf',y:1.0,mood:'calm'})},{toast:1});
 L('MOSS',"I should go back.",{mu:'stop',c:[[-.4,3.3,10.8,.2,2.4,-.5,38],[-.2,3.2,10.2,.2,2.4,-.5,38]],to:'MAGS',g:.5,d:.1,fx:[['birds',0]]});
 L('MAGS',"Back where?",{c:'mcu:MAGS',an:-.05,f:{MAGS:'neutral'},to:'MOSS'});
 L('MOSS',"My bench. I wasn't finished.",{c:'mcu:MOSS',an:-.05,to:'MAGS',g:.4,d:.3});
@@ -318,27 +318,27 @@ B(2.4,{mu:'jband',c:[[0,3.4,11.6,0,2.2,-1,38],[0,3.3,10.6,0,2.2,-1,38]],a:{MAGS:
 // ===== 15. AFTER
 scene('gal',{MOSS:at(-2.8,-1.4,0,{mode:'loaf',y:1.0,mood:'soft'}),GUARD:at(-5.3,-.2,.6,{mood:'proud'}),RAB:at(-.6,1.5,-2.3,{mood:'happy'}),PIG:at(1.4,1.9,-2.2,{mood:'happy'}),DUCK:at(3.3,2.1,-2.1,{mood:'happy'}),FOX:at(5.0,2.2,-2.0,{mood:'happy'})},{day:1,plq:1,bear:1,scf:1});
 B(3.4,{c:[[3.6,3.6,13.4,1.0,2.2,-1,38],[1.2,3.3,11.8,-.6,2.1,-1,38]],lk:{RAB:'MOSS',PIG:'MOSS',DUCK:'MOSS',FOX:'MOSS',GUARD:[0,2.4,6]}});
-L('RAB',"It's so peaceful. Who does it belong to?",{c:'two:RAB,MOSS',p:{RAB:at(-.7,.3,-1.0,{mood:'soft'})},to:'GUARD',lk:{MOSS:[0,2.6,9]}});
+L('RAB',"It's so peaceful. Who does it belong to?",{c:'two:RAB,MOSS',p:{RAB:at(-.7,.9,-1.0,{mood:'soft'})},to:'GUARD',lk:{MOSS:[0,2.6,9]}});
 L('GUARD',"It's on loan.",{c:'mcu:GUARD',an:.1,f:{GUARD:'proud'},to:'RAB'});
-L('RAB',"From who?",{c:'mcu:RAB',an:.5,to:'GUARD'});
+L('RAB',"From who?",{c:'mcu:RAB',to:'GUARD'});
 L('MOSS',"Me.",{c:'cu:MOSS',an:0,f:{MOSS:'soft'},lk:{MOSS:[0,2.8,9]},g:.6,d:.3});
-B(1.2,{c:'mcu:RAB',an:.5,a:{RAB:'gasp'},f:{RAB:'shock'},lk:{RAB:'MOSS'},fx:[['gasp',0]]});
-scene('street',{MAGS:at(-.35,-1.35,.1,{y:.9,mood:'joy'})},{sp:1.3,jing:2,hatch:1,cop:1,crw:1});
-B(3.2,{c:[[-6.6,2.8,14.6,-1.8,2.5,-1,42],[-4.0,2.8,13.6,-1.4,2.5,-1,42]],lk:{MAGS:[-7,2.4,1]},a:{MAGS:'wave'},fx:[['siren',0]]});
+B(1.2,{c:'mcu:RAB',a:{RAB:'gasp'},f:{RAB:'shock'},lk:{RAB:'MOSS'},fx:[['gasp',0]]});
+scene('street',{MAGS:at(.15,.3,-.45,{y:.62,mood:'joy'}),DROOP:at(-6.35,.6,1.1,{mode:'sit',y:.8,mood:'happy',act0:'ride'})},{sp:1.3,jing:2,hatch:1,cop:1,crw:1});
+B(3.2,{c:[[-6.6,2.8,14.6,-1.8,2.5,-1,42],[-4.0,2.8,13.6,-1.4,2.5,-1,42]],lk:{MAGS:[-7,2.4,3],DROOP:'MAGS'},a:{MAGS:'wave'},fx:[['siren',0]]});
 L('MAGS',"You're getting slow, Basil!",{c:'mcu:MAGS',an:-.3,f:{MAGS:'joy'},lk:{MAGS:[-6,2.4,2]}});
-L('DROOP',"You're going the wrong way! The palace is on the left!",{c:[[-5.6,2.3,7.2,-6.0,1.9,.2,36],[-5.8,2.3,6.6,-6.0,1.9,.2,36]],copf:1,fx:[['siren',0]]});
+L('DROOP',"You're going the wrong way! The palace is on the left!",{c:[[-3.0,2.6,7.8,-5.8,2.35,.3,34],[-3.2,2.6,7.0,-5.9,2.4,.3,34]],copf:1,fx:[['siren',0]]});
 L('NOODLE',"He's right!",{set:'van',reset:{NOODLE:at(1.35,.2,-.05,{mode:'sit',y:.75,mood:'shock',act0:'steer1'}),TINY:at(-1.3,-.9,.1,{y:-.3,mood:'joy'})},sp:1.4,c:'mcu:NOODLE',f:{NOODLE:'shock'},lk:{NOODLE:[1,3,9]},g:.1,d:.1,cop:0,fx:[['skid',.2]]});
-scene('hide',{MAGS:at(1.7,1.4,.1,{mood:'soft',act0:null}),TINY:at(-3.0,-.1,.5,{mode:'sit',y:.1,mood:'soft',act0:'knit'}),NOODLE:at(-.6,-.35,.1,{mode:'sit',y:.72,mood:'sleep',act0:'nap'})},{board:210,phone:3,dark:1});
+scene('hide',{MAGS:at(1.7,1.4,.1,{mood:'soft',act0:null}),TINY:at(-3.0,-.1,.5,{mode:'sit',y:.1,mood:'soft',act0:'knit'}),NOODLE:at(-.6,-.35,.1,{mode:'sit',y:.72,mood:'sleep',act0:'nap'})},{board:209,phone:3,dark:1});
 B(3.0,{mu:'hold',c:[[-1.2,3.8,13.4,.2,2.8,-1,38],[-.4,3.5,12.0,.4,2.7,-1,38]],a:{MAGS:'lookboard'},lk:{MAGS:[3.4,1.6,1.4]}});
 L('GWENP',"Thank you for holding.",{mu:'stop',c:'mcu:MAGS',an:0,p:{MAGS:{act0:'phone'}},phone:1,f:{MAGS:'shock'},lk:{MAGS:[1.4,2.8,9]},g:.6,d:.2});
 L('MAGS',"It's been nine days.",{phone:1,c:'cu:MAGS',an:0,f:{MAGS:'shock'},lk:{MAGS:[1.4,2.8,9]},g:.2});
 scene('lobby',{GWEN:at(2.9,-1.1,-.2,{y:.35,mood:'neutral',act0:'phone'}),MOSS:at(-.9,1.0,.2,{mode:'sit',y:0,mood:'soft'})},{bath:1,phone:2,scf:1});
 L('GWEN',"We asked him if he wants to come home. He is already home. Would you like to leave a message?",{c:[[-.2,3.3,11.0,1.0,2.3,-.5,36],[.0,3.2,10.2,1.0,2.3,-.5,36]],lk:{GWEN:[1.6,2.8,8],MOSS:[0,2.6,9]}});
-scene('hide',{MAGS:at(1.7,1.4,.1,{mood:'soft',act0:'phone'}),TINY:at(-3.0,-.1,.5,{mode:'sit',y:.1,mood:'soft',act0:'knit'}),NOODLE:at(-.6,-.35,.1,{mode:'sit',y:.72,mood:'sleep',act0:'nap'})},{board:210,phone:1,dark:1});
+scene('hide',{MAGS:at(1.7,1.4,.1,{mood:'soft',act0:'phone'}),TINY:at(-3.0,-.1,.5,{mode:'sit',y:.1,mood:'soft',act0:'knit'}),NOODLE:at(-.6,-.35,.1,{mode:'sit',y:.72,mood:'sleep',act0:'nap'})},{board:209,phone:1,dark:1});
 L('MAGS',"Tell him we have a spare seat on Tuesday.",{c:'mcu:MAGS',an:0,f:{MAGS:'soft'},lk:{MAGS:[1.4,2.8,9]},g:.4,d:.4});
 scene('lobby',{MOSS:at(-.9,1.0,.2,{mode:'sit',y:0,mood:'soft'}),GWEN:at(2.9,-1.1,-.2,{y:.35,mood:'neutral',act0:'phone'})},{bath:1,phone:2,scf:1});
 L('MOSS',"Okay.",{c:'cu:MOSS',an:0,f:{MOSS:'soft'},lk:{MOSS:[0,2.6,9]},g:.8,d:.7});
-scene('hide',{MAGS:at(1.2,1.3,.35,{mood:'soft',act0:'lookboard'}),TINY:at(-3.0,-.1,.5,{mode:'sit',y:.1,mood:'soft',act0:'knit'}),NOODLE:at(-.6,-.35,.1,{mode:'sit',y:.72,mood:'sleep',act0:'nap'})},{board:210,phone:3,dark:1,hold5:'knob'});
+scene('hide',{MAGS:at(1.2,1.3,.35,{mood:'soft',act0:'lookboard'}),TINY:at(-3.0,-.1,.5,{mode:'sit',y:.1,mood:'soft',act0:'knit'}),NOODLE:at(-.6,-.35,.1,{mode:'sit',y:.72,mood:'sleep',act0:'nap'})},{board:209,phone:3,dark:1,hold5:'knob'});
 L('MAGSV',"We have put back the crown. We have put back the teapot.",{mu:'jend',c:[[.3,3.0,8.6,.6,2.5,0,36],[.7,2.9,7.4,.9,2.4,0,36]],hold5:'knob',lk:{MAGS:[1.4,1.8,3]},g:.4,d:.2});
-L('MAGSV',"But the doorknob goes last.",{c:[[1.3,2.6,5.0,1.2,1.95,1.6,30],[1.3,2.5,4.2,1.2,1.9,1.6,30]],hold5:'knob',lk:{MAGS:[1.4,1.8,3]},f:{MAGS:'soft'},g:.3,d:1.6,fadeOut:.7});
+L('MAGSV',"But the doorknob goes last.",{c:[[1.7,2.6,5.8,1.4,1.75,1.6,32],[1.7,2.4,4.8,1.4,1.62,1.6,32]],hold5:'knob',lk:{MAGS:[1.4,1.8,3]},f:{MAGS:'soft'},g:.3,d:1.6,fadeOut:.7});
 B(5.5,{end:1,c:[0,0,0,0,0,0]});

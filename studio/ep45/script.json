@@ -1,0 +1,330 @@
+[
+{
+"id": "rule",
+"who": "FRAN",
+"text": "In this town, nobody is allowed to answer the door.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "Nobody's home!",
+"gap": 0.75,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "cur",
+"who": "FRAN",
+"text": "My neighbor's been behind a curtain since 2016.",
+"gap": 0.35
+},
+{
+"id": "cur2",
+"who": "FRAN",
+"text": "We can see his shoes.",
+"gap": 0.2
+},
+{
+"id": "boat",
+"who": "FRAN",
+"text": "My aunt won a free boat. They rang the bell.",
+"gap": 0.4,
+"sp": 1.02
+},
+{
+"id": "boat2",
+"who": "FRAN",
+"text": "She's been under the bed six years.",
+"gap": 0.2
+},
+{
+"id": "hal",
+"who": "FRAN",
+"text": "On Halloween, the kids say, trick or treat.",
+"gap": 0.4
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "Nobody's home!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "sev",
+"who": "FRAN",
+"text": "And every night at seven, somebody rings every doorbell.",
+"gap": 0.45
+},
+{
+"id": "sev2",
+"who": "FRAN",
+"text": "All the lights go off.",
+"gap": 0.75
+},
+{
+"id": "sev3",
+"who": "FRAN",
+"text": "Nobody knows who it is. We're hiding.",
+"gap": 0.35
+},
+{
+"id": "fran",
+"who": "FRAN",
+"text": "I'm Fran. I'm 34. I sell doorbells.",
+"gap": 0.45
+},
+{
+"id": "door",
+"who": "FRAN",
+"text": "Door to door.",
+"gap": 0.35
+},
+{
+"id": "piz",
+"who": "FRAN",
+"text": "In March, I ordered a pizza.",
+"gap": 0.5
+},
+{
+"id": "piz2",
+"who": "FRAN",
+"text": "It's on the porch. So is the guy.",
+"gap": 0.25
+},
+{
+"id": "a1",
+"who": "FRAN",
+"text": "So I put in a dog door.",
+"gap": 0.4
+},
+{
+"id": "a1b",
+"who": "FRAN",
+"text": "Now I have a dog.",
+"gap": 0.55
+},
+{
+"id": "a2",
+"who": "FRAN",
+"text": "So I just opened the door.",
+"gap": 0.45
+},
+{
+"id": "a2b",
+"who": "FRAN",
+"text": "The pizza guy hid.",
+"gap": 0.55
+},
+{
+"id": "a3",
+"who": "FRAN",
+"text": "So I waited outside.",
+"gap": 0.45
+},
+{
+"id": "a3b",
+"who": "FRAN",
+"text": "He rang the bell.",
+"gap": 0.2
+},
+{
+"id": "a3c",
+"who": "FRAN",
+"text": "And I hid.",
+"gap": 1.0
+},
+{
+"id": "c3",
+"who": "FRAN",
+"text": "Nobody's home!",
+"gap": 0.35,
+"shout": 1
+},
+{
+"id": "night",
+"who": "FRAN",
+"text": "That night, I fell asleep with the light on.",
+"gap": 0.5
+},
+{
+"id": "off",
+"who": "FRAN",
+"text": "At seven, every light went off. Except mine.",
+"gap": 1.1
+},
+{
+"id": "dog",
+"who": "FRAN",
+"text": "And something came through the dog door.",
+"gap": 0.5
+},
+{
+"id": "g1",
+"who": "AGNE",
+"text": "Are you dead?",
+"gap": 0.8
+},
+{
+"id": "f1",
+"who": "FRAN",
+"text": "I'm napping.",
+"gap": 0.6
+},
+{
+"id": "f2",
+"who": "FRAN",
+"text": "Agnes? You ring the bells?",
+"gap": 0.6
+},
+{
+"id": "g2",
+"who": "AGNE",
+"text": "Every night.",
+"gap": 0.3
+},
+{
+"id": "f3",
+"who": "FRAN",
+"text": "But nobody ever answers.",
+"gap": 0.35
+},
+{
+"id": "g3",
+"who": "AGNE",
+"text": "Sure they do, honey. The lights go off.",
+"gap": 0.45
+},
+{
+"id": "g4",
+"who": "AGNE",
+"text": "That's how I know you're all okay.",
+"gap": 0.55
+},
+{
+"id": "f4",
+"who": "FRAN",
+"text": "And if one stays on?",
+"gap": 0.8
+},
+{
+"id": "g5",
+"who": "AGNE",
+"text": "Walter's stayed on. He'd been on the floor since Tuesday.",
+"gap": 0.4
+},
+{
+"id": "f5",
+"who": "FRAN",
+"text": "Is he okay?",
+"gap": 0.35
+},
+{
+"id": "g6",
+"who": "AGNE",
+"text": "He's fine. He thinks I'm selling something.",
+"gap": 0.3
+},
+{
+"id": "f6",
+"who": "FRAN",
+"text": "One light was still on.",
+"gap": 1.05
+},
+{
+"id": "f7",
+"who": "FRAN",
+"text": "Agnes. Whose light is that?",
+"gap": 0.5
+},
+{
+"id": "g7",
+"who": "AGNE",
+"text": "Oh. That's mine. It's always on.",
+"gap": 0.9
+},
+{
+"id": "g8",
+"who": "AGNE",
+"text": "Nobody's home.",
+"gap": 0.6
+},
+{
+"id": "next",
+"who": "FRAN",
+"text": "The next night, her doorbell rang.",
+"gap": 1.2
+},
+{
+"id": "ev",
+"who": "FRAN",
+"text": "It was everybody.",
+"gap": 1.1
+},
+{
+"id": "went",
+"who": "FRAN",
+"text": "And her light went off.",
+"gap": 1.6
+},
+{
+"id": "c4",
+"who": "AGNE",
+"text": "Nobody's home!",
+"gap": 0.6,
+"shout": 1
+},
+{
+"id": "okay",
+"who": "FRAN",
+"text": "She was okay.",
+"gap": 0.7
+},
+{
+"id": "chg",
+"who": "FRAN",
+"text": "So we changed the sign.",
+"gap": 2.1
+},
+{
+"id": "p1",
+"who": "FRAN",
+"text": "We finally checked the curtain. It was just shoes.",
+"gap": 0.4
+},
+{
+"id": "p2",
+"who": "FRAN",
+"text": "My aunt got her boat. Now she hides in that.",
+"gap": 0.4
+},
+{
+"id": "p3",
+"who": "FRAN",
+"text": "The kids got their candy. Some had been waiting a while.",
+"gap": 0.4
+},
+{
+"id": "got",
+"who": "FRAN",
+"text": "And I finally got my pizza.",
+"gap": 0.45
+},
+{
+"id": "got2",
+"who": "FRAN",
+"text": "Now we all eat at Agnes's. At seven.",
+"gap": 0.25
+},
+{
+"id": "c5",
+"who": "TOWN",
+"text": "Nobody's home!",
+"gap": 1.25,
+"crowd": 1,
+"shout": 1,
+"tail": 2.3
+}
+]

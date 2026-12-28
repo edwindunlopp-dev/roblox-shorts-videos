@@ -1,0 +1,18 @@
+import * as K from '../kit.js';import * as C from '../cast.js';import * as Z from '../ep5/sets.js';
+const {T,P,SETS,grp,sc,box,CAST,run,puff,hash,sin,cos,PI,W,H}=K;const at=(x,z,ry=0,o={})=>({x,z,ry,look:null,...o});
+C.noodle.shades.visible=false;C.moss.lanyard.visible=false;C.droopC.scarf.visible=false;
+K.ACT.reach=(k,u,d,t)=>{k.ar.forEach(a=>{a.rotation.x=-.5;a.rotation.z=a.s*2.3;a.e.rotation.x=-.3});return{open:1,lid:-.3}};
+K.ACT.lift=(k,u,d,t)=>{k.ar.forEach(a=>{a.rotation.x=-.2;a.rotation.z=a.s*2.75;a.e.rotation.x=0});return{open:.95,lid:-.3}};
+K.ACT.cheeks=(k)=>{k.ar.forEach(a=>{a.rotation.x=-1.5;a.rotation.z=-a.s*.12;a.e.rotation.x=-1.75});return{open:1,lid:-.3}};
+K.ACT.plate=(k)=>{k.ar.forEach(a=>{a.rotation.x=-.85;a.rotation.z=-a.s*.05;a.e.rotation.x=-.75})};K.ACT.plateS=(k)=>{K.ACT.plate(k);return{open:.75,lid:-.3}};
+const bg=(c1,c2)=>{const g=grp(sc);const t=K.canvasTex(1920,1080,x=>{const q=x.createRadialGradient(960,560,80,960,560,1150);q.addColorStop(0,c1);q.addColorStop(1,c2);x.fillStyle=q;x.fillRect(0,0,1920,1080);x.fillStyle='rgba(255,255,255,.16)';for(let i=0;i<28;i+=2){x.beginPath();x.moveTo(960,600);x.arc(960,600,1800,i*PI/14,(i+1)*PI/14);x.fill()}});const m=new T.Mesh(new T.PlaneGeometry(46,26),new T.MeshBasicMaterial({map:t,toneMapped:false,fog:false}));m.position.set(0,5,-14);g.add(m);return g};
+K.SETS.sun={g:bg('#ffe45a','#ff9d1e'),light:{bg:0xffc03a,h:1.75,s:3.1,hg:0xffc890,d:[4,11,16]}};
+const chart=grp(sc);box(40,20,.3,0x6fd0c8,0,5,-4,chart,.01);for(let i=0;i<12;i++){box(40,.09,.04,0xffffff,0,.6+i*.62,-3.8,chart,.005)}for(const x of[-7.2,7.2])for(let i=0;i<12;i++)K.panel(.9,.5,K.txt((1+i*.5).toFixed(1),{w:140,h:78,bg:null,fg:'#1f5f66',size:64,f:'900'}),x,.88+i*.62,-3.75,chart);K.SETS.chart={g:chart,light:{bg:0x6fd0c8,h:1.6,s:2.9,hg:0xd8b090,d:[3,12,15]}};
+const plates=['MAGS','TINY','MOSS','NOODLE'].map((n,i)=>{const g=P['pl'+n]=grp(sc);box(1.75,.95,.08,0x1c1f2c,0,0,0,g,.05);K.panel(1.65,.85,K.txt(['THIEF','THIEF','?','THIEF'][i],{w:420,h:216,bg:'#1c1f2c',fg:'#ffffff',size:i===2?190:104,f:'900'}),0,0,.05,g);return g});
+const tag=P.tag=grp(sc);box(2.5,1.05,.08,0xffffff,0,0,0,tag,.12);K.panel(2.35,.95,K.txt('$40,000,000',{w:760,h:300,bg:null,fg:'#d8201c',size:150,f:'900'}),0,0,.06,tag);
+const v=new T.Vector3();const mid=n=>{const q=new T.Vector3();for(const i of[0,1]){CAST[n].ar[i].h.updateWorldMatrix(true,false);CAST[n].ar[i].h.getWorldPosition(v);q.add(v)}return q.multiplyScalar(.5)};
+const its=[
+{set:'sun',S:{MOSS:at(0,.4,0,{mode:'loaf',y:1.95,mood:'soft'}),TINY:at(0,0,0,{mood:'shock',y:-1.65}),MAGS:at(-2.9,1.9,.35,{mood:'shock',y:-.05}),NOODLE:at(2.75,2.0,-.35,{mood:'shock',y:.05})},a:{TINY:'lift',MAGS:'cheeks',NOODLE:'cheeks'},c:[0,2.9,10.6,0,2.72,0,32],fn:()=>{tag.visible=true;tag.position.set(2.05,3.7,1.7);tag.rotation.set(0,-.1,.1)}},
+{set:'hide',S:{MOSS:at(0,.4,0,{mode:'loaf',y:1.0,mood:'soft'}),TINY:at(3.1,-.2,-.35,{mood:'shock',y:-.2}),MAGS:at(-2.7,.9,.35,{mood:'shock',y:.35}),NOODLE:at(1.95,2.6,-.4,{mood:'shock',y:-.25})},a:{TINY:'reach',MAGS:'cheeks',NOODLE:'cheeks'},c:[0,2.9,9.3,.1,2.45,0,34],fn:()=>{}},
+{set:'chart',S:{MAGS:at(-2.8,.1,.1,{mood:'shock',y:.95}),TINY:at(-1.25,-.9,.03,{mood:'worry',y:-.1}),MOSS:at(1.2,.5,0,{mood:'soft',y:.25}),NOODLE:at(2.9,.2,-.1,{mood:'scared',y:1.05})},a:{MAGS:'plate',TINY:'plate',MOSS:'plate',NOODLE:'plateS'},c:[0,2.8,10.9,0,2.62,0,23.6],fn:({now})=>{['MAGS','TINY','MOSS','NOODLE'].forEach((n,i)=>{const p=plates[i],m=mid(n);p.visible=true;p.position.set(m.x+(i===0?.1:i===3?-.1:0),m.y-.12,m.z+.25);p.rotation.set(0,0,[.05,-.04,.02,.07][i]);p.scale.setScalar(i===1?1.0:.85)})}}];
+K.MOOD.shock[0]=-.3;its.forEach((q,i)=>{q.t0=i*3+30;q.t1=q.t0+3;q.i=i;q.hold=1});run(its);

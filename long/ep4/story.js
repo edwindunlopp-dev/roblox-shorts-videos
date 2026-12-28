@@ -9,13 +9,13 @@ const at=(x,z,ry=0,o={})=>({x,z,ry,...o});
 const kip=(o={})=>at(-4.5,-.3,.12,{y:.95,mood:'happy',...o}),mar=(o={})=>at(-1.35,-.1,.05,{y:.25,mood:'proud',...o}),gwen=(o={})=>at(4.55,-.3,-.12,{y:.3,mood:'neutral',...o}),rusk=(o={})=>at(1.65,.1,-.08,{mood:'firm',...o});
 const crew=(o={})=>({KIP:kip(o),MARGOT:mar(o),GWEN:gwen(),DUCK:at(-3.1,-3.3,.1,{y:.5,mood:'happy',...o}),SHEEP:at(3.0,-3.3,-.1,{y:.5,mood:'happy',...o})});
 const seat=(o={})=>at(0,0,0,{mode:'sit',y:1.0,mood:'calm',...o});
-const WIDE=[[-.6,4.0,15,0,2.9,-1,36],[.2,3.8,13.8,0,2.9,-1,36]],SCR=[0,4.6,1.2];// SCR = where people look when they look at Moss (monitor in front of them)
+const WIDE=[[-.6,4.0,15,0,2.9,-1,36],[.2,3.8,13.8,0,2.9,-1,36]],SCR=[.2,3.1,7];// SCR = where people look when they look at Moss (monitor in front of them)
 const LK={KIP:SCR,MARGOT:SCR,GWEN:SCR,DUCK:SCR,SHEEP:SCR,RUSK:SCR};
 const CAP=[[-.3,3.5,8.2,0,2.9,-.4,36],[0,3.4,7.4,0,2.9,-.4,36]];
 
 // ===== 1. THE MIRROR
 scene('lock',{RUSK:at(-1.5,.2,.1,{mood:'proud',act0:'pages'})},{pages:1,foam:1});
-L('RUSK',"People of the world.",{mu:'hero',fadeIn:.4,g:1.0,d:.5,c:[[.2,3.1,10.4,.3,2.8,-1,36],[.1,3.1,9.6,.2,2.8,-1,36]],lk:{RUSK:[-.6,3.0,9]}});
+L('RUSK',"People of the world.",{mu:'hero',fadeIn:.4,g:1.0,d:.5,c:[[.2,3.1,9.8,.3,2.9,-1,36],[-.1,3.1,8.4,.1,2.9,-1,36]],lk:{RUSK:[-.6,3.0,9]}});
 L('RUSK',"Today, I leave you. Not because I want to. Because somebody must.",{c:'mcu:RUSK',an:.02,lk:{RUSK:[-1.3,2.9,9]},d:.4});
 L('KIPR',"Ten. Nine. Eight.",{c:[[.4,3.1,8.8,.4,2.9,-1,36],[.3,3.1,8.4,.4,2.9,-1,36]],lk:{RUSK:[4,5.4,-2]},f:{RUSK:'suspicious'},g:.1,d:.1});
 L('RUSK',"Quiet, please. I'm rehearsing.",{c:'mcu:RUSK',an:.02,lk:{RUSK:[4,5.4,2]},f:{RUSK:'firm'}});
@@ -36,7 +36,7 @@ L('MARGOT',"A perfect launch! Commander, look out of your window. The whole worl
 scene('cap',{MOSS:seat({mood:'soft'})},{win:'earth'});
 B(3.4,{mu:'zero',c:CAP,lk:{MOSS:[-3,3.4,-1]},fx:[['hum',0]]});
 B(2.6,{c:[[-1.5,3.3,2.4,-3.2,3.3,-2.2,40],[-2.0,3.3,1.2,-3.4,3.3,-2.4,40]],fx:[['hum',0]]});
-L('MOSS',"Round.",{c:'cu:MOSS',an:0,lk:{MOSS:[-3,3.2,2]},g:.7,d:.8,fx:[['hum',0]]});
+L('MOSS',"Round.",{c:'cu:MOSS',an:0,lk:{MOSS:[-2.2,3.2,6]},g:.7,d:.8,fx:[['hum',0]]});
 scene('ctrl',{...crew({mood:'shock'})},{map:[.06,.06]});
 B(1.9,{c:[[0,3.6,12.4,0,2.9,-1,36],[0,3.6,11.8,0,2.9,-1,36]],lk:LK,fx:[['radio',0],['tick',.9]]});
 L('KIP',"Round. That's so simple.",{c:'mcu:KIP',f:{KIP:'sad'},a:{KIP:'clasp'},lk:LK,g:.2});
@@ -46,7 +46,7 @@ L('MARGOT',"Nobody looks good on the way up, Kip.",{c:'mcu:MARGOT',f:{MARGOT:'sm
 L('RUSK',"Who is in my chair?",{mu:'stop',foam:1,p:{RUSK:at(6.6,2.6,-.6,{mood:'angry'})},m:{RUSK:{x:2.1,z:1.7,ry:-.5,run:1,d:1.0}},c:[[.8,3.4,11.8,.9,2.6,-1,36],[.9,3.3,10.8,1.0,2.6,-1,36]],lk:{KIP:'RUSK',MARGOT:'RUSK',GWEN:'RUSK',DUCK:'RUSK',SHEEP:'RUSK'},f:{KIP:'shock',MARGOT:'shock',GWEN:'neutral',DUCK:'shock',SHEEP:'shock'},g:.9,fx:[['door',0]]});
 B(1.6,{foam:1,c:[0,3.6,12.2,.3,2.9,-1,36],lk:{...LK,RUSK:'MARGOT'},f:{RUSK:'angry'},fx:[['tick',.2],['tick',.9]]});
 L('KIP',"Commander! You got back so fast!",{c:'mcu:KIP',f:{KIP:'joy'},to:'RUSK',g:.1,d:.4});
-L('RUSK',"I never left!",{foam:1,c:'mcu:RUSK',an:.15,a:{RUSK:'fists'},f:{RUSK:'angry'},to:'KIP'});
+L('RUSK',"I never left!",{foam:1,c:'mcu:RUSK',an:-.2,a:{RUSK:'fists'},f:{RUSK:'angry'},to:'KIP'});
 L('MARGOT',"Then who is that?",{c:'cu:MARGOT',f:{MARGOT:'scared'},lk:LK,g:.4,d:.2});
 scene('cap',{MOSS:seat()},{win:'earth'});
 L('MOSS',"Hello.",{c:CAP,lk:{MOSS:[0,3.2,9]},g:.6,d:.7,fx:[['hum',0]]});
@@ -58,11 +58,11 @@ L('GWEN',"The list said, one capybara. One capybara came. So I ticked it.",{foam
 // ===== 3. HOW IT HAPPENED
 scene('gate',{GWEN:at(-.2,-1.0,-.35,{mood:'neutral',act0:'hold'}),MOSS:at(-7.6,.5,PI2(),{mood:'calm',act0:'carryT'})},{clip:'GWEN',tow:1});
 B(3.2,{mu:'towelman',c:[[-1,4.6,15,-.4,3.2,-1,38],[-.6,4.0,13,-.3,2.8,-1,38]],m:{MOSS:{x:-3.0,z:.5,ry:.5,lin:1}},lk:{GWEN:'MOSS'},fx:[['steps2',0],['windlow',0]]});
-L('GWEN',"Capybara?",{c:'mcu:GWEN',to:'MOSS'});
+L('GWEN',"Capybara?",{c:'mcu:GWEN',an:.45,to:'MOSS'});
 L('MOSS',"Yes.",{c:'mcu:MOSS',an:.05,to:'GWEN',g:.5});
-L('GWEN',"You're early. Take a seat, please.",{c:'mcu:GWEN',a:{GWEN:'write'},to:'MOSS',lk:{GWEN:[-1.2,1.6,4]}});
+L('GWEN',"You're early. Take a seat, please.",{c:'mcu:GWEN',an:.45,a:{GWEN:'write'},to:'MOSS',lk:{GWEN:[-1.2,1.6,4]}});
 L('MOSS',"Which seat?",{c:[[-.4,3.4,10.4,.2,2.7,-1,36],[-.2,3.4,9.8,.4,2.7,-1,36]],to:'GWEN',g:.4});
-L('GWEN',"There is only one.",{c:'ms:GWEN',a:{GWEN:'pointR'},to:'MOSS',d:.4});
+L('GWEN',"There is only one.",{c:'ms:GWEN',an:.55,a:{GWEN:'pointR'},to:'MOSS',d:.4});
 scene('cap',{MOSS:seat({mood:'soft'})},{win:'day',g0:1,pf:'smile'});
 L('MOSS',"Nice chair.",{c:CAP,lk:{MOSS:[0,2.4,9]},g:.9,d:.4,fx:[['creak',.1]]});
 L('PATIENCE',"Hello. I am Patience, your computer. Are you sitting comfortably?",{c:[[.9,3.3,4.4,2.5,3.0,.2,36],[1.1,3.3,3.9,2.5,3.0,.2,36]],lk:{MOSS:[2.6,3,1]},d:.3});
@@ -75,7 +75,7 @@ scene('ctrl',{...crew({mood:'worry'}),RUSK:rusk({mood:'worry'})},{map:[.08,.12]}
 L('MARGOT',"We have sent the towel man to the moon.",{mu:'stop',c:[[-.4,3.7,12.6,0,2.9,-1,36],[0,3.6,12.0,0,2.9,-1,36]],lk:LK,g:.4,d:.5});
 L('RUSK',"Turn it around!",{c:'mcu:RUSK',f:{RUSK:'angry'},a:{RUSK:'fists'},to:'MARGOT'});
 L('MARGOT',"It can't turn around. It goes up, once around the moon, and home. The computer does everything. The pilot only has to sit.",{c:'ms:MARGOT',an:.1,a:{MARGOT:'orbit'},to:'RUSK',mu:'control'});
-L('MOSSR',"Okay.",{scr:1,c:[[0,4.6,6.5,0,5.4,-5.8,36],[0,4.7,5.6,0,5.4,-5.8,36]],g:.2,d:.4,lk:{KIP:[0,5,-5],MARGOT:[0,5,-5],GWEN:[0,5,-5]},fx:[['radio',0]]});
+L('MOSSR',"Okay.",{scr:1,c:[[0,4.4,8.2,0,5.0,-5.8,36],[0,4.5,7.4,0,5.0,-5.8,36]],g:.2,d:.4,lk:{KIP:[0,5,-5],MARGOT:[0,5,-5],GWEN:[0,5,-5]},fx:[['radio',0]]});
 L('RUSK',"Only has to sit? I trained for twenty-two years!",{c:'mcu:RUSK',f:{RUSK:'shock'},to:'MARGOT'});
 L('GWEN',"To sit?",{c:'mcu:GWEN',f:{GWEN:'neutral'},to:'RUSK',g:.3,d:.3});
 L('RUSK',"In case something goes wrong!",{c:'mcu:RUSK',f:{RUSK:'angry'},a:{RUSK:'fists'},to:'GWEN'});
@@ -86,7 +86,7 @@ L('MARGOT',"You have a light?",{kl:1,c:'mcu:MARGOT',f:{MARGOT:'shock'},to:'KIP'}
 L('KIP',"I've sat next to it for nine years. It has never been on. I thought it was decorative.",{kl:1,c:'ms:KIP',f:{KIP:'worry'},a:{KIP:'fret'},to:'MARGOT'});
 L('MARGOT',"What does it mean?",{kl:1,c:'mcu:MARGOT',f:{MARGOT:'scared'},to:'KIP'});
 L('KIP',"When people ask me that, I say, it's complicated.",{kl:1,c:'cu:KIP',f:{KIP:'scared'},lk:{KIP:[-3,3,8]},g:.4,d:.4});
-L('RUSK',"Page three hundred and six.",{kl:1,mu:'worry',c:[[1.5,3.0,6.6,1.6,2.9,0,30],[1.6,3.0,5.2,1.65,2.95,0,30]],f:{RUSK:'worry'},lk:{RUSK:[-2.4,2,5]},g:.7,d:.3});
+L('RUSK',"Page three hundred and six.",{kl:1,mu:'worry',c:[[1.5,3.0,6.6,1.6,2.9,0,30],[1.6,3.0,5.2,1.65,2.95,0,30]],f:{RUSK:'worry'},lk:{RUSK:[-.6,2.4,6]},g:.7,d:.3});
 L('RUSK',"It means the ship is too heavy. She was built around me. My height. My weight. To the gram.",{kl:1,c:'mcu:RUSK',f:{RUSK:'worry'},to:'MARGOT'});
 L('MARGOT',"Sir? How much do you weigh?",{kl:1,c:'mcu:MARGOT',f:{MARGOT:'worry'},lk:LK});
 scene('cap',{MOSS:seat()},{win:'earth',pf:'smile'});
@@ -126,6 +126,10 @@ L('PATIENCE',"Oh. Nobody ever says please.",{pf:'shy',c:[[1.1,3.3,3.9,2.5,3.0,.2
 L('PATIENCE',"The stick is yours, Moss.",{pf:'smile',stick:1,c:[[-.5,3.5,6.6,.4,2.5,0,36],[-.4,3.4,6.2,.4,2.5,0,36]],lk:{MOSS:[.6,1.8,3]},d:.6,fx:[['slidey',.4],['ding',1.3]]});
 
 // ===== 6. LESSONS
+scene('ctrl',{...crew({mood:'happy'}),RUSK:rusk({mood:'tired'})},{map:[.4,.4],kl:1});
+L('KIP',"Commander, round is on the front page. In sixty countries. People are crying in the street.",{mu:'control',ht:'HOUR 19',c:[[-3.2,3.3,8.4,-3.4,2.7,0,34],[-3.0,3.3,7.6,-3.3,2.7,0,34]],news:1,a:{KIP:'hold'},f:{KIP:'joy'},to:'RUSK',g:.5});
+L('RUSK',"Forty-one pages. With footnotes.",{c:'mcu:RUSK',f:{RUSK:'sad'},lk:{RUSK:[1.4,2.4,6]},g:.2,d:.3});
+L('GWEN',"I got the mug.",{mug:1,c:'ms:GWEN',a:{GWEN:'hold'},f:{GWEN:'proud'},to:'RUSK',g:.2,d:.7});
 scene('ctrl',{KIP:kip({mood:'neutral'}),MARGOT:at(-1.9,-.6,.2,{y:.25,mood:'neutral'}),GWEN:gwen(),RUSK:at(1.1,1.7,-.05,{mode:'sit',y:.62,mood:'firm',act0:'broom'})},{map:[.45,.5],kl:1,broom:1,scr:1});
 B(2.4,{mu:'lesson',ht:'HOUR 20',c:[[1.8,3.4,11.5,.2,2.8,-1,38],[1.4,3.3,10.6,.2,2.8,-1,38]],lk:{MARGOT:'RUSK',KIP:'RUSK',GWEN:'RUSK',RUSK:[.4,2.6,9]}});
 L('RUSK',"Small moves! Like you are petting a cat, and the cat does not like you.",{c:'mcu:RUSK',dy:-.1,lk:{RUSK:[.4,2.9,9]},f:{RUSK:'firm'}});
@@ -139,6 +143,13 @@ L('RUSK',"It's harder than it sounds.",{mu:'stop',c:'mcu:RUSK',dy:-.1,f:{RUSK:'w
 L('MARGOT',"But you've done it, Commander. In the simulator. Ten thousand times.",{c:'mcu:MARGOT',f:{MARGOT:'proud'},to:'RUSK'});
 L('RUSK',"Ten thousand and six.",{c:'cu:RUSK',dy:-.1,f:{RUSK:'worry'},lk:{RUSK:[1.6,1.8,6]},g:.6,d:.5});
 L('RUSK',"Excuse me.",{c:[[.6,3.2,10.4,1.2,2.4,0,34],[.8,3.2,10.0,1.6,2.4,0,34]],p:{RUSK:{mode:'stand',y:0,act0:null}},broom:2,m:{RUSK:{x:6.6,z:3.6,w:.9}},lk:{KIP:'RUSK',MARGOT:'RUSK',GWEN:'RUSK'},f:{RUSK:'sad'},g:.1,d:1.0});
+
+scene('cap',{MOSS:seat({mood:'soft'})},{win:'far',pf:'smile',dim:1,stick:1});
+L('PATIENCE',"Four hundred and twelve buttons, and you haven't pressed one. The commander pressed them all, every day. Twice.",{mu:'zero',ht:'HOUR 29',c:[[-1.4,3.7,9.0,.3,2.9,-.6,38],[-.8,3.5,8.0,.4,2.9,-.6,38]],lk:{MOSS:[2.6,3,1]},g:.8,fx:[['hum',0]]});
+L('MOSS',"He worries.",{c:'cu:MOSS',an:.1,lk:{MOSS:[2.6,3.1,2]},g:.4,d:.3});
+L('PATIENCE',"He used to ask me, every night, if I thought he was ready.",{pf:'think',c:[[1.1,3.3,3.9,2.5,3.0,.2,36],[1.2,3.3,3.5,2.5,3.0,.2,36]],g:.2,d:.2});
+L('MOSS',"What did you say?",{pf:'think',c:'mcu:MOSS',an:.15,lk:{MOSS:[2.6,3.1,1]},g:.3,d:.2});
+L('PATIENCE',"I said, I'm sorry. I didn't catch that.",{pf:'sad',c:[[1.2,3.3,3.5,2.5,3.0,.2,36],[1.3,3.3,3.2,2.5,3.0,.2,36]],g:.5,d:1.1});
 
 // ===== 7. THE BASEMENT
 scene('sim',{RUSK:seat({mood:'firm',act0:'stick'})},{});
@@ -172,18 +183,18 @@ scene('cap',{MOSS:seat({mood:'soft'})},{win:'far',pf:'sleep',dim:1,stick:1});
 L('MOSS',"I can do nothing.",{c:'mcu:MOSS',an:0,f:{MOSS:'soft'},lk:{MOSS:[0,3,9]},g:.5,d:.8,fx:[['hum',0]]});
 scene('sim',{RUSK:seat({mood:'soft',act0:null}),GWEN:at(-5.2,-1.6,.5,{y:1.5,mood:'neutral'})},{rad:1,stairs:1});
 L('GWEN',"Commander? When that radio has a red light on, everybody can hear you.",{mu:'stop',c:[[-3.4,3.9,6.2,-4.6,3.4,-1.4,38],[-3.6,3.9,5.6,-4.8,3.4,-1.4,38]],f:{GWEN:'neutral'},to:'RUSK',g:.4});
-L('RUSK',"How long has it been red?",{c:'cu:RUSK',an:0,f:{RUSK:'shock'},lk:{RUSK:'GWEN'},g:.9,d:.2});
+L('RUSK',"How long has it been red?",{c:'cu:RUSK',an:-.35,f:{RUSK:'shock'},lk:{RUSK:'GWEN'},g:.9,d:.2});
 L('GWEN',"Always. It's the only color it has.",{c:'mcu:GWEN',an:-.1,f:{GWEN:'neutral'},to:'RUSK',g:.3,d:.8});
 
 // ===== 8. EVERYBODY
 scene('ctrl',{...crew({mood:'soft'}),RUSK:at(6.4,3.2,-1.0,{mood:'sad'})},{map:[.9,.9],kl:1});
 B(3.4,{ht:'HOUR 66',c:[[-.4,3.8,13.8,.4,2.7,-1,36],[.2,3.6,12.6,.4,2.7,-1,36]],m:{RUSK:{x:1.65,z:.9,ry:-.35,lin:1,d:2.6}},lk:{KIP:'RUSK',MARGOT:'RUSK',GWEN:'RUSK',DUCK:'RUSK',SHEEP:'RUSK',RUSK:[0,1.4,4]},fx:[['slowsteps',0]]});
-L('RUSK',"So now you know. I'm not the right capybara. I never was.",{c:'mcu:RUSK',an:.1,f:{RUSK:'sad'},to:'MARGOT',g:.3,d:.9});
+L('RUSK',"So now you know. I'm not the right capybara. I never was.",{c:'mcu:RUSK',an:-.35,f:{RUSK:'sad'},to:'MARGOT',g:.3,d:.9});
 L('KIP',"I don't know what any of my buttons do.",{mu:'everybody',c:'mcu:KIP',f:{KIP:'worry'},to:'RUSK',g:.3,d:.4});
 L('DUCK',"I just copy whatever Sheep does.",{c:'mcu:DUCK',f:{DUCK:'worry'},to:'RUSK',an:0,d:.2});
 L('SHEEP',"I copy Duck!",{c:'mcu:SHEEP',f:{SHEEP:'shock'},to:'DUCK',an:0,g:.15,d:.4});
 L('MARGOT',"I have stood on one leg for nineteen years. Everybody thinks it's confidence.",{c:[[-1.0,2.4,8.6,-1.3,1.95,0,32],[-1.1,2.5,7.4,-1.3,2.2,0,32]],f:{MARGOT:'soft'},to:'RUSK',lk:{MARGOT:[0,3,6]}});
-L('RUSK',"What is it?",{c:'mcu:RUSK',an:.1,f:{RUSK:'neutral'},to:'MARGOT',g:.3});
+L('RUSK',"What is it?",{c:'mcu:RUSK',an:-.35,f:{RUSK:'neutral'},to:'MARGOT',g:.3});
 L('MARGOT',"If I put the other one down, I'm afraid I'll run.",{c:'cu:MARGOT',f:{MARGOT:'worry'},lk:{MARGOT:[-.6,2.8,6]},g:.4,d:.8});
 L('GWEN',"I'm fine.",{c:'mcu:GWEN',f:{GWEN:'neutral'},to:null,lk:{GWEN:[3,3,8]},g:.4,d:.6});
 L('MARGOT',"One of you knows every page of that book. The other one can sit through anything. I don't need the right capybara. I need both.",{c:'mcu:MARGOT',f:{MARGOT:'firm'},to:'RUSK',d:.5});
@@ -212,7 +223,7 @@ L('MOSS',"Always.",{c:'cu:MOSS',an:0,f:{MOSS:'soft'},lk:{MOSS:[0,3.1,9]},g:.3,d:
 B(2.4,{mu:'stop',set:'ctrl',reset:{...crew({mood:'scared'}),RUSK:rusk({mood:'worry'})},map:[1,1],kl:1,dead:1,c:[[0,3.7,11.8,0,2.9,-1,36],[0,3.7,11.4,0,2.9,-1,36]],lk:LK,fx:[['static',0]]});
 B(2.6,{map:[1,1],kl:1,dead:1,c:[0,3.7,11.4,0,2.9,-1,36],lk:LK,fx:[['tick',.4],['tick',1.4],['tick',2.4]]});
 L('MARGOT',"Commander? Where are you going?",{map:[1,1],kl:1,dead:1,c:[[.4,3.5,11.4,1.0,2.6,0,36],[.6,3.5,11.0,1.4,2.6,0,36]],m:{RUSK:{x:6.6,z:3.4,w:.1}},f:{RUSK:'firm'},lk:{MARGOT:'RUSK',KIP:'RUSK',GWEN:'RUSK'},g:.5,d:.2});
-L('RUSK',"He shouldn't have to do it alone.",{map:[1,1],kl:1,dead:1,p:{RUSK:at(5.4,2.4,-.6,{mood:'firm'})},c:'mcu:RUSK',an:.2,f:{RUSK:'firm'},to:'MARGOT',d:.4});
+L('RUSK',"He shouldn't have to do it alone.",{map:[1,1],kl:1,dead:1,p:{RUSK:at(5.4,2.4,-.6,{mood:'firm'})},c:'mcu:RUSK',an:-.2,f:{RUSK:'firm'},to:'MARGOT',d:.4});
 
 // ===== 10. SIXTY SECONDS
 scene('sim',{RUSK:seat({mood:'worry',act0:'stick'})},{});
@@ -230,13 +241,13 @@ B(3.0,{tm:[24,28],sh:.03,c:'mcu:MOSS',an:0,lk:{MOSS:[0,2.9,8]},fx:[['rocket',0]]
 scene('ctrl',{...crew({mood:'scared'})},{map:[1,1],kl:1,dead:1});
 B(2.6,{tm:[32,35],c:[[-3.4,3.4,9.6,-2.6,2.8,-1,34],[-3.0,3.4,9.0,-2.4,2.8,-1,34]],lk:LK,a:{KIP:'clasp'},fx:[['tick',.2],['tick',1.2],['tick',2.2]]});
 scene('sim',{RUSK:seat({mood:'scared',act0:'sweatstick'})},{red:1});
-B(3.0,{tm:[42,45],sh:.015,c:[[-.5,2.5,4.4,.5,1.9,1.2,34],[-.4,2.5,4.0,.5,1.9,1.2,34]],fx:[['fluoro',0],['heart',.2],['heart',1.2],['heart',2.2]]});
+B(3.0,{tm:[42,45],sh:.015,c:[[.1,2.55,4.6,.62,2.0,1.1,28],[.2,2.55,4.2,.64,2.0,1.1,28]],fx:[['fluoro',0],['heart',.2],['heart',1.2],['heart',2.2]]});
 B(3.0,{tm:[47,50],sh:.015,c:'cu:RUSK',an:0,lk:{RUSK:[0,2.9,8]},f:{RUSK:'scared'},fx:[['heart',.2],['heart',1.1],['heart',2.0]]});
 L('RUSK',"Nothing. Do nothing.",{tm:[50,51.9],sh:.015,c:'cu:RUSK',an:0,lk:{RUSK:[0,2.9,8]},f:{RUSK:'scared'},g:.1,d:.1});
 B(1.3,{set:'cap',reset:{MOSS:seat({mood:'calm',act0:'stick'})},win:'moon',pf:'off',dark:1,red:1,stick:3,mu:'stop',bang:1,tm:[52,53],c:'cu:MOSS',an:0,lk:{MOSS:[0,2.9,9]},sh:u=>.2*Math.max(0,1-u/.6)+.02,fx:[['bang',0]]});
 L('MOSS',"Loud.",{win:'moon',pf:'off',dark:1,red:1,stick:3,tm:[53,55],c:'cu:MOSS',an:0,lk:{MOSS:[0,2.9,9]},sh:.02,g:.4,d:.5});
 B(1.2,{set:'sim',reset:{RUSK:seat({mood:'shock',act0:'sweatstick'})},red:1,bang:1,tm:[52,53],c:'cu:RUSK',an:0,a:{RUSK:'eyesshut'},lk:{RUSK:[0,2.9,8]},sh:u=>.2*Math.max(0,1-u/.6)+.01,fx:[['bang',0]]});
-B(2.6,{red:1,tm:[53,56],mu:'held',c:[[-.4,2.5,4.0,.5,1.95,1.2,32],[-.3,2.5,3.6,.5,1.95,1.2,32]],a:{RUSK:'eyesshut'},sh:.01,fx:[['heart',.2],['heart',1.2],['heart',2.2]]});
+B(2.6,{red:1,tm:[53,56],mu:'held',c:[[.2,2.55,4.2,.64,2.0,1.1,28],[.3,2.55,3.7,.66,2.0,1.1,28]],a:{RUSK:'eyesshut'},sh:.01,fx:[['heart',.2],['heart',1.2],['heart',2.2]]});
 B(3.0,{red:1,tm:[57,60],c:[[0,3.3,5.4,0,2.95,0,32],[0,3.3,4.6,0,3.0,0,32]],a:{RUSK:'eyesshut'},lk:{RUSK:[0,2.9,8]}});
 L('SIM',"Welcome home.",{win2:1,c:[[1.2,3.4,8.4,.5,3.2,-1,38],[1.0,3.3,7.8,.4,3.2,-1,38]],p:{RUSK:{mood:'shock'}},a:{RUSK:'stick'},lk:{RUSK:[2.2,4.4,-1]},g:.7,d:.6,fx:[['ding',.2]]});
 L('RUSK',"Oh.",{win2:1,c:'cu:RUSK',an:0,a:{RUSK:'stick'},f:{RUSK:'worry'},lk:{RUSK:[.3,2.2,6]},tear:'RUSK',g:.5,d:1.0});
@@ -255,33 +266,33 @@ B(2.8,{foot:2,c:[[0,3.7,12.2,0,2.9,-1,36],[0,3.6,11.4,0,2.9,-1,36]],lk:LK,fx:[['
 L('KIP',"What's that noise? Is it the engine?",{foot:2,c:'mcu:KIP',f:{KIP:'scared'},lk:LK,g:.1,d:.1,fx:[['snorer',.8]]});
 L('RUSK',"No. That's him.",{foot:2,mic:1,c:'cu:RUSK',a:{RUSK:'micr'},f:{RUSK:'shock'},lk:LK,g:.5,d:.2,fx:[['snorer',0]]});
 B(1.8,{foot:2,c:'cu:RUSK',a:{RUSK:'micr'},f:{RUSK:'joy'},lk:LK,mu:'relief'});
-L('KIP',"He's alive! He's...",{foot:2,klo:1,c:'mcu:KIP',a:{KIP:'cheer'},f:{KIP:'joy'},lk:LK,g:.05,d:0});
-L('PATIENCER',"Good morning, mission control. Please keep your voices down. He is resting.",{foot:2,klo:1,scr:1,nap:1,c:[[0,4.4,7.4,0,5.0,-5.8,38],[0,4.5,6.6,0,5.1,-5.8,38]],lk:{KIP:[0,5,-5],MARGOT:[0,5,-5],GWEN:[0,5,-5],RUSK:[0,5,-5],DUCK:[0,5,-5],SHEEP:[0,5,-5]},g:.1,d:.2,fx:[['radio',0]]});
-B(3.4,{foot:2,klo:1,map:[1.03,1.2],c:[[0,3.7,12.8,0,2.8,-1,36],[0,3.6,11.8,0,2.8,-1,36]],a:{KIP:'hushcheer',MARGOT:'hushcheer',GWEN:'hushcheer',DUCK:'hushcheer',SHEEP:'hushcheer',RUSK:'hushcheer'},f:{KIP:'joy',MARGOT:'joy',GWEN:'joy',DUCK:'joy',SHEEP:'joy',RUSK:'joy'},lk:LK});
-L('GWEN',"Yay.",{foot:2,klo:1,map:[1.2,1.2],c:'mcu:GWEN',f:{GWEN:'happy'},a:{GWEN:'hushcheer'},lk:LK,g:.1,d:.5});
+L('KIP',"He's alive! He's...",{foot:2,klo:1,dead:0,c:'mcu:KIP',a:{KIP:'cheer'},f:{KIP:'joy'},lk:LK,g:.05,d:0});
+L('PATIENCER',"Good morning, mission control. Please keep your voices down. He is resting.",{foot:2,klo:1,dead:0,scr:1,nap:1,c:[[0,4.4,7.4,0,5.0,-5.8,38],[0,4.5,6.6,0,5.1,-5.8,38]],lk:{KIP:[0,5,-5],MARGOT:[0,5,-5],GWEN:[0,5,-5],RUSK:[0,5,-5],DUCK:[0,5,-5],SHEEP:[0,5,-5]},g:.1,d:.2,fx:[['radio',0]]});
+B(3.4,{foot:2,klo:1,dead:0,map:[1.03,1.2],c:[[0,3.7,12.8,0,2.8,-1,36],[0,3.6,11.8,0,2.8,-1,36]],a:{KIP:'hushcheer',MARGOT:'hushcheer',GWEN:'hushcheer',DUCK:'hushcheer',SHEEP:'hushcheer',RUSK:'hushcheer'},f:{KIP:'joy',MARGOT:'joy',GWEN:'joy',DUCK:'joy',SHEEP:'joy',RUSK:'joy'},lk:LK});
+L('GWEN',"Yay.",{foot:2,klo:1,dead:0,map:[1.2,1.2],c:'mcu:GWEN',f:{GWEN:'happy'},a:{GWEN:'hushcheer'},lk:LK,g:.1,d:.5});
 
 // ===== 12. THE CHAIR
 scene('sea',{RUSK:at(-3.3,1.3,.6,{y:.45,mood:'worry'}),KIP:at(-5.3,1.2,.8,{y:.5,mood:'happy'})},{hatch:0});
 B(3.6,{mu:'heroSoft',ht:'HOUR 131',c:[[-6,4.4,15,-.8,2.2,-1,38],[-3,3.8,13,-.8,2.2,-1,38]],lk:{RUSK:[2,2.4,-.5],KIP:[2,2.4,-.5]},fx:[['waves',0],['gull',1.6]]});
-B(2.4,{hatch:1,p:{MOSS:at(1.7,-.7,-.35,{y:.2,mood:'calm'})},m:{MOSS:{x:1.7,z:-.7,y:1.35,ry:-.35,slide:1,keep:1,w:.6,d:1.9}},c:[[1.0,3.8,8.6,1.4,3.0,-.6,34],[1.0,3.8,7.8,1.4,3.2,-.6,34]],lk:{MOSS:[-3,2.6,2]},fx:[['creak',.1],['waves',0]]});
-L('RUSK',"Moss? I'm Rusk.",{hatch:2,c:'mcu:RUSK',an:.1,f:{RUSK:'worry'},to:'MOSS'});
-L('MOSS',"Hello, Rusk.",{hatch:2,c:'mcu:MOSS',an:0,to:'RUSK',f:{MOSS:'soft'},g:.4,d:.4});
-L('RUSK',"At fifty-two seconds. When it banged. What did you do?",{hatch:2,c:'mcu:RUSK',an:.1,f:{RUSK:'worry'},to:'MOSS',g:.2});
-L('MOSS',"Nothing.",{hatch:2,c:'cu:MOSS',an:0,to:'RUSK',g:.5,d:.4});
-L('RUSK',"Me too.",{hatch:2,c:'cu:RUSK',an:.05,f:{RUSK:'happy'},to:'MOSS',g:.5,d:.9});
+B(2.4,{hatch:1,p:{MOSS:at(1.7,-.7,-.35,{y:-.7,mood:"calm"})},m:{MOSS:{x:1.7,z:-.7,y:1.35,ry:-.35,slide:1,keep:1,w:.6,d:1.9}},c:[[1.0,3.8,8.6,1.4,3.0,-.6,34],[1.0,3.8,7.8,1.4,3.2,-.6,34]],lk:{MOSS:[-3,2.6,2]},fx:[['creak',.1],['waves',0]]});
+L('RUSK',"Moss? I'm Rusk.",{hatch:2,c:'mcu:RUSK',an:.45,f:{RUSK:'worry'},to:'MOSS'});
+L('MOSS',"Hello, Rusk.",{hatch:2,c:'mcu:MOSS',an:-.22,to:'RUSK',f:{MOSS:'soft'},g:.4,d:.4});
+L('RUSK',"At fifty-two seconds. When it banged. What did you do?",{hatch:2,c:'mcu:RUSK',an:.45,f:{RUSK:'worry'},to:'MOSS',g:.2});
+L('MOSS',"Nothing.",{hatch:2,c:'cu:MOSS',an:-.22,to:'RUSK',g:.5,d:.4});
+L('RUSK',"Me too.",{hatch:2,c:'cu:RUSK',an:.45,f:{RUSK:'happy'},to:'MOSS',g:.5,d:.9});
 L('MOSS',"Your chair.",{hatch:2,c:[[-.8,3.6,11.4,-.8,2.6,-.5,34],[-.8,3.6,10.8,-.8,2.6,-.5,34]],to:'RUSK',g:.4,d:.4,fx:[['waves',0]]});
 L('RUSK',"No, no. I would be scared the whole way.",{hatch:2,c:'mcu:RUSK',an:.1,f:{RUSK:'sad'},lk:{RUSK:[-2.6,1.4,5]},g:.3,d:.5});
-L('MOSS',"You can sit scared.",{hatch:2,c:'cu:MOSS',an:0,f:{MOSS:'soft'},to:'RUSK',g:.7,d:1.2});
-L('MOSS',"I warmed it.",{hatch:2,c:'cu:RUSK',an:.05,f:{RUSK:'worry'},to:null,lk:{RUSK:'MOSS'},g:.2,d:1.2});
+L('MOSS',"You can sit scared.",{hatch:2,c:'cu:MOSS',an:-.22,f:{MOSS:'soft'},to:'RUSK',g:.7,d:1.2});
+L('MOSS',"I warmed it.",{hatch:2,c:'cu:RUSK',an:.45,f:{RUSK:'worry'},to:null,lk:{RUSK:'MOSS'},g:.2,d:1.2});
 
 // ===== 13. ONE CAPYBARA
 scene('gate',{GWEN:at(-.2,-1.0,-.35,{mood:'neutral',act0:'hold'}),RUSK:at(-3.2,.4,.6,{mood:'scared'})},{clip:'GWEN'});
 L('GWEN',"Capybara?",{mu:'stop',ht:'ONE YEAR LATER',c:[[-1,4.2,13.4,-.6,2.9,-1,38],[-.8,3.9,12.2,-.6,2.8,-1,38]],to:'RUSK',g:1.4,d:.2,fx:[['windlow',0]]});
-L('RUSK',"Yes.",{c:'mcu:RUSK',an:0,to:'GWEN',f:{RUSK:'worry'},g:.3});
+L('RUSK',"Yes.",{c:'mcu:RUSK',an:.4,to:'GWEN',f:{RUSK:'worry'},g:.3});
 L('GWEN',"You're early.",{c:'mcu:GWEN',to:'RUSK'});
-L('RUSK',"Six hours. I've been standing behind that pillar.",{c:'mcu:RUSK',an:0,to:'GWEN',f:{RUSK:'worry'},g:.2,d:.2});
+L('RUSK',"Six hours. I've been standing behind that pillar.",{c:'mcu:RUSK',an:.4,to:'GWEN',f:{RUSK:'worry'},g:.2,d:.2});
 L('GWEN',"Are you scared?",{c:'mcu:GWEN',a:{GWEN:'write'},to:'RUSK',lk:{GWEN:[-1.2,1.6,4]}});
-L('RUSK',"Extremely.",{c:'cu:RUSK',an:0,to:'GWEN',f:{RUSK:'scared'},g:.4,d:.3});
+L('RUSK',"Extremely.",{c:'cu:RUSK',an:.4,to:'GWEN',f:{RUSK:'scared'},g:.4,d:.3});
 L('GWEN',"One capybara. Scared. Take a seat, please.",{c:'ms:GWEN',a:{GWEN:'pointR'},f:{GWEN:'soft'},to:'RUSK',g:.4,d:.4});
 B(3.0,{mu:'heroSoft',c:[[2.4,3.2,10.6,2.6,2.6,-1,36],[3.0,3.2,9.8,3.4,2.6,-1,36]],m:{RUSK:{x:5.2,z:.2,lin:1,ry:1.4}},p:{RUSK:{x:-.0,z:1.0,mood:'firm'}},lk:{GWEN:'RUSK'},fx:[['steps',0]]});
 scene('cap',{RUSK:seat({mood:'scared'})},{win:'day',g0:1,pf:'smile'});
@@ -289,7 +300,7 @@ L('PATIENCE',"Welcome back, commander a ghost is dust. Are you sitting comfortab
 L('RUSK',"No.",{c:'cu:RUSK',an:0,f:{RUSK:'scared'},lk:{RUSK:[3,3.1,4]},g:.3,d:.2});
 L('PATIENCE',"Then we will begin.",{c:[1.2,3.3,3.8,2.5,3.0,.2,36],g:.1,d:.1});
 scene('pad',{},{});
-B(4.4,{mu:'heroFull',lin:1,sh:u=>.03+.02*Math.min(1,u),c:[[-9,2.2,24,0,6,-6,40],[-8,2.0,23,0,12,-6,44]],fx:[['rocket',0],['rumble',0]]});
+B(4.4,{mu:'heroFull',lin:1,sh:u=>.03+.02*Math.min(1,u),c:[[-5.5,1.5,13.5,-.6,5.2,-6,42],[-4.8,1.4,12.5,-.4,12.5,-6,46]],fx:[['rocket',0],['rumble',0]]});
 scene('cap',{RUSK:seat({mood:'scared',act0:'grip'})},{win:'day',g0:1,pf:'smile'});
 B(2.0,{shake:1,sh:.08,c:'cu:RUSK',an:0,a:{RUSK:'eyesshut'},fx:[['rocket',0]]});
 scene('cap',{RUSK:seat({mood:'worry'})},{win:'earth',pf:'smile',fpages:1});
@@ -299,8 +310,8 @@ L('MARGOT',"Commander Rusk. Look out of your window. The whole world is waiting 
 scene('cap',{RUSK:seat({mood:'soft'})},{win:'earth',pf:'smile',fpages:1});
 B(3.6,{c:[[.8,3.4,5.6,-1.2,3.1,-.8,40],[.3,3.4,4.6,-1.7,3.2,-1.2,40]],lk:{RUSK:[-3.3,3.4,-2]},f:{RUSK:'shock'},fx:[['hum',0]]});
 B(3.0,{c:[[-1.7,3.3,2.0,-3.3,3.3,-2.3,40],[-2.2,3.3,.6,-3.5,3.3,-2.5,40]],fx:[['paper',.6]]});
-L('RUSK',"It's...",{c:'cu:RUSK',an:0,f:{RUSK:'worry'},lk:{RUSK:[-2.4,3.2,3]},tear:'RUSK',g:1.0,d:1.6});
-L('RUSK',"It's round.",{c:'cu:RUSK',an:0,f:{RUSK:'joy'},lk:{RUSK:[-2.4,3.2,3]},tear:'RUSK',g:.1,d:1.3});
+L('RUSK',"It's...",{c:'cu:RUSK',an:0,f:{RUSK:'worry'},lk:{RUSK:[-1.5,3.3,6]},tear:'RUSK',g:1.0,d:1.6});
+L('RUSK',"It's round.",{c:'cu:RUSK',an:0,f:{RUSK:'joy'},lk:{RUSK:[-1.5,3.3,6]},tear:'RUSK',g:.1,d:1.3});
 L('MOSS',"Told you.",{set:'ctrl',reset:{KIP:kip({mood:'sad'}),MARGOT:mar({mood:'soft'}),GWEN:gwen({mood:'happy'}),MOSS:at(1.65,.3,-.08,{mode:'sit',y:.62,mood:'soft'})},map:[.06,.06],foot:2,mchair:1,c:'mcu:MOSS',an:0,f:{MOSS:'soft'},to:null,lk:{MOSS:[1.2,3,8]},g:.5,d:1.0});
 B(4.6,{set:'space',reset:{},view:'home',mu:'heroFull',c:[[1.2,1.8,5.0,0,1.7,0,38],[-6,4.4,24,2,1.4,-4,42]],fadeOut:.8,fx:[['deepspace',0]]});
 B(5.5,{end:1,c:[0,0,0,0,0,0]});

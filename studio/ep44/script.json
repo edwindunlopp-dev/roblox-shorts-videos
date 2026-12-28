@@ -1,0 +1,294 @@
+[
+{
+"id": "rule",
+"who": "CRAI",
+"text": "In this town, nobody is allowed to take the last one.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "You have it!",
+"gap": 0.12,
+"shout": 1,
+"crowd": 1,
+"cg": 0.13
+},
+{
+"id": "c1b",
+"who": "LADB",
+"text": "No, you have it!",
+"gap": 0.15
+},
+{
+"id": "park",
+"who": "CRAI",
+"text": "There's one parking spot left downtown.",
+"gap": 0.3
+},
+{
+"id": "park2",
+"who": "CRAI",
+"text": "We've been circling it since Easter.",
+"gap": 0.2
+},
+{
+"id": "don",
+"who": "CRAI",
+"text": "The bakery cut the last donut in half.",
+"gap": 0.35
+},
+{
+"id": "don2",
+"who": "CRAI",
+"text": "Then they cut that in half.",
+"gap": 0.15
+},
+{
+"id": "don3",
+"who": "CRAI",
+"text": "We're down to an atom.",
+"gap": 0.45
+},
+{
+"id": "cous",
+"who": "CRAI",
+"text": "And my cousin is the last single guy in town.",
+"gap": 0.4
+},
+{
+"id": "ca",
+"who": "LADA",
+"text": "You have him.",
+"gap": 0.3
+},
+{
+"id": "cb",
+"who": "LADB",
+"text": "No, you have him.",
+"gap": 0.25
+},
+{
+"id": "cook",
+"who": "CRAI",
+"text": "It all started with this cookie. It's been here since 1998.",
+"gap": 0.45
+},
+{
+"id": "plate",
+"who": "CRAI",
+"text": "Nice plate.",
+"gap": 0.3
+},
+{
+"id": "craig",
+"who": "CRAI",
+"text": "I'm Craig. I'm 34. I'm the youngest of nine.",
+"gap": 0.4
+},
+{
+"id": "whole",
+"who": "CRAI",
+"text": "I have never had a whole cookie.",
+"gap": 0.35
+},
+{
+"id": "a1",
+"who": "CRAI",
+"text": "So I put a second one next to it. Now it's not the last one.",
+"gap": 0.45
+},
+{
+"id": "a1b",
+"who": "CRAI",
+"text": "Somebody ate the second one.",
+"gap": 0.55
+},
+{
+"id": "a2",
+"who": "CRAI",
+"text": "So I left it alone all night with a raccoon.",
+"gap": 0.45
+},
+{
+"id": "a2b",
+"who": "RACC",
+"text": "You have it.",
+"gap": 0.75
+},
+{
+"id": "a3",
+"who": "CRAI",
+"text": "So the next time they said it...",
+"gap": 0.55
+},
+{
+"id": "c3",
+"who": "TOWN",
+"text": "You have it!",
+"gap": 0.15,
+"shout": 1,
+"crowd": 1,
+"cg": 0.13
+},
+{
+"id": "ok",
+"who": "CRAI",
+"text": "Okay.",
+"gap": 0.5
+},
+{
+"id": "faint",
+"who": "CRAI",
+"text": "A lady fainted.",
+"gap": 1.3
+},
+{
+"id": "guard",
+"who": "CRAI",
+"text": "Now I have to guard it. Every night.",
+"gap": 0.5
+},
+{
+"id": "night",
+"who": "CRAI",
+"text": "And every night, Morris the baker comes to say goodnight to it.",
+"gap": 0.7
+},
+{
+"id": "m1",
+"who": "MORR",
+"text": "My wife made that one.",
+"gap": 0.7
+},
+{
+"id": "m2",
+"who": "CRAI",
+"text": "What's in it?",
+"gap": 0.5
+},
+{
+"id": "m3",
+"who": "MORR",
+"text": "She'd never tell me. I begged her.",
+"gap": 0.5
+},
+{
+"id": "m4",
+"who": "MORR",
+"text": "She'd just say, finish your cookies, Morris.",
+"gap": 0.4
+},
+{
+"id": "m5",
+"who": "MORR",
+"text": "Then one morning, there was one cookie. And no Lorraine.",
+"gap": 0.8
+},
+{
+"id": "m6",
+"who": "MORR",
+"text": "So I made a rule. If nobody takes the last one, it isn't over.",
+"gap": 0.8
+},
+{
+"id": "soft",
+"who": "MORR",
+"text": "You have it, kid.",
+"gap": 1.5
+},
+{
+"id": "w2",
+"who": "CRAI",
+"text": "A whole cookie.",
+"gap": 1.0
+},
+{
+"id": "no",
+"who": "CRAI",
+"text": "No, Morris. You have it.",
+"gap": 1.2
+},
+{
+"id": "look",
+"who": "CRAI",
+"text": "Morris. Look at the plate.",
+"gap": 2.0
+},
+{
+"id": "under",
+"who": "CRAI",
+"text": "The recipe. She wrote it under the last one.",
+"gap": 1.9
+},
+{
+"id": "ps",
+"who": "MORR",
+"text": "Took you long enough. Love, Lorraine.",
+"gap": 0.9
+},
+{
+"id": "how",
+"who": "CRAI",
+"text": "How is it?",
+"gap": 2.0
+},
+{
+"id": "ter",
+"who": "MORR",
+"text": "Terrible.",
+"gap": 0.6
+},
+{
+"id": "fin",
+"who": "CRAI",
+"text": "He finished it.",
+"gap": 0.6
+},
+{
+"id": "chg",
+"who": "CRAI",
+"text": "So we changed the sign.",
+"gap": 1.0
+},
+{
+"id": "p1",
+"who": "CRAI",
+"text": "Somebody finally parked. He can't get out.",
+"gap": 0.35
+},
+{
+"id": "p2",
+"who": "CRAI",
+"text": "Somebody ate the atom. He's full.",
+"gap": 0.4
+},
+{
+"id": "p3",
+"who": "CRAI",
+"text": "And my cousin got married. She says he was her last choice.",
+"gap": 0.4
+},
+{
+"id": "bake",
+"who": "CRAI",
+"text": "Now Morris bakes every morning.",
+"gap": 0.5
+},
+{
+"id": "got",
+"who": "CRAI",
+"text": "And I finally got a whole cookie.",
+"gap": 0.4
+},
+{
+"id": "c5",
+"who": "TOWN",
+"text": "You had it!",
+"gap": 1.3,
+"shout": 1,
+"crowd": 1,
+"cg": 0.13,
+"tail": 1.8
+}
+]

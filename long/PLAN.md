@@ -22,6 +22,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 - GWEN, goose, front desk. Takes everything literally. DOLORES, tortoise, paperwork, very slow, always right in the end.
 - PELL, lantern fish, bowler hat, extremely polite; WICK, pufferfish, only wants to know if the queue is moving; DOLLY, Dolores 200 years ago, very quick (all from ep2).
 - ODO, walrus chef (his hat is his mood), TILDA, mole dishwasher who drives; on the road: DOT (hen, toll booth, six chicks), CLEM (dry camel, last gas), BRENDA (shy yeti), LEEK (small rabbit) (all from ep3).
+- COMMANDER RUSK (capybara astronaut, silver moustache, terrified, goes anyway), MARGOT (flamingo flight director, one leg until ep4, now both feet down), KIP (hamster, one light, no idea what it does), PATIENCE (ship's computer, a polite face on a panel) (all from ep4).
 - BERT, frog, neighbour and gossip. Office animals: Pig, Rabbit, Duck, Bear, Fox, Sheep. The PLANT is vice president.
 
 ## Story rules
@@ -40,7 +41,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 7. The Bomb Squad's Calmest Member
 8. This Raccoon Has 400 Backup Plans (all are needed in one day)
 9. The Dragon Who Was Afraid of Visitors
-10. They Sent the Wrong Capybara to Space
+10. They Sent the Wrong Capybara to Space (made, ep4)
 11. The Judge Who Couldn't Decide
 12. He Got Haunted. He Offered It Tea.
 13. The Restaurant With One Terrible Review

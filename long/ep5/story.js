@@ -31,7 +31,7 @@ B(3.0,{title:1,mu:'title5',c:[0,3,10,0,2.6,0,36],fx:[['thud',0]]});
 
 // ===== 2. WHO DID IT
 scene('room',trio(),{evs:3});
-L('DROOP',"Twenty-two years I have been one step behind you. Two hundred and eleven robberies. And never one mistake.",{mu:'noir',c:[[-5.6,3.2,8.0,-5.0,2.9,-1,36],[-5.0,3.1,7.2,-4.8,2.8,-1,36]],to:'MAGS'});
+L('DROOP',"Twenty-two years I have been one step behind you. Two hundred and eleven robberies. And never one mistake.",{mu:'noir',c:[[-6.3,4.7,.2,-6.1,4.7,-4,34],[-6.6,3.2,8.0,-4.3,2.7,0,36]],to:'MAGS'});
 L('MAGS',"Thank you, Basil.",{c:'mcu:MAGS',f:{MAGS:'proud'},to:'DROOP'});
 L('DROOP',"So what went wrong on Tuesday?",{c:'mcu:DROOP',f:{DROOP:'firm'},to:'MAGS',d:.1});
 L('MAGS',"Tiny.",{c:'cu:MAGS',a:{MAGS:'pointL2'},to:'TINY',f:{MAGS:'firm'},g:.05,d:0});
@@ -186,9 +186,9 @@ scene('hide',{MAGS:at(-1.9,1.2,.35,{mood:'neutral'}),TINY:at(-3.5,-.5,.5,{mood:'
 L('NEWS',"The museum was robbed last night. The Golden Bear was not touched. But the thieves took the most beloved piece in the building. It is called, Capybara, Resting.",{mu:'stop',c:[[2.6,3.0,9.2,1.2,2.3,-.3,38],[1.4,3.0,8.2,.6,2.3,-.3,38]],lk:{MAGS:[5,1.5,.6],TINY:[5,1.5,.6],NOODLE:[5,1.5,.6],MOSS:[5,1.5,.6]},fx:[['radio',0]],g:.4});
 L('NOODLE',"They think he's a statue!",{c:'mcu:NOODLE',an:.2,f:{NOODLE:'shock'},to:'MOSS'});
 L('NEWS',"Four thousand people came to see it yesterday. One of them cried. It is worth forty million.",{c:'cu:MOSS',an:0,lk:{MOSS:[1.4,2.6,8]},fx:[['radio',0]]});
-L('TINY',"Four thousand people? Did you notice?",{c:'mcu:TINY',an:-.2,f:{TINY:'worry'},to:'MOSS'});
+L('TINY',"Four thousand people? Did you notice?",{p:{MAGS:null},c:'mcu:TINY',f:{TINY:'worry'},to:'MOSS'});
 L('MOSS',"It was a bit busy.",{c:'mcu:MOSS',an:0,to:'TINY',g:.4,d:.3});
-L('MAGS',"Forty million. That's enough. We could stop tomorrow.",{c:'mcu:MAGS',an:-.05,f:{MAGS:'neutral'},lk:{MAGS:[-.4,2.0,6]},g:.4,d:.5});
+L('MAGS',"Forty million. That's enough. We could stop tomorrow.",{p:{MAGS:at(-1.9,1.2,.35,{mood:'neutral'})},c:'mcu:MAGS',an:-.05,f:{MAGS:'neutral'},lk:{MAGS:[-.4,2.0,6]},g:.4,d:.5});
 L('TINY',"Hooray.",{c:'cu:TINY',an:-.2,f:{TINY:'sad'},lk:{TINY:[-1,1.2,5]},g:.4,d:.1});
 L('NOODLE',"Hooray.",{c:'cu:NOODLE',an:.2,f:{NOODLE:'sad'},lk:{NOODLE:[1,1.2,5]},g:.2,d:.4});
 B(1.6,{c:'cu:MOSS',an:0,lk:{MOSS:'NOODLE'},f:{MOSS:'neutral'},fx:[['crunch',.3]]});
@@ -234,7 +234,7 @@ scene('gal',{MOSS:at(.2,.4,0,{y:7,mood:'soft',act0:'dangle'})},{night:1,sheets:3
 B(3.0,{c:[[-1.4,2.8,13.5,0,4.2,-1,40],[-.6,2.8,12.0,.2,2.8,-1,40]],m:{MOSS:{x:.2,z:.4,y:.05,slide:1,keep:1,lin:1}},fx:[['zip',.2]]});
 B(3.6,{rope:0,p:{MOSS:at(3.6,1.2,-1.45,{mood:'calm',act0:null})},m:{MOSS:{x:-1.4,z:1.2,lin:1}},c:[[1.0,2.4,11.4,.8,2.0,0,40],[-.8,2.4,11.0,-.4,2.0,0,40]],lin:1,fx:[['slowsteps',0]]});
 scene('gal',{MOSS:at(-2.8,-1.4,0,{mode:'loaf',y:1.0,mood:'soft'}),MAGS:at(-5.1,.3,.75,{mood:'soft'}),TINY:at(-.4,-.3,-.5,{mood:'soft'}),NOODLE:at(.9,1.1,-.8,{mood:'soft'})},{night:1,sheets:3,scf:0});
-L('TINY',"I finished this. It's for you. So you match.",{mu:'jslow',c:[[-1.0,2.9,8.4,-1.6,2.3,-.6,36],[-1.2,2.8,7.6,-1.8,2.3,-.6,36]],a:{TINY:'offer'},scarf:1,to:'MOSS',f:{TINY:'soft'},g:.4});
+L('TINY',"I finished this. It's for you. So you match.",{mu:'jslow',c:[[-1.0,2.9,8.4,-1.6,2.3,-.6,36],[-1.2,2.8,7.6,-1.8,2.3,-.6,36]],a:{TINY:'offerL'},scarf:1,to:'MOSS',f:{TINY:'soft'},g:.4});
 L('MOSS',"It's a good scarf.",{scf:1,c:'mcu:MOSS',an:.05,f:{MOSS:'soft'},to:'TINY',g:.5,d:.5});
 L('MAGS',"Well. We should go.",{scf:1,c:'mcu:MAGS',an:-.2,f:{MAGS:'worry'},to:'TINY',g:.4,d:.2});
 L('NOODLE',"Yes. Definitely.",{scf:1,c:'mcu:NOODLE',an:.2,f:{NOODLE:'sad'},to:'MAGS',g:.3,d:.2});

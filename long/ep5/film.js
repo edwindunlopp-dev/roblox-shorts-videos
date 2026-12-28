@@ -20,7 +20,7 @@ const caps=['BEAR','RAB','DUCK'].map((n,i)=>{const k=CAST[n],g=grp(k.hb,0,k.o.he
 const torch=P.torch=grp(sc);cyl(.1,.07,.5,0x2a2a34,0,0,0,torch,14).rotation.x=PI/2;const tl=ball(.12,new T.MeshBasicMaterial({color:0xfff4c0}),0,0,.26,torch);
 const tear=(n,u)=>{const k=CAST[n],r0=k.o.eye.r*(k.o.s||1);k.eyes.forEach((q,i)=>{q.e.getWorldPosition(v);puff(v.x+(i?.04:-.04)*r0,v.y-r0*.62,v.z+r0*1.25,r0*(.7+.4*ss(0,1.4,u)),.9)});if(u>.9){const e=k.eyes[1].e;e.getWorldPosition(v);const q=cl((u-.9)/1.4);puff(v.x+.02,v.y-r0-q*.45,v.z+r0*1.5,.14,.95*(1-q*q))}};
 const phoneAt=(n,s)=>{const k=CAST[n],w=k.o.head.w/2;k.hb.updateWorldMatrix(true,false);v.set(w+.1,-.12,.16).applyMatrix4(k.hb.matrixWorld);hs.visible=true;hs.position.copy(v);k.hb.getWorldQuaternion(hs.quaternion);hs.rotateY(-PI/2+.5);hs.rotateZ(PI/2-.25);hs.scale.setScalar(1.1)};
-const roomTag=SETS.room.tag;
+ACT.offerL=k=>{const a=k.ar[0];a.rotation.x=-1.25;a.rotation.z=-.1;a.e.rotation.x=-.2};const roomTag=SETS.room.tag;
 items.forEach(o=>{o.fn=c=>{const{t,u,d,now,it}=c;const act=n=>it.a?.[n]??it.S[n]?.act0;
  const hide=(n,q)=>{if(q&&now[n])CAST[n].g.visible=false};if(it.onus)['MAGS','NOODLE','TINY'].forEach((n,i)=>hide(n,it.onus===2||u>[.42,.97,1.42][i]));if(it.set==='hide')hide('MOSS',it.lump===1||(it.lump===2&&u<.42));if(it.set==='gal')hide('DROOP',it.und===1||(it.und===2&&u<.4));if(it.set==='room')hide('MOSS',it.evs===2&&u<.42);
  C.noodle.shades.visible=!!it.shades;C.noodle.gog.visible=!it.shades;C.moss.lanyard.visible=C.pim.lanyard.visible=false;C.moss.tw.visible=true;C.droopC.scarf.visible=!!it.cop;mS.visible=!!it.scf;caps.forEach(q=>q.visible=!!it.pj);
@@ -33,7 +33,7 @@ items.forEach(o=>{o.fn=c=>{const{t,u,d,now,it}=c;const act=n=>it.a?.[n]??it.S[n]
  if(it.bisc&&now.TINY){between(pl,'TINY',now.TINY,.06,.14);pl.scale.setScalar(.55)}
  if(it.cone&&now.TINY){between(cone,'TINY',now.TINY,.42,.15);cone.position.set(-1.95,2.45,1.75);cone.rotation.set(0,0,.12);cone.scale.setScalar(1.05)}
  if(it.torch&&now.GUARD){hand(torch,'GUARD',1,0,0,.1);torch.rotation.y=now.GUARD.ry}
- if(it.scarf&&now.TINY){hand(scP,'TINY',1,-.12,.12,.25);scP.scale.setScalar(.95)}
+ if(it.scarf&&now.TINY){hand(scP,'TINY',0,-.1,.15,.3);scP.scale.setScalar(.95)}
  if(it.loopb){for(let i=0;i<3;i++){const x=9-((u-(i*1.7))*9.4+0);if(abs(x)<16){const s={x,y:0,z:3.4,ry:-.15,t,u,d:9,mood:'happy',look:[x+cl(-x*.4,-3,3),2.4,-1],mode:'stand',act:'hold'};const k=CAST.BEAR;K.pose(k,s);caps[0].visible=true;hand(cone,'BEAR',1,-.1,.4,.1);cone.scale.setScalar(1-.0*i)}}}
  if(it.snz)for(let i=0;i<4;i++){const q=(t*.35+i/4)%1;puff(-2.6+q*.8,3.4+q*1.4,-1.0,.2+q*.3,.5*(1-q))}
  if(it.tear&&now[it.tear])tear(it.tear,u);

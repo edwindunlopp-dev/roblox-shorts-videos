@@ -1,0 +1,8 @@
+1280 1280
+PATCHED
+voice 0.08370134135284345 music 0.05022070874224817 fx 0.08062324526822971 peak 0.735968206219167
+-rw-r--r-- 1 root root 92363872 Dec 28 10:56 ep5/final.mp4
+stream|codec_name=h264|width=1920|height=1080|r_frame_rate=24/1
+stream|codec_name=aac|r_frame_rate=0/0
+format|duration=639.916667|size=92363872
+FINISHED

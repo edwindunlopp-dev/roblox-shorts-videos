@@ -38,7 +38,7 @@ items.forEach(o=>{o.fn=c=>{const{t,u,d,now,it}=c;scm.material=mapMat;if(it.set==
  if(it.tow&&now.MOSS){between(stk,'MOSS',now.MOSS,-.35,.25);stk.position.y+=.0}
  if(it.mic&&now.RUSK)hand(mic,'RUSK',1,-.02,.16,.1);
  if(it.broom&&now.RUSK){if(it.broom===1)hand(broom,'RUSK',1,0,.1,.08);else{broom.visible=true;broom.position.set(2.5,1.35,1.4)}broom.rotation.z=it.broom===1?sin(t*2.3)*.08-.5:-.25;chair.visible=true;chair.position.set(1.1,0,1.7)}
- if(it.news&&now.KIP){between(news,'KIP',now.KIP,.3,.1,-.12);news.position.x+=.95;news.rotation.z=-.12};if(it.mug&&now.GWEN)between(mug,'GWEN',now.GWEN,.3,.25);if(it.towG&&now.GWEN){between(tw1,'GWEN',now.GWEN,.12,.25,.1)}
+ if(it.news&&now.KIP){between(news,'KIP',now.KIP,.3,.1,-.12);news.position.x+=.95;news.rotation.z=-.12};if(it.mug&&now.GWEN)between(mug,'GWEN',now.GWEN,.3,.25);if(it.towG&&now.GWEN){between(tw1,'GWEN',now.GWEN,.28,.25,.35)}
  if(it.stick&&it.set==='cap'){const n=now.MOSS?'MOSS':'RUSK';if(it.stick>1)hand(js,n,1,0,-.02,.06);else{js.visible=true;js.position.set(.72,lerp(.9,1.95,it.w&&/stick is/.test(it.x)?ss(.3,1.1,u):1),1.35)}if(it.stick===3)js.position.x+=sin(t*60)*.006}
  if(it.set==='sim'){const a=it.a?.RUSK??it.S.RUSK?.act0;if(/stick|eyesshut/.test(a||''))hand(jw,'RUSK',1,0,-.02,.06);else{jw.visible=true;jw.position.set(.66,1.92,1.35);jw.rotation.z=a==='letgo'?sin(u*20)*.2*(1-cl(u)):0}}else jw.rotation.z=0;
  if(it.fpages)fp.forEach((q,i)=>{const s=i*2.399;q.visible=true;let X=(hash(i+.2)-.5)*7.6,Y=1.2+hash(i+.5)*4.4,Zz=-1.8+hash(i+.8)*3.2;if(X<-1&&Y>1.7&&Y<5){Y=Y>3.3?5.5:1.1;Zz=-1.2}q.position.set(X+sin(t*.4+s)*.3,Y+sin(t*.33+s*2)*.3,abs(X)<1.5&&Y<4.4&&Y>1.4?-1.4:Zz);q.rotation.set(sin(t*.3+s)*.7,sin(t*.22+s)*1.0,s+t*.12)});

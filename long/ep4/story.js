@@ -58,11 +58,11 @@ L('GWEN',"The list said, one capybara. One capybara came. So I ticked it.",{foam
 // ===== 3. HOW IT HAPPENED
 scene('gate',{GWEN:at(-.2,-1.0,-.35,{mood:'neutral',act0:'hold'}),MOSS:at(-7.6,.5,PI2(),{mood:'calm',act0:'carryT'})},{clip:'GWEN',tow:1});
 B(3.2,{mu:'towelman',c:[[-1,4.6,15,-.4,3.2,-1,38],[-.6,4.0,13,-.3,2.8,-1,38]],m:{MOSS:{x:-3.0,z:.5,ry:.5,lin:1}},lk:{GWEN:'MOSS'},fx:[['steps2',0],['windlow',0]]});
-L('GWEN',"Capybara?",{c:'mcu:GWEN',an:.45,to:'MOSS'});
+L('GWEN',"Capybara?",{c:'mcu:GWEN',an:.18,to:'MOSS'});
 L('MOSS',"Yes.",{c:'mcu:MOSS',an:.05,to:'GWEN',g:.5});
-L('GWEN',"You're early. Take a seat, please.",{c:'mcu:GWEN',an:.45,a:{GWEN:'write'},to:'MOSS',lk:{GWEN:[-1.2,1.6,4]}});
+L('GWEN',"You're early. Take a seat, please.",{c:'mcu:GWEN',an:.18,a:{GWEN:'write'},to:'MOSS',lk:{GWEN:[-1.2,1.6,4]}});
 L('MOSS',"Which seat?",{c:[[-.4,3.4,10.4,.2,2.7,-1,36],[-.2,3.4,9.8,.4,2.7,-1,36]],to:'GWEN',g:.4});
-L('GWEN',"There is only one.",{c:'ms:GWEN',an:.55,a:{GWEN:'pointR'},to:'MOSS',d:.4});
+L('GWEN',"There is only one.",{c:'ms:GWEN',an:.2,a:{GWEN:'pointR'},to:'MOSS',d:.4});
 scene('cap',{MOSS:seat({mood:'soft'})},{win:'day',g0:1,pf:'smile'});
 L('MOSS',"Nice chair.",{c:CAP,lk:{MOSS:[0,2.4,9]},g:.9,d:.4,fx:[['creak',.1]]});
 L('PATIENCE',"Hello. I am Patience, your computer. Are you sitting comfortably?",{c:[[.9,3.3,4.4,2.5,3.0,.2,36],[1.1,3.3,3.9,2.5,3.0,.2,36]],lk:{MOSS:[2.6,3,1]},d:.3});
@@ -93,7 +93,7 @@ scene('cap',{MOSS:seat()},{win:'earth',pf:'smile'});
 L('MOSS',"Right now? Nothing.",{c:CAP,lk:{MOSS:[0,3.2,9]},g:.7,d:.6,fx:[['hum',0]]});
 scene('ctrl',{...crew({mood:'worry'}),RUSK:rusk({mood:'worry'})},{map:[.12,.12],kl:1});
 L('RUSK',"He's four kilos over. Plus forty towels.",{c:'mcu:RUSK',f:{RUSK:'firm'},lk:LK});
-L('GWEN',"Thirty-nine. I kept one.",{c:'mcu:GWEN',f:{GWEN:'soft'},to:'RUSK',towG:1,g:.3,d:.4});
+L('GWEN',"Thirty-nine. I kept one.",{c:'ms:GWEN',a:{GWEN:'hold'},f:{GWEN:'soft'},to:'RUSK',towG:1,g:.3,d:.4});
 L('RUSK',"Down here, four kilos is nothing. Out there, it grows. He'll go around the moon, and on the way home, he will miss us.",{miss:1,c:[[1.3,4.4,5.4,.4,5.2,-5.8,40],[1.0,4.5,4.4,.3,5.2,-5.8,40]],lk:{RUSK:[0,5,-5]},g:.2});
 L('KIP',"Miss us by how much?",{c:'mcu:KIP',f:{KIP:'scared'},to:'RUSK'});
 L('RUSK',"By everything.",{c:'cu:RUSK',f:{RUSK:'worry'},to:'KIP',g:.5,d:.8});

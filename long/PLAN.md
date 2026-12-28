@@ -23,6 +23,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 - PELL, lantern fish, bowler hat, extremely polite; WICK, pufferfish, only wants to know if the queue is moving; DOLLY, Dolores 200 years ago, very quick (all from ep2).
 - ODO, walrus chef (his hat is his mood), TILDA, mole dishwasher who drives; on the road: DOT (hen, toll booth, six chicks), CLEM (dry camel, last gas), BRENDA (shy yeti), LEEK (small rabbit) (all from ep3).
 - COMMANDER RUSK (capybara astronaut, silver moustache, terrified, goes anyway), MARGOT (flamingo flight director, one leg until ep4, now both feet down), KIP (hamster, one light, no idea what it does), PATIENCE (ship's computer, a polite face on a panel) (all from ep4).
+- MAGS (magpie, plum beret, plans), TINY (rhino, knits, opens any lock), NOODLE (ferret, drives an ice cream van): thieves in matching striped sweaters who now break in to put 211 things BACK, one a week (209 left; the doorknob goes last). INSPECTOR BASIL DROOP (bloodhound, green hat) chases them, always one step behind. LULL (sheep, night guard) puts a sheet on anything that isn't moving (all from ep5).
 - BERT, frog, neighbour and gossip. Office animals: Pig, Rabbit, Duck, Bear, Fox, Sheep. The PLANT is vice president.
 
 ## Story rules
@@ -35,7 +36,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 1. This Capybara Can't Be Fired (made)
 2. The Door at the Bottom of the Pool (made, ep2)
 3. He Won a War by Falling Asleep
-4. This Capybara Accidentally Joined a Heist
+4. This Capybara Accidentally Joined a Heist (made, ep5, as "We Accidentally Stole a Capybara")
 5. The Hotel That Won't Let You Leave (the owner is lonely)
 6. He Was Declared a King. He Wanted a Sandwich.
 7. The Bomb Squad's Calmest Member

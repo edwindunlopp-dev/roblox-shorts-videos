@@ -8,10 +8,15 @@ V={'MOSS':('am_onyx+bm_lewis',.92,.9),'PIM':('am_puck+am_liam',1.14,1.1),'VELVET
    # ep3
    'ODO':('bm_lewis+am_fenrir',1.02,.9),'TILDA':('af_nova+af_sky',1.06,1.05),'DOT':('af_bella+bf_isabella',1.14,1.15),'CLEM':('am_michael+am_onyx',.84,.84),'BRENDA':('af_heart+bf_isabella',.94,.9),
    # ep4 (a name ending in R = heard over the radio)
-   'RUSK':('am_michael+am_fenrir',1.04,.93),'MARGOT':('bf_isabella+af_aoede',1.04,.97),'KIP':('am_puck',1.14,1.27),'PATIENCE':('af_kore+af_sarah',.98,1.03,'highpass=f=250,lowpass=f=7000,aecho=.8:.5:18:.25'),'SIM':('bm_george',.86,.8,'highpass=f=350,lowpass=f=3400,acrusher=bits=8:mix=.25')}
+   'RUSK':('am_michael+am_fenrir',1.04,.93),'MARGOT':('bf_isabella+af_aoede',1.04,.97),'KIP':('am_puck',1.14,1.27),'PATIENCE':('af_kore+af_sarah',.98,1.03,'highpass=f=250,lowpass=f=7000,aecho=.8:.5:18:.25'),'SIM':('bm_george',.86,.8,'highpass=f=350,lowpass=f=3400,acrusher=bits=8:mix=.25'),
+   # ep5 (V = the same person as voice-over; MAGSB/NOODLEB = huge in Tiny's memory, TINYS/MAGSS = small, NOODLEH = Noodle the hero; GWENP = Gwen on the phone)
+   'MAGS':('bf_alice+af_nova',1.03,.97),'TINY':('am_michael+bm_daniel',.96,.83),'NOODLE':('am_eric+am_puck',1.22,1.14),'DROOP':('bm_daniel+bm_lewis',.95,.88),'GUARD':('bm_fable+am_michael',.84,.98),'NEWS':('bf_isabella',1.06,1.0,'highpass=f=350,lowpass=f=3600,equalizer=f=1700:g=4:w=1400'),
+   'MAGSB':('bf_alice+af_nova',.95,.76,'bass=g=5,volume=1.1'),'NOODLEB':('am_eric+am_puck',1.0,.78,'bass=g=5'),'TINYS':('am_michael+bm_daniel',1.05,1.22),'MAGSS':('bf_alice+af_nova',1.1,1.25),'NOODLEH':('am_onyx+am_fenrir',.92,.82,'bass=g=4')}
+for _n in('MAGS','TINY','NOODLE'):V[_n+'V']=V[_n]
+V['GWENP']=V['GWEN'][:3]+('highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400',)
 RAD='highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400,volume=1.15'
 for _n in('MOSS','RUSK','KIP','PATIENCE'):V[_n+'R']=V[_n][:3]+(RAD,)
-GB={'VELVET','DOLORES','NARR','PELL','PELLB','PELLM','WICK','DOLLY'}
+GB={'VELVET','DOLORES','NARR','PELL','PELLB','PELLM','WICK','DOLLY','MAGS','MAGSV','MAGSB','MAGSS','DROOP','GUARD','NEWS'}
 items=json.loads(subprocess.run(['node','--input-type=module','-e',f"import I from './{ep}/story.js';console.log(JSON.stringify(I.map(i=>({{w:i.w,x:i.x,g:i.g,d:i.d}}))))"],capture_output=True,text=True,check=True).stdout)
 k=None;os.makedirs(ep+'/vc',exist_ok=True);t=0;out=[];voice=[];env=[];srt=[]
 def say(w,x):

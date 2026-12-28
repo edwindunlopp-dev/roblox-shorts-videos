@@ -1,0 +1,313 @@
+[
+{
+"id": "rule",
+"who": "NINA",
+"text": "In this town, nobody is allowed to make plans.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "We should get coffee!",
+"gap": 0.12,
+"shout": 1,
+"crowd": 1,
+"cg": 0.13
+},
+{
+"id": "orch",
+"who": "NINA",
+"text": "Our orchestra has never been in the same room.",
+"gap": 0.2
+},
+{
+"id": "orch2",
+"who": "NINA",
+"text": "It's mostly a guy with a triangle.",
+"gap": 0.25
+},
+{
+"id": "elev",
+"who": "NINA",
+"text": "The elevator guy said he'd come back sometime.",
+"gap": 0.6
+},
+{
+"id": "elev2",
+"who": "NINA",
+"text": "We slide them pizza.",
+"gap": 0.3
+},
+{
+"id": "cous",
+"who": "NINA",
+"text": "And my cousin's been engaged since 2012.",
+"gap": 0.4
+},
+{
+"id": "cous2",
+"who": "NINA",
+"text": "They keep missing each other.",
+"gap": 0.25
+},
+{
+"id": "nina",
+"who": "NINA",
+"text": "I'm Nina. I'm 34. I own the coffee shop.",
+"gap": 0.5
+},
+{
+"id": "nina2",
+"who": "NINA",
+"text": "You'd think that would help.",
+"gap": 0.4
+},
+{
+"id": "al",
+"who": "NINA",
+"text": "My morning guy is Al. Every Tuesday, eight o'clock.",
+"gap": 0.35
+},
+{
+"id": "al2",
+"who": "NINA",
+"text": "He orders two coffees. He only drinks one.",
+"gap": 0.2
+},
+{
+"id": "want",
+"who": "NINA",
+"text": "I just want to have coffee with somebody. On a day.",
+"gap": 0.35
+},
+{
+"id": "thu",
+"who": "NINA",
+"text": "So I asked my neighbor. How about Thursday?",
+"gap": 0.4
+},
+{
+"id": "thu2",
+"who": "NINA",
+"text": "She moved.",
+"gap": 0.7
+},
+{
+"id": "bush",
+"who": "NINA",
+"text": "So I hid in a bush for nine hours, to bump into somebody.",
+"gap": 0.6
+},
+{
+"id": "bush2",
+"who": "MAIG",
+"text": "We should get coffee!",
+"gap": 0.85
+},
+{
+"id": "party",
+"who": "NINA",
+"text": "So I threw a party. I couldn't tell them when.",
+"gap": 0.6
+},
+{
+"id": "party2",
+"who": "NINA",
+"text": "So it's still going.",
+"gap": 0.3
+},
+{
+"id": "night",
+"who": "NINA",
+"text": "That night, it was just me and my night guy, Sid.",
+"gap": 0.8
+},
+{
+"id": "two",
+"who": "SIDD",
+"text": "Two coffees.",
+"gap": 0.45
+},
+{
+"id": "who",
+"who": "NINA",
+"text": "Who's the other one for?",
+"gap": 0.6
+},
+{
+"id": "s1",
+"who": "SIDD",
+"text": "My friend. We picked a day once.",
+"gap": 0.6
+},
+{
+"id": "s2",
+"who": "SIDD",
+"text": "Tuesday. Eight o'clock. He didn't come.",
+"gap": 0.35
+},
+{
+"id": "s3",
+"who": "SIDD",
+"text": "So I made the sign. If nobody says when, nobody has to wait.",
+"gap": 0.6
+},
+{
+"id": "still",
+"who": "NINA",
+"text": "But you still come.",
+"gap": 0.6
+},
+{
+"id": "late",
+"who": "SIDD",
+"text": "Well. He could be late.",
+"gap": 0.6
+},
+{
+"id": "ask",
+"who": "NINA",
+"text": "Did you ever ask him why?",
+"gap": 0.7
+},
+{
+"id": "see",
+"who": "SIDD",
+"text": "I see him every day.",
+"gap": 0.4
+},
+{
+"id": "say",
+"who": "NINA",
+"text": "What do you say?",
+"gap": 0.35
+},
+{
+"id": "soft",
+"who": "SIDD",
+"text": "We should get coffee.",
+"gap": 0.7
+},
+{
+"id": "eight",
+"who": "NINA",
+"text": "Sid. Eight o'clock... at night?",
+"gap": 1.0
+},
+{
+"id": "when",
+"who": "SIDD",
+"text": "When else?",
+"gap": 0.45
+},
+{
+"id": "morn",
+"who": "NINA",
+"text": "I have a morning guy.",
+"gap": 1.7
+},
+{
+"id": "lock",
+"who": "NINA",
+"text": "So I locked the door. And we waited.",
+"gap": 0.8
+},
+{
+"id": "two2",
+"who": "ALLL",
+"text": "Two coffees.",
+"gap": 1.7
+},
+{
+"id": "l12",
+"who": "SIDD",
+"text": "You're twelve hours late.",
+"gap": 1.1
+},
+{
+"id": "e12",
+"who": "ALLL",
+"text": "You're twelve hours early.",
+"gap": 0.7
+},
+{
+"id": "both",
+"who": "NINA",
+"text": "They both came. Every Tuesday. For twenty years.",
+"gap": 1.1
+},
+{
+"id": "chg",
+"who": "NINA",
+"text": "So we changed the sign.",
+"gap": 1.2
+},
+{
+"id": "wed",
+"who": "NINA",
+"text": "My cousin got married. They both came.",
+"gap": 0.35
+},
+{
+"id": "lift",
+"who": "NINA",
+"text": "The elevator guy came back. They still meet up.",
+"gap": 0.35
+},
+{
+"id": "lift2",
+"who": "NINA",
+"text": "In the elevator.",
+"gap": 0.3
+},
+{
+"id": "orc3",
+"who": "NINA",
+"text": "The orchestra's finally in one room.",
+"gap": 0.35
+},
+{
+"id": "orc4",
+"who": "NINA",
+"text": "We miss the triangle.",
+"gap": 0.6
+},
+{
+"id": "tues",
+"who": "NINA",
+"text": "Then Al and Sid came in.",
+"gap": 0.5
+},
+{
+"id": "three",
+"who": "SIDD",
+"text": "Three coffees.",
+"gap": 0.4
+},
+{
+"id": "sit",
+"who": "ALLL",
+"text": "Sit down, kid.",
+"gap": 0.6
+},
+{
+"id": "now",
+"who": "NINA",
+"text": "Now I have plans every single night.",
+"gap": 1.1
+},
+{
+"id": "nb",
+"who": "NEIB",
+"text": "How about Thursday?",
+"gap": 0.5
+},
+{
+"id": "c5",
+"who": "NINA",
+"text": "We should get coffee!",
+"gap": 0.7,
+"shout": 1,
+"tail": 1.7
+}
+]

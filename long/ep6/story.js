@@ -64,7 +64,7 @@ H('JUNE',"Me? I was going to go to bed.",{c:'mcu:JUNE',f:{JUNE:'tired'},to:'BRAM
 scene('field',{MOSS:moss(),GUS:at(-3.4,1.0,-1.2,{mood:'worry'}),BRAM:at(2.6,1.3,1.2,{mood:'worry'}),QUEEN:at(-6,-.4,-1.2,{mood:'neutral'}),KING:at(5.2,.6,1.2,{mood:'angry'})},{tod:'dusk',army:'tip',ax:9.4,ax2:13});
 B(3.2,{spn:1,mu:'tip6',c:[[0,4.2,15,0,2.0,-1,40],[0,4.0,14,0,2.0,-1,40]],lin:1,m:{GUS:{x:-5.8,z:1.2,lin:1},BRAM:{x:5.2,z:1.4,lin:1},QUEEN:{x:-9,z:-.4,lin:1},KING:{x:8.4,z:.6,lin:1}},a:{GUS:'tiptoe',BRAM:'tiptoe',QUEEN:'tiptoe',KING:'tiptoe'}});
 B(1.5,{army:'none',mu:'stop',spn:0,sdrop:1,p:{GUS:at(-2.5,1.5,.9,{mood:'shock'}),BRAM:at(1.0,1.7,-.9,{mood:'shock'}),QUEEN:null,KING:null},c:[[-.7,2.3,7.4,-.7,1.6,1,36],[-.7,2.0,6.6,-.7,1.3,1,36]],a:{GUS:'reachdown',BRAM:'gasp'},lk:{GUS:[-.8,.6,2],BRAM:[-.8,.6,2]},fx:[['slideup',0]]});
-B(1.5,{army:'none',spn:0,sdrop:2,p:{BRAM:at(.1,1.9,-1.1,{mood:'scared'}),GUS:at(-2.2,1.6,1.0,{mood:'scared'})},c:[[-.8,1.6,6.2,-.7,1.0,1.6,34],[-.8,1.6,5.8,-.7,1.0,1.6,34]],a:{BRAM:'catchlow',GUS:'fret'},lk:{BRAM:[-1,.4,2.2],GUS:[-1,.4,2.2]},fx:[['tick',.5]]});
+B(1.5,{army:'none',spn:0,sdrop:2,p:{BRAM:at(.75,1.5,-1.0,{mood:'scared'}),GUS:at(-2.9,1.1,.9,{mood:'scared'})},c:[[-.8,1.9,8.2,-.8,1.35,1.6,34],[-.8,1.9,7.6,-.8,1.3,1.6,34]],a:{BRAM:'catchlow',GUS:'fret'},lk:{BRAM:[-1,.4,2.2],GUS:[-1,.4,2.2]},fx:[['tick',.5]]});
 H('GUS',"Thank you.",{army:'none',spn:0,sdrop:3,c:'two:GUS,BRAM',a:{BRAM:'offer'},f:{GUS:'suspicious',BRAM:'suspicious'},to:'BRAM',lk:{BRAM:'GUS'},g:.4});
 H('BRAM',"Don't mention it.",{army:'none',spn:0,sdrop:3,c:'mcu:BRAM',a:{BRAM:'offer'},f:{BRAM:'firm'},to:'GUS'});
 H('GUS',"I won't.",{army:'none',c:'cu:GUS',f:{GUS:'firm'},to:'BRAM',g:.1,d:.3});
@@ -276,11 +276,11 @@ L('QUEEN',"Bugler. Sound the charge.",{c:'mcu:QUEEN',f:{QUEEN:'sad'},to:'THISTLE
 B(2.4,{bug:4,c:[[-4.2,2.2,6.1,-4.85,1.6,2.1,32],[-4.3,2.1,5.2,-4.85,1.62,2.1,32]],f:{THISTLE:'sad'},lk:{THISTLE:[-4.3,1.1,4]},fx:[['windlow',0]]});
 B(1.7,{drm:1,c:'mcu:JUNE',f:{JUNE:'worry'},lk:{JUNE:'THISTLE'}});
 B(1.3,{bug:4,c:'cu:THISTLE',f:{THISTLE:'firm'},lk:{THISTLE:'JUNE'}});
-B(5.6,{bug:2,c:[[-5.4,1.6,6.2,-4.6,1.75,2,34],[-4.6,2.7,10.8,-3.4,2.5,1,38]],a:{THISTLE:'blow'},f:{THISTLE:'soft'},lk:{THISTLE:[-1.6,2.9,6],QUEEN:'THISTLE',GUS:'THISTLE'},fx:[['bugleend',.3]]});
+B(7.4,{bug:2,c:[[-5.4,1.6,6.2,-4.6,1.75,2,34],[-4.6,2.7,10.8,-3.4,2.5,1,38]],a:{THISTLE:'blow'},f:{THISTLE:'soft'},lk:{THISTLE:[-1.6,2.9,6],QUEEN:'THISTLE',GUS:'THISTLE'},fx:[['bugleend',.3]]});
 L('BRAM',"That's not the charge.",{c:'mcu:BRAM',f:{BRAM:'suspicious'},to:'THISTLE',g:.1});
 L('GUS',"That's Day's End.",{c:'mcu:GUS',f:{GUS:'shock'},to:'THISTLE'});
 L('BRAM',"It's six in the morning!",{c:'cu:BRAM',f:{BRAM:'shock'},to:'GUS',g:.05});
-B(3.2,{drm:2,c:[[6.4,2.0,6.0,6.4,1.4,2.5,34],[6.4,2.1,5.2,6.4,1.45,2.5,34]],a:{JUNE:'drumup'},f:{JUNE:'joy'},lk:{JUNE:[4.6,2,7]},fx:[['drumanswer',.35]]});
+B(3.2,{drm:2,c:[[6.2,2.1,6.9,6.4,1.65,2.5,34],[6.2,2.2,6.1,6.4,1.7,2.5,34]],a:{JUNE:'drumup'},f:{JUNE:'joy'},lk:{JUNE:[4.6,2,7]},fx:[['drumanswer',.35]]});
 L('GUS',"Day's End. Everybody stop. Everybody go home.",{mu:'hope6',c:'mcu:GUS',f:{GUS:'happy'},lk:{GUS:[-1,2.6,6]},g:.2});
 L('BRAM',"Well. An order is an order.",{c:'mcu:BRAM',f:{BRAM:'joy'},to:'GUS',d:.1});
 B(2.0,{army:'drop',spn:2,c:[[0,3.9,14.6,0,2.0,-1,42],[0,3.8,14,0,2.0,-1,42]],f:{GUS:'joy',BRAM:'joy',JUNE:'joy',THISTLE:'joy'},a:{GUS:'letgo',BRAM:'letgo'},fx:[['clatter6',.2],['potclang',.5],['clatter6',.7]]});
@@ -351,7 +351,7 @@ L('GUS',"That one, ma'am.",{c:'mcu:GUS',a:{GUS:'pointL'},to:'QUEEN',f:{GUS:'happ
 L('QUEEN',"Then who have I been pointing at for thirty years?",{c:'mcu:QUEEN',a:{QUEEN:'point'},f:{QUEEN:'shock'},lk:{QUEEN:[4,3,8]},g:.4,d:.2});
 B(2.2,{shp:1,c:[[0,2.6,7.4,0,2.0,0,34],[0,2.6,7.0,0,2.0,0,34]],p:{QUEEN:null,GUS:null,WOOL:at(0,.4,0,{mood:'worry',act0:'wave'})},fx:[['baa6',.6]]});
 scene('ridge',{THISTLE:at(-1.0,.7,.35,{mood:'soft'}),JUNE:at(1.0,.7,-.35,{mood:'soft'})},{sunset:1,drm:2,bug:3});
-B(5.8,{bug:2,mu:'duet6',c:[[-3,2.6,12.6,0,2.3,-1,38],[-.6,2.3,9.0,0,1.9,-.4,36]],a:{THISTLE:'blow',JUNE:'drumup'},f:{THISTLE:'soft',JUNE:'joy'},lk:{THISTLE:[0,3.4,8],JUNE:'THISTLE'}});
+B(7.6,{bug:2,mu:'duet6',c:[[-3,2.6,12.6,0,2.3,-1,38],[-.6,2.3,9.0,0,1.9,-.4,36]],a:{THISTLE:'blow',JUNE:'drumup'},f:{THISTLE:'soft',JUNE:'joy'},lk:{THISTLE:[0,3.4,8],JUNE:'THISTLE'}});
 L('THISTLE',"You were late on the third one.",{bug:4,c:'mcu:THISTLE',f:{THISTLE:'smug'},to:'JUNE',g:.5});
 L('JUNE',"No, I wasn't.",{bug:4,c:'cu:JUNE',f:{JUNE:'smug'},to:'THISTLE',g:.2});
 L('THISTLE',"No. You weren't.",{bug:4,c:'cu:THISTLE',f:{THISTLE:'soft'},to:'JUNE',g:.4,d:.8});

@@ -38,7 +38,7 @@ def say(w,x):
     if not os.path.exists(f):
         k=k or Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin')
         st=sum(k.get_voice_style(q) for q in v.split('+'))/len(v.split('+'))
-        a,sr=k.create(x,voice=st,speed=sp/p,lang='en-gb' if w in GB else 'en-us')
+        a,sr=k.create(x,voice=st,speed=sp/p,lang='en-gb' if w in GB and x!='HORNS!' else 'en-us')
         nz=np.where(abs(a)>.012)[0];a=a[max(0,nz[0]-400):nz[-1]+1400];a[-600:]*=np.linspace(1,0,600);a=a*(.11/np.sqrt((a[abs(a)>.02]**2).mean()));sf.write('/tmp/a.wav',np.clip(a,-1,1),sr)
         subprocess.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/a.wav','-af',f'asetrate={int(sr*p)},aresample={SR},highpass=f=70,treble=g=1.5:f=5000{xf}',f],check=True)
         if w[-1]=='W' and w[:-1] in V:sf.write(f,whisper(sf.read(f)[0],.5 if w=='KINGW' else .42),SR)

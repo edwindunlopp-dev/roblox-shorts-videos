@@ -1,0 +1,337 @@
+[
+{
+"id": "rule",
+"who": "JOEL",
+"text": "In this town, nobody is allowed to split the check.",
+"gap": 0.05,
+"sp": 1.2
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "I got it!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "p1",
+"who": "JOEL",
+"text": "Two guys have been fighting over the same lunch since 1997.",
+"gap": 0.2,
+"sp": 1.2
+},
+{
+"id": "p1b",
+"who": "JOEL",
+"text": "It's a grilled cheese. It's not even theirs.",
+"gap": 0.25,
+"sp": 1.2
+},
+{
+"id": "p2",
+"who": "JOEL",
+"text": "Somebody tried to rob the bank.",
+"gap": 0.35,
+"sp": 1.2
+},
+{
+"id": "p2b",
+"who": "JOEL",
+"text": "We insisted.",
+"gap": 0.45,
+"sp": 1.2
+},
+{
+"id": "p3",
+"who": "JOEL",
+"text": "And my grandma keeps hiding money in my coat.",
+"gap": 0.6,
+"sp": 1.2
+},
+{
+"id": "p3b",
+"who": "JOEL",
+"text": "It weighs ninety pounds.",
+"gap": 0.25,
+"sp": 1.2
+},
+{
+"id": "n1",
+"who": "JOEL",
+"text": "I'm Joel. I'm 34. And I've never bought my dad lunch.",
+"gap": 0.5,
+"sp": 1.2
+},
+{
+"id": "n1b",
+"who": "JOEL",
+"text": "Not once. He's very fast.",
+"gap": 0.3,
+"sp": 1.2
+},
+{
+"id": "c2",
+"who": "RUSS",
+"text": "I got it!",
+"gap": 0.25,
+"sp": 1.02,
+"shout": 1
+},
+{
+"id": "a1",
+"who": "JOEL",
+"text": "So I paid the waitress in secret.",
+"gap": 0.5,
+"sp": 1.2
+},
+{
+"id": "a1b",
+"who": "JOEL",
+"text": "The waitress was Dad.",
+"gap": 0.45,
+"sp": 1.2
+},
+{
+"id": "a2",
+"who": "JOEL",
+"text": "So I took him to a restaurant three hundred miles away.",
+"gap": 0.7,
+"sp": 1.2
+},
+{
+"id": "a2b",
+"who": "JOEL",
+"text": "He'd bought it.",
+"gap": 0.6,
+"sp": 1.2
+},
+{
+"id": "a3",
+"who": "JOEL",
+"text": "So I swallowed the check.",
+"gap": 0.75,
+"sp": 1.2
+},
+{
+"id": "a3b",
+"who": "JOEL",
+"text": "He paid for the ambulance.",
+"gap": 0.7,
+"sp": 1.2
+},
+{
+"id": "c3",
+"who": "TOWN",
+"text": "I got it!",
+"gap": 0.25,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "b1",
+"who": "JOEL",
+"text": "That night it was just me, and Dad, and a check for nine dollars.",
+"gap": 0.9,
+"sp": 1.2
+},
+{
+"id": "b1q",
+"who": "JOEL",
+"text": "Dad. Why can't I pay? One time.",
+"gap": 0.5,
+"sp": 1.2
+},
+{
+"id": "d1",
+"who": "RUSS",
+"text": "You did. One time.",
+"gap": 0.6,
+"sp": 1.02
+},
+{
+"id": "d2",
+"who": "RUSS",
+"text": "You were five. I'd just lost my job.",
+"gap": 0.55,
+"sp": 1.02
+},
+{
+"id": "d3",
+"who": "RUSS",
+"text": "And the check came, and I was three dollars short.",
+"gap": 0.35,
+"sp": 1.02
+},
+{
+"id": "d4",
+"who": "RUSS",
+"text": "I just sat there, looking at it.",
+"gap": 0.45,
+"sp": 1.02
+},
+{
+"id": "d5",
+"who": "RUSS",
+"text": "And you stood up on your chair.",
+"gap": 0.55,
+"sp": 1.02
+},
+{
+"id": "kid",
+"who": "KIDJ",
+"text": "I got it!",
+"gap": 0.35,
+"shout": 1
+},
+{
+"id": "b2",
+"who": "JOEL",
+"text": "That's a million dollars.",
+"gap": 1.5,
+"sp": 1.2
+},
+{
+"id": "d6",
+"who": "RUSS",
+"text": "You drew it yourself.",
+"gap": 0.35,
+"sp": 1.02
+},
+{
+"id": "d7",
+"who": "RUSS",
+"text": "Then the whole diner stood up.",
+"gap": 0.7,
+"sp": 1.02
+},
+{
+"id": "c4",
+"who": "TOWN",
+"text": "I got it!",
+"gap": 0.25,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "b3",
+"who": "JOEL",
+"text": "The two guys. Whose lunch is that?",
+"gap": 0.8,
+"sp": 1.2
+},
+{
+"id": "d8",
+"who": "RUSS",
+"text": "Ours.",
+"gap": 0.8,
+"sp": 1.02
+},
+{
+"id": "b4",
+"who": "JOEL",
+"text": "So why won't you let me buy you a sandwich?",
+"gap": 1.3,
+"sp": 1.2
+},
+{
+"id": "d9",
+"who": "RUSS",
+"text": "Kid. You gave me a million dollars.",
+"gap": 0.6,
+"sp": 1.02
+},
+{
+"id": "d10",
+"who": "RUSS",
+"text": "I'm still giving you change.",
+"gap": 0.55,
+"sp": 1.02
+},
+{
+"id": "s1",
+"who": "JOEL",
+"text": "The next day, the check came. And nobody moved.",
+"gap": 1.3,
+"sp": 1.2
+},
+{
+"id": "s2",
+"who": "JOEL",
+"text": "Dad reached for his wallet. And he left it there.",
+"gap": 0.4,
+"sp": 1.2
+},
+{
+"id": "s3",
+"who": "JOEL",
+"text": "I got it.",
+"gap": 0.7,
+"sp": 1.2
+},
+{
+"id": "q1",
+"who": "JOEL",
+"text": "The two guys pulled so hard, it ripped.",
+"gap": 2.0,
+"sp": 1.2
+},
+{
+"id": "q1b",
+"who": "JOEL",
+"text": "They'd split it.",
+"gap": 0.55,
+"sp": 1.2
+},
+{
+"id": "q2",
+"who": "JOEL",
+"text": "The bank got its money back. With a tip.",
+"gap": 0.45,
+"sp": 1.2
+},
+{
+"id": "q3",
+"who": "JOEL",
+"text": "And I finally emptied my coat.",
+"gap": 0.4,
+"sp": 1.2
+},
+{
+"id": "q3b",
+"who": "JOEL",
+"text": "Grandma was in it.",
+"gap": 0.75,
+"sp": 1.2
+},
+{
+"id": "z1",
+"who": "JOEL",
+"text": "Then they brought me the check.",
+"gap": 0.7,
+"sp": 1.2
+},
+{
+"id": "z2",
+"who": "JOEL",
+"text": "For everybody. Since 1997.",
+"gap": 0.5,
+"sp": 1.2
+},
+{
+"id": "z3",
+"who": "JOEL",
+"text": "Could we split it?",
+"gap": 1.0,
+"sp": 1.2
+},
+{
+"id": "c5",
+"who": "TOWN",
+"text": "You got it!",
+"gap": 0.35,
+"tail": 1.7,
+"crowd": 1,
+"shout": 1
+}
+]

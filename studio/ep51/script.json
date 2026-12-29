@@ -1,0 +1,319 @@
+[
+{
+"id": "rule",
+"who": "LEOO",
+"text": "In this town, nobody is allowed to say, I love you.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "Drive safe!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "p1",
+"who": "LEOO",
+"text": "This is a wedding.",
+"gap": 0.2
+},
+{
+"id": "p1b",
+"who": "OFFI",
+"text": "You may now shake hands.",
+"gap": 0.25
+},
+{
+"id": "p2",
+"who": "LEOO",
+"text": "My cousin told his girlfriend, you're my emergency contact.",
+"gap": 0.4
+},
+{
+"id": "p2b",
+"who": "LEOO",
+"text": "She fainted.",
+"gap": 0.3
+},
+{
+"id": "p3",
+"who": "LEOO",
+"text": "For Valentine's Day, my neighbor got his wife snow tires.",
+"gap": 0.35
+},
+{
+"id": "p3b",
+"who": "LEOO",
+"text": "She had them framed.",
+"gap": 0.2
+},
+{
+"id": "n1",
+"who": "LEOO",
+"text": "I'm Leo. I'm 34. I write the greeting cards.",
+"gap": 0.35
+},
+{
+"id": "n1b",
+"who": "LEOO",
+"text": "It's tricky.",
+"gap": 0.3
+},
+{
+"id": "n2",
+"who": "LEOO",
+"text": "Everybody here just tells me, drive safe.",
+"gap": 1.0
+},
+{
+"id": "n3",
+"who": "LEOO",
+"text": "I don't have a car.",
+"gap": 0.35
+},
+{
+"id": "w",
+"who": "LEOO",
+"text": "I'd like to hear the real one. Just once.",
+"gap": 0.5
+},
+{
+"id": "a1",
+"who": "LEOO",
+"text": "So I put it on a card. I love you.",
+"gap": 0.3
+},
+{
+"id": "a1b",
+"who": "LEOO",
+"text": "Somebody added a G.",
+"gap": 0.3
+},
+{
+"id": "a1c",
+"who": "LEOO",
+"text": "I got nine hundred gloves.",
+"gap": 0.4
+},
+{
+"id": "a2",
+"who": "LEOO",
+"text": "So I went to a tennis match. They have to say it.",
+"gap": 0.45
+},
+{
+"id": "r1",
+"who": "REFF",
+"text": "Fifteen,",
+"gap": 0.45
+},
+{
+"id": "r2",
+"who": "REFF",
+"text": "drive safe!",
+"gap": 0.35
+},
+{
+"id": "a3",
+"who": "LEOO",
+"text": "So I got shot out of a cannon. People get emotional.",
+"gap": 0.45
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "Drive safe!",
+"gap": 0.3,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "a3b",
+"who": "LEOO",
+"text": "Again. No car.",
+"gap": 0.75,
+"sp": 1.05
+},
+{
+"id": "b1",
+"who": "LEOO",
+"text": "I landed at the gas station.",
+"gap": 0.8
+},
+{
+"id": "l1",
+"who": "LORN",
+"text": "Pump four?",
+"gap": 0.5
+},
+{
+"id": "b2",
+"who": "LEOO",
+"text": "I don't have a car.",
+"gap": 0.3
+},
+{
+"id": "l2",
+"who": "LORN",
+"text": "I know, honey.",
+"gap": 0.3
+},
+{
+"id": "b3",
+"who": "LEOO",
+"text": "Lorna. Why can't anybody say it?",
+"gap": 0.6
+},
+{
+"id": "l3",
+"who": "LORN",
+"text": "My Ray used to say it all day long.",
+"gap": 0.6
+},
+{
+"id": "l4",
+"who": "LORN",
+"text": "To me. To the dog. To the bank.",
+"gap": 0.25
+},
+{
+"id": "l5",
+"who": "LORN",
+"text": "After a while, I couldn't hear it anymore.",
+"gap": 0.4
+},
+{
+"id": "l6",
+"who": "LORN",
+"text": "It was like the refrigerator.",
+"gap": 0.3
+},
+{
+"id": "l7",
+"who": "LORN",
+"text": "So I told him, find another way.",
+"gap": 0.45
+},
+{
+"id": "b4",
+"who": "LEOO",
+"text": "What did he do?",
+"gap": 0.4
+},
+{
+"id": "l8",
+"who": "LORN",
+"text": "He checks my tires. Every morning. Forty years.",
+"gap": 0.5
+},
+{
+"id": "b5",
+"who": "LEOO",
+"text": "Must be nice. Nobody ever said it to me.",
+"gap": 0.7
+},
+{
+"id": "l9",
+"who": "LORN",
+"text": "What do they say to you?",
+"gap": 0.6
+},
+{
+"id": "b6",
+"who": "LEOO",
+"text": "Drive safe.",
+"gap": 0.4
+},
+{
+"id": "l10",
+"who": "LORN",
+"text": "Leo. You don't have a car.",
+"gap": 0.9
+},
+{
+"id": "m1",
+"who": "NEIB",
+"text": "Drive safe.",
+"gap": 1.3,
+"sp": 0.92
+},
+{
+"id": "m2",
+"who": "FITC",
+"text": "Drive safe.",
+"gap": 1.1,
+"sp": 0.92
+},
+{
+"id": "m3",
+"who": "KID",
+"text": "Drive safe.",
+"gap": 1.1,
+"sp": 0.92
+},
+{
+"id": "ry",
+"who": "RAYY",
+"text": "Tires look good, Lorna.",
+"gap": 1.9
+},
+{
+"id": "l11",
+"who": "LORN",
+"text": "I love you, too, Ray.",
+"gap": 1.0
+},
+{
+"id": "s1",
+"who": "LEOO",
+"text": "In the morning, she fixed the sign.",
+"gap": 0.9
+},
+{
+"id": "q1",
+"who": "OFFI",
+"text": "You may now... Oh. Okay.",
+"gap": 0.5
+},
+{
+"id": "q2",
+"who": "LEOO",
+"text": "My cousin finally said it. She fainted again.",
+"gap": 0.35
+},
+{
+"id": "q2b",
+"who": "LEOO",
+"text": "They had to call her emergency contact.",
+"gap": 0.25
+},
+{
+"id": "q3",
+"who": "LEOO",
+"text": "My neighbor told his wife. She said, I know. I have the tires.",
+"gap": 0.45
+},
+{
+"id": "z1",
+"who": "LEOO",
+"text": "And I bought a car.",
+"gap": 0.4
+},
+{
+"id": "c3",
+"who": "TOWN",
+"text": "Drive safe!",
+"gap": 0.3,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "z2",
+"who": "LEOO",
+"text": "I love you, too!",
+"gap": 0.35,
+"tail": 2.6
+}
+]

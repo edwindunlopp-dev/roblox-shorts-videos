@@ -25,6 +25,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 - COMMANDER RUSK (capybara astronaut, silver moustache, terrified, goes anyway), MARGOT (flamingo flight director, one leg until ep4, now both feet down), KIP (hamster, one light, no idea what it does), PATIENCE (ship's computer, a polite face on a panel) (all from ep4).
 - MAGS (magpie, plum beret, plans), TINY (rhino, knits, opens any lock), NOODLE (ferret, drives an ice cream van): thieves in matching striped sweaters who now break in to put 211 things BACK, one a week (209 left; the doorknob goes last). INSPECTOR BASIL DROOP (bloodhound, green hat) chases them, always one step behind. LULL (sheep, night guard) puts a sheet on anything that isn't moving (all from ep5).
 - THISTLE (hedgehog, bugler of the Highs) and JUNE (otter, drummer of the Lows, never late on the third one), a couple by the end; QUEEN HORTENSE (highland cow, had never seen anything because of her hair; now it is pinned with a hedgehog quill), KING BALDRIC (tiny shrew who shouts; has whispered once), sergeants GUS (goat) and BRAM (badger), who now run a soup and bread stall. Highs wear blue and saucepans, Lows wear red and colanders. Somebody is always asleep on the stone, just in case (all from ep6).
+- HAZEL (barn owl, detective, reads every face, was never surprised until ep7 and does not know that she solved it herself; only Moss and her notebook know), RORY (red squirrel, sells papers, her assistant, theory: pirates, writes his R backwards), MAYOR BIRCH (moose, keeps flags on his antlers), MABEL (beaver, baker), OLIVE (koala, tea shop, always asleep, always makes one over), HOB (bear, hardware), MISS TWILL (rabbit, piano). Their town has a bus to Little Dunnock, a jail full of jam and 47 people; they are already planning next year (it has a trunk) (all from ep7).
 - BERT, frog, neighbour and gossip. Office animals: Pig, Rabbit, Duck, Bear, Fox, Sheep. The PLANT is vice president.
 
 ## Story rules
@@ -47,7 +48,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 11. The Judge Who Couldn't Decide
 12. He Got Haunted. He Offered It Tea.
 13. The Restaurant With One Terrible Review
-14. The Town That Lost Tuesday
+14. The Town That Lost Tuesday (made, ep7, as "Everyone Forgot Tuesday Except This Capybara")
 15. The Cat Who Tried to Be Nice for One Day (Velvet)
 16. This Capybara Is on Trial for Sitting
 17. The Loudest Library in the World
@@ -71,7 +72,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 34. The Last Phone Box on the Mountain (somebody rings it every night)
 
 ## Endings and twists already used (do not repeat the shape)
-ep1 the boss was cold; ep2 the monster was waiting politely; ep3 the critic did not know there were five stars; ep4 the hero was hiding; ep5 everyone secretly spoiled the last job; ep6 the clue was said out loud all night and misheard. "Someone was secretly lonely or scared" is used up for a while: try a contest, a farce, a real puzzle or a plain adventure.
+ep1 the boss was cold; ep2 the monster was waiting politely; ep3 the critic did not know there were five stars; ep4 the hero was hiding; ep5 everyone secretly spoiled the last job; ep6 the clue was said out loud all night and misheard; ep7 the victims did it to themselves, out of kindness, and the detective gives her own solution away. "Someone was secretly lonely or scared" is used up for a while: try a contest, a farce, a real puzzle or a plain adventure.
 
 ## Schedule (owner's decision, 2026-12-26): two episodes a day, 11:00 AM and 7:00 PM Mountain
 `python3 slot.py` gives the next open slot. Quality still decides: a weak episode is not uploaded and its slot stays empty.

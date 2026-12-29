@@ -1,0 +1,359 @@
+[
+{
+"id": "rule",
+"who": "IVY",
+"gap": 0.05,
+"text": "In this town, nobody is allowed to say, I don't know.",
+"sp": 1.12
+},
+{
+"id": "c1",
+"who": "TOWN",
+"gap": 0.12,
+"text": "I knew that!",
+"crowd": 1,
+"shout": 1,
+"cg": 0.17
+},
+{
+"id": "me",
+"who": "IVY",
+"gap": 0.15,
+"text": "I took my car to the mechanic.",
+"sp": 1.12
+},
+{
+"id": "me2",
+"who": "IVY",
+"gap": 0.2,
+"text": "It's a piano now.",
+"sp": 1.12
+},
+{
+"id": "ba",
+"who": "IVY",
+"gap": 0.2,
+"text": "My neighbor told a guy where the bathroom is.",
+"sp": 1.12
+},
+{
+"id": "ba2",
+"who": "IVY",
+"gap": 0.2,
+"text": "That was in April.",
+"sp": 1.12
+},
+{
+"id": "sc",
+"who": "IVY",
+"gap": 0.2,
+"text": "And our school teaches the alphabet, up to Q.",
+"sp": 1.12
+},
+{
+"id": "sc2",
+"who": "IVY",
+"gap": 0.25,
+"text": "After that, they hum.",
+"sp": 1.12
+},
+{
+"id": "iv",
+"who": "IVY",
+"gap": 1.5,
+"text": "I'm Ivy. I'm 34. I'm the town doctor.",
+"sp": 1.12
+},
+{
+"id": "iv2",
+"who": "IVY",
+"gap": 0.2,
+"text": "I came here to fix the printer.",
+"sp": 1.12
+},
+{
+"id": "iv3",
+"who": "IVY",
+"gap": 0.2,
+"text": "Somebody asked, is that the doctor? Everybody said yes.",
+"sp": 1.12
+},
+{
+"id": "iv4",
+"who": "IVY",
+"gap": 0.2,
+"text": "That was six years ago.",
+"sp": 1.12
+},
+{
+"id": "iv5",
+"who": "IVY",
+"gap": 0.2,
+"text": "Mostly, I just sit with people until they feel better.",
+"sp": 1.12
+},
+{
+"id": "iv6",
+"who": "IVY",
+"gap": 0.2,
+"text": "Curtis, the nurse, always brings me a chair.",
+"sp": 1.12
+},
+{
+"id": "be",
+"who": "IVY",
+"gap": 0.2,
+"text": "And something here beeps.",
+"sp": 1.12
+},
+{
+"id": "be2",
+"who": "IVY",
+"gap": 0.6,
+"text": "We just nod.",
+"sp": 1.12
+},
+{
+"id": "wa",
+"who": "IVY",
+"gap": 0.4,
+"text": "I'd just like to tell the truth.",
+"sp": 1.12
+},
+{
+"id": "a1",
+"who": "IVY",
+"gap": 0.2,
+"text": "So I put a sign on my door. Not a doctor.",
+"sp": 1.12
+},
+{
+"id": "a1b",
+"who": "IVY",
+"gap": 0.3,
+"text": "They thought it was my name.",
+"sp": 1.12
+},
+{
+"id": "a2",
+"who": "IVY",
+"gap": 0.45,
+"text": "So I failed the doctor test, on purpose.",
+"sp": 1.12
+},
+{
+"id": "a2b",
+"who": "IVY",
+"gap": 0.3,
+"text": "I got a hundred.",
+"sp": 1.12
+},
+{
+"id": "c2",
+"who": "TOWN",
+"gap": 0.12,
+"text": "I knew that!",
+"crowd": 1,
+"shout": 1,
+"cg": 0.17
+},
+{
+"id": "a3",
+"who": "IVY",
+"gap": 0.25,
+"text": "So I told everybody, I fix printers.",
+"sp": 1.12
+},
+{
+"id": "a3b",
+"who": "IVY",
+"gap": 0.2,
+"text": "They brought one in. By ambulance.",
+"sp": 1.12
+},
+{
+"id": "a3c",
+"who": "IVY",
+"gap": 0.3,
+"text": "The family's in the waiting room.",
+"sp": 1.12
+},
+{
+"id": "n1",
+"who": "IVY",
+"gap": 0.7,
+"text": "That night, it was just me and Amos, the old doctor.",
+"sp": 1.12
+},
+{
+"id": "n2",
+"who": "IVY",
+"gap": 0.3,
+"text": "I said, Amos. I'm not a doctor.",
+"sp": 1.12
+},
+{
+"id": "m1",
+"who": "AMOS",
+"gap": 0.8,
+"text": "I knew that."
+},
+{
+"id": "m2",
+"who": "AMOS",
+"gap": 0.4,
+"text": "I called you about the printer."
+},
+{
+"id": "n3",
+"who": "IVY",
+"gap": 0.5,
+"text": "Then why can't anybody say, I don't know?",
+"sp": 1.12
+},
+{
+"id": "m3",
+"who": "AMOS",
+"gap": 0.6,
+"text": "I said it once. To a little boy."
+},
+{
+"id": "m4",
+"who": "AMOS",
+"gap": 0.3,
+"text": "His dad was sick. He asked me, is he going to wake up?"
+},
+{
+"id": "m5",
+"who": "AMOS",
+"gap": 0.45,
+"text": "And I said, I don't know."
+},
+{
+"id": "m6",
+"who": "AMOS",
+"gap": 0.6,
+"text": "I saw his face. So I made it a rule."
+},
+{
+"id": "k1",
+"who": "CURT",
+"gap": 0.9,
+"text": "That's not how I remember it."
+},
+{
+"id": "k2",
+"who": "CURT",
+"gap": 0.6,
+"text": "Everybody else said, he'll be fine. And then they left."
+},
+{
+"id": "k3",
+"who": "CURT",
+"gap": 0.5,
+"text": "You said, I don't know."
+},
+{
+"id": "k4",
+"who": "CURT",
+"gap": 0.7,
+"text": "And you sat down."
+},
+{
+"id": "k5",
+"who": "CURT",
+"gap": 0.9,
+"text": "For nine days."
+},
+{
+"id": "n5",
+"who": "IVY",
+"gap": 1.5,
+"text": "Did he wake up?",
+"sp": 1.12
+},
+{
+"id": "k6",
+"who": "CURT",
+"gap": 0.35,
+"text": "Yeah. He's in the car. He's my ride."
+},
+{
+"id": "n6",
+"who": "IVY",
+"gap": 1.0,
+"text": "Amos. What is that beep?",
+"sp": 1.12
+},
+{
+"id": "m7",
+"who": "AMOS",
+"gap": 0.8,
+"text": "I don't know."
+},
+{
+"id": "s1",
+"who": "IVY",
+"gap": 1.0,
+"text": "In the morning, everybody said it.",
+"sp": 1.12
+},
+{
+"id": "q1",
+"who": "IVY",
+"gap": 0.25,
+"text": "My mechanic is a piano teacher.",
+"sp": 1.12
+},
+{
+"id": "q2",
+"who": "IVY",
+"gap": 0.25,
+"text": "That guy found a bathroom. It's in Peru.",
+"sp": 1.12
+},
+{
+"id": "q3",
+"who": "IVY",
+"gap": 0.25,
+"text": "Turns out, there are nine more letters.",
+"sp": 1.12
+},
+{
+"id": "q4",
+"who": "IVY",
+"gap": 0.3,
+"text": "And I finally fixed the printer.",
+"sp": 1.12
+},
+{
+"id": "q5",
+"who": "IVY",
+"gap": 0.3,
+"text": "It was unplugged.",
+"sp": 1.12
+},
+{
+"id": "z1",
+"who": "IVY",
+"gap": 0.45,
+"text": "Nobody knew what the beep was. So we all sat down.",
+"sp": 1.12
+},
+{
+"id": "z2",
+"who": "KIDI",
+"gap": 1.2,
+"text": "It's the smoke alarm. It needs a battery."
+},
+{
+"id": "c3",
+"who": "TOWN",
+"gap": 0.7,
+"text": "I knew that!",
+"crowd": 1,
+"shout": 1,
+"tail": 2.4,
+"cg": 0.17
+}
+]

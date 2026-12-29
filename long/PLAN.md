@@ -24,6 +24,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 - ODO, walrus chef (his hat is his mood), TILDA, mole dishwasher who drives; on the road: DOT (hen, toll booth, six chicks), CLEM (dry camel, last gas), BRENDA (shy yeti), LEEK (small rabbit) (all from ep3).
 - COMMANDER RUSK (capybara astronaut, silver moustache, terrified, goes anyway), MARGOT (flamingo flight director, one leg until ep4, now both feet down), KIP (hamster, one light, no idea what it does), PATIENCE (ship's computer, a polite face on a panel) (all from ep4).
 - MAGS (magpie, plum beret, plans), TINY (rhino, knits, opens any lock), NOODLE (ferret, drives an ice cream van): thieves in matching striped sweaters who now break in to put 211 things BACK, one a week (209 left; the doorknob goes last). INSPECTOR BASIL DROOP (bloodhound, green hat) chases them, always one step behind. LULL (sheep, night guard) puts a sheet on anything that isn't moving (all from ep5).
+- THISTLE (hedgehog, bugler of the Highs) and JUNE (otter, drummer of the Lows, never late on the third one), a couple by the end; QUEEN HORTENSE (highland cow, had never seen anything because of her hair; now it is pinned with a hedgehog quill), KING BALDRIC (tiny shrew who shouts; has whispered once), sergeants GUS (goat) and BRAM (badger), who now run a soup and bread stall. Highs wear blue and saucepans, Lows wear red and colanders. Somebody is always asleep on the stone, just in case (all from ep6).
 - BERT, frog, neighbour and gossip. Office animals: Pig, Rabbit, Duck, Bear, Fox, Sheep. The PLANT is vice president.
 
 ## Story rules
@@ -64,6 +65,13 @@ One line: a capybara who is never worried walks into other people's emergencies,
 29. The Snowstorm That Moved In
 30. The Day Moss Was Worried (season finale: the towel falls again)
 31. He Drove 900 Miles to Fight a One-Star Review (made, ep3)
+
+32. The Lift Has Been Stuck Since Breakfast (one room, real time, seven strangers and Moss)
+33. Everyone in This Town Got the Wrong Letter (one postman, one bad day, told house by house)
+34. The Last Phone Box on the Mountain (somebody rings it every night)
+
+## Endings and twists already used (do not repeat the shape)
+ep1 the boss was cold; ep2 the monster was waiting politely; ep3 the critic did not know there were five stars; ep4 the hero was hiding; ep5 everyone secretly spoiled the last job; ep6 the clue was said out loud all night and misheard. "Someone was secretly lonely or scared" is used up for a while: try a contest, a farce, a real puzzle or a plain adventure.
 
 ## Schedule (owner's decision, 2026-12-26): two episodes a day, 11:00 AM and 7:00 PM Mountain
 `python3 slot.py` gives the next open slot. Quality still decides: a weak episode is not uploaded and its slot stays empty.

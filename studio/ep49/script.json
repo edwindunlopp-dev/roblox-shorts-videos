@@ -1,0 +1,319 @@
+[
+{
+"id": "rule",
+"who": "HOLL",
+"text": "In this town, nobody is allowed to give anything back.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "Keep it!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1,
+"cg": 0.17
+},
+{
+"id": "li",
+"who": "HOLL",
+"text": "The library was empty by lunch.",
+"gap": 0.15
+},
+{
+"id": "ro",
+"who": "HOLL",
+"text": "My neighbor lent somebody his ladder. He was on the roof.",
+"gap": 0.2
+},
+{
+"id": "te",
+"who": "HOLL",
+"text": "And our tennis matches take four seconds.",
+"gap": 0.25
+},
+{
+"id": "c2",
+"who": "TENN",
+"text": "Keep it!",
+"gap": 0.75,
+"shout": 1
+},
+{
+"id": "ho",
+"who": "HOLL",
+"text": "I'm Holly. I'm 34. And this is Vera's key.",
+"gap": 0.3
+},
+{
+"id": "ho2",
+"who": "HOLL",
+"text": "Eight years ago, she asked me to feed her cat for the weekend.",
+"gap": 0.2
+},
+{
+"id": "ho3",
+"who": "HOLL",
+"text": "I still feed him. Every day at five.",
+"gap": 0.2
+},
+{
+"id": "ho4",
+"who": "HOLL",
+"text": "Vera always makes too much soup.",
+"gap": 0.15
+},
+{
+"id": "ho5",
+"who": "HOLL",
+"text": "The cat's name is Toaster. I've never seen him.",
+"gap": 0.25
+},
+{
+"id": "ho6",
+"who": "VERA",
+"text": "He's shy.",
+"gap": 0.2
+},
+{
+"id": "wa",
+"who": "HOLL",
+"text": "I'd just like to give the key back.",
+"gap": 0.3
+},
+{
+"id": "a1",
+"who": "HOLL",
+"text": "So I left it under her doormat.",
+"gap": 0.2
+},
+{
+"id": "a1b",
+"who": "HOLL",
+"text": "Now I have a doormat.",
+"gap": 0.35
+},
+{
+"id": "a2",
+"who": "HOLL",
+"text": "I left it in her mailbox.",
+"gap": 0.2
+},
+{
+"id": "a2b",
+"who": "HOLL",
+"text": "Now I have a mailbox.",
+"gap": 0.35
+},
+{
+"id": "c3",
+"who": "TOWN",
+"text": "Keep it!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1,
+"cg": 0.17
+},
+{
+"id": "a3",
+"who": "HOLL",
+"text": "So I threw it in the lake.",
+"gap": 0.2
+},
+{
+"id": "a3b",
+"who": "HOLL",
+"text": "A pelican brought it back.",
+"gap": 0.7
+},
+{
+"id": "a3c",
+"who": "HOLL",
+"text": "He got six months.",
+"gap": 0.35
+},
+{
+"id": "n1",
+"who": "HOLL",
+"text": "That night, I let myself in.",
+"gap": 0.6
+},
+{
+"id": "n2",
+"who": "HOLL",
+"text": "I said, Vera, I can't find the cat.",
+"gap": 0.25
+},
+{
+"id": "v1",
+"who": "VERA",
+"text": "There's no cat, honey.",
+"gap": 0.8
+},
+{
+"id": "n3",
+"who": "HOLL",
+"text": "His name is Toaster.",
+"gap": 0.9
+},
+{
+"id": "v2",
+"who": "VERA",
+"text": "I panicked. I was looking at the toaster.",
+"gap": 0.45
+},
+{
+"id": "v3",
+"who": "VERA",
+"text": "You'd just moved in. You ate dinner on your steps. Alone.",
+"gap": 0.8
+},
+{
+"id": "v3b",
+"who": "VERA",
+"text": "Even in the rain.",
+"gap": 0.3
+},
+{
+"id": "v4",
+"who": "VERA",
+"text": "I asked you over. You said you didn't want to bother anybody.",
+"gap": 0.35
+},
+{
+"id": "v5",
+"who": "VERA",
+"text": "So I told you I had a cat.",
+"gap": 0.45
+},
+{
+"id": "v6",
+"who": "VERA",
+"text": "Then on Monday, you tried to give back the key.",
+"gap": 0.7
+},
+{
+"id": "v7",
+"who": "VERA",
+"text": "So I told you there was a rule.",
+"gap": 0.35
+},
+{
+"id": "v8",
+"who": "VERA",
+"text": "And you told everybody.",
+"gap": 0.4
+},
+{
+"id": "n5",
+"who": "HOLL",
+"text": "But you always make too much soup.",
+"gap": 0.8
+},
+{
+"id": "v9",
+"who": "VERA",
+"text": "Honey. I make enough for two.",
+"gap": 0.6
+},
+{
+"id": "n6",
+"who": "HOLL",
+"text": "I put the key on the table.",
+"gap": 1.0
+},
+{
+"id": "v10",
+"who": "VERA",
+"text": "Keep it.",
+"gap": 1.1
+},
+{
+"id": "n7",
+"who": "HOLL",
+"text": "Then who's been eating the cat food?",
+"gap": 1.2
+},
+{
+"id": "v11",
+"who": "VERA",
+"text": "I thought it was you.",
+"gap": 0.5
+},
+{
+"id": "s1",
+"who": "HOLL",
+"text": "In the morning, everybody gave everything back.",
+"gap": 0.7
+},
+{
+"id": "q1",
+"who": "HOLL",
+"text": "The library is full again. We owe nine million dollars.",
+"gap": 0.25
+},
+{
+"id": "q2",
+"who": "HOLL",
+"text": "My neighbor got his ladder back. He pulled it up.",
+"gap": 0.25
+},
+{
+"id": "q3",
+"who": "HOLL",
+"text": "Somebody hit the ball back. Nobody knew what to do.",
+"gap": 0.25
+},
+{
+"id": "q4",
+"who": "HOLL",
+"text": "They let the pelican go. He gave back the handcuffs.",
+"gap": 0.3
+},
+{
+"id": "q5",
+"who": "HOLL",
+"text": "And we finally met Toaster.",
+"gap": 0.35
+},
+{
+"id": "z1",
+"who": "HOLL",
+"text": "Yesterday, a new guy moved in.",
+"gap": 0.6
+},
+{
+"id": "z2",
+"who": "HOLL",
+"text": "I asked him over. He didn't want to bother anybody.",
+"gap": 0.2
+},
+{
+"id": "z3",
+"who": "HOLL",
+"text": "So I told him I had a cat.",
+"gap": 0.35
+},
+{
+"id": "g1",
+"who": "NEWG",
+"text": "What's his name?",
+"gap": 0.3
+},
+{
+"id": "z4",
+"who": "HOLL",
+"text": "Mailbox.",
+"gap": 1.1
+},
+{
+"id": "c4",
+"who": "TOWN",
+"text": "Keep it!",
+"gap": 0.6,
+"crowd": 1,
+"shout": 1,
+"tail": 1.9,
+"cg": 0.17
+}
+]

@@ -35,7 +35,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 ## 30 episode ideas, ranked by my estimate of click appeal (an opinion, not data)
 1. This Capybara Can't Be Fired (made)
 2. The Door at the Bottom of the Pool (made, ep2)
-3. He Won a War by Falling Asleep
+3. He Won a War by Falling Asleep (made, ep6, as "Don't Wake the Capybara or the War Starts")
 4. This Capybara Accidentally Joined a Heist (made, ep5, as "We Accidentally Stole a Capybara")
 5. The Hotel That Won't Let You Leave (the owner is lonely)
 6. He Was Declared a King. He Wanted a Sandwich.

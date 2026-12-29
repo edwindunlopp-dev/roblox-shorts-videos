@@ -12,22 +12,36 @@ V={'MOSS':('am_onyx+bm_lewis',.92,.9),'PIM':('am_puck+am_liam',1.14,1.1),'VELVET
    # ep5 (V = the same person as voice-over; MAGSB/NOODLEB = huge in Tiny's memory, TINYS/MAGSS = small, NOODLEH = Noodle the hero; GWENP = Gwen on the phone)
    'MAGS':('bf_alice+af_nova',1.03,.97),'TINY':('am_michael+bm_daniel',.96,.83),'NOODLE':('am_eric+am_puck',1.22,1.14),'DROOP':('bm_daniel+bm_lewis',.95,.88),'GUARD':('bm_fable+am_michael',.84,.98),'NEWS':('bf_isabella',1.06,1.0,'highpass=f=350,lowpass=f=3600,equalizer=f=1700:g=4:w=1400'),
    'MAGSB':('bf_alice+af_nova',.95,.76,'bass=g=5,volume=1.1'),'NOODLEB':('am_eric+am_puck',1.0,.78,'bass=g=5'),'TINYS':('am_michael+bm_daniel',1.05,1.22),'MAGSS':('bf_alice+af_nova',1.1,1.25),'NOODLEH':('am_onyx+am_fenrir',.92,.82,'bass=g=4')}
+V.update({ # ep6 (a name ending in W = whispered; KINGP into a pillow, KINGB in a barrel, KINGQ not shouting; MOSSM mumbling in his sleep)
+   'THISTLE':('bm_daniel+am_echo',1.06,1.09),'JUNE':('af_sarah+bf_emma',1.04,1.0),'QUEEN':('bf_isabella+bf_alice',.96,.84),'KING':('bm_lewis+am_fenrir',1.08,1.2,'acompressor=threshold=.05:ratio=8:makeup=2,equalizer=f=2400:g=5:w=1800,volume=1.25'),
+   'GUS':('bm_fable+am_michael',1.02,.94),'BRAM':('am_fenrir+bm_lewis',1.0,.82),'COW1':('bf_isabella+bf_alice',1.04,.92),'SHREW1':('bm_lewis+am_fenrir',1.08,1.26)})
+V['KINGP']=V['KING'][:3]+('lowpass=f=1300,equalizer=f=700:g=6:w=500,volume=1.0',);V['KINGB']=V['KING'][:3]+('lowpass=f=2600,equalizer=f=500:g=5:w=300,aecho=.8:.6:35|70:.5|.3',);V['KINGQ']=('bm_lewis+am_fenrir',.94,1.16);V['MOSSM']=(V['MOSS'][0],.8,.88);V['DOLORESV']=V['DOLORES'];V['KINGW']=('bm_lewis+am_fenrir',.86,1.16)
+for _n in('THISTLE','JUNE','QUEEN','GUS','BRAM','BERT'):V[_n+'W']=(V[_n][0],V[_n][1]*.96,V[_n][2])
 for _n in('MAGS','TINY','NOODLE'):V[_n+'V']=V[_n]
 V['GWENP']=V['GWEN'][:3]+('highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400',)
 RAD='highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400,volume=1.15'
 for _n in('MOSS','RUSK','KIP','PATIENCE'):V[_n+'R']=V[_n][:3]+(RAD,)
-GB={'VELVET','DOLORES','NARR','PELL','PELLB','PELLM','WICK','DOLLY','MAGS','MAGSV','MAGSB','MAGSS','DROOP','GUARD','NEWS'}
+GB={'THISTLE','THISTLEW','QUEEN','QUEENW','GUS','GUSW','KING','KINGP','KINGB','KINGQ','KINGW','COW1','SHREW1','DOLORESV','VELVET','DOLORES','NARR','PELL','PELLB','PELLM','WICK','DOLLY','MAGS','MAGSV','MAGSB','MAGSS','DROOP','GUARD','NEWS'}
 items=json.loads(subprocess.run(['node','--input-type=module','-e',f"import I from './{ep}/story.js';console.log(JSON.stringify(I.map(i=>({{w:i.w,x:i.x,g:i.g,d:i.d}}))))"],capture_output=True,text=True,check=True).stdout)
+def whisper(a,mix=.42):
+    # stage whisper: the same spectral shape, spoken by breath noise, with a little of the real voice kept underneath
+    n,h=2048,512;w=np.hanning(n);x=np.pad(a,(n,n));F=np.array([np.fft.rfft(x[i:i+n]*w) for i in range(0,len(x)-n,h)]);lm=np.log(abs(F)+1e-7)
+    c=np.fft.irfft(lm,axis=1);L=110;c[:,L:-L]=0;E=np.exp(np.fft.rfft(c,axis=1).real);f=np.fft.rfftfreq(n,1/SR);E*=np.clip((f/900)**.75,.12,2.2)
+    G=np.random.default_rng(3);ph=np.exp(2j*np.pi*G.random(E.shape));o=np.zeros(len(x));z=np.zeros(len(x))
+    for i in range(len(E)):o[i*h:i*h+n]+=np.fft.irfft(E[i]*ph[i])*w
+    o=o[n:n+len(a)];rm=lambda q:np.sqrt((q[abs(q)>.1*abs(q).max()]**2).mean()+1e-12);o=o/rm(o)*rm(a);y=o*(1-mix)*1.25+a*mix
+    y=y/rm(a if 0 else y)*rm(a)*.92;return np.clip(y,-1,1)
 k=None;os.makedirs(ep+'/vc',exist_ok=True);t=0;out=[];voice=[];env=[];srt=[]
 def say(w,x):
     global k
-    v,sp,p=V[w][:3];xf=','+V[w][3] if len(V[w])>3 else '';h=hashlib.md5(f'{V[w]}{x}'.encode()).hexdigest()[:12];f=f'{ep}/vc/{h}.wav'
+    v,sp,p=V[w][:3];xf=','+V[w][3] if len(V[w])>3 else '';h=hashlib.md5(f'{V[w]}{x}{w if w[-1]==chr(87) else str()}'.encode()).hexdigest()[:12];f=f'{ep}/vc/{h}.wav'
     if not os.path.exists(f):
         k=k or Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin')
         st=sum(k.get_voice_style(q) for q in v.split('+'))/len(v.split('+'))
         a,sr=k.create(x,voice=st,speed=sp/p,lang='en-gb' if w in GB else 'en-us')
         nz=np.where(abs(a)>.012)[0];a=a[max(0,nz[0]-400):nz[-1]+1400];a[-600:]*=np.linspace(1,0,600);a=a*(.11/np.sqrt((a[abs(a)>.02]**2).mean()));sf.write('/tmp/a.wav',np.clip(a,-1,1),sr)
         subprocess.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/a.wav','-af',f'asetrate={int(sr*p)},aresample={SR},highpass=f=70,treble=g=1.5:f=5000{xf}',f],check=True)
+        if w[-1]=='W' and w[:-1] in V:sf.write(f,whisper(sf.read(f)[0],.5 if w=='KINGW' else .42),SR)
     return sf.read(f)[0]
 q=lambda s:round(s*FPS)/FPS
 for i in items:

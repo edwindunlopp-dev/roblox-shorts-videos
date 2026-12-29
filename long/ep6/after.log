@@ -1,0 +1,10 @@
+480
+1356 1356
+6480
+1356 1356
+PATCHED
+-rw-r--r-- 1 root root 92349328 Dec 29 00:08 ep6/final.mp4
+stream|codec_name=h264|width=1920|height=1080|r_frame_rate=24/1
+stream|codec_name=aac|r_frame_rate=0/0
+format|duration=678.041667|size=92349328
+FINISHED

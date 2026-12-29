@@ -1,0 +1,352 @@
+[
+{
+"id": "rule",
+"who": "GEMM",
+"text": "In this town, nobody can tell you what happens next.",
+"gap": 0.05,
+"sp": 1.2
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "No spoilers!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "p1",
+"who": "GEMM",
+"text": "The road signs just say, you'll see.",
+"gap": 0.2,
+"sp": 1.2
+},
+{
+"id": "p2",
+"who": "GEMM",
+"text": "Our fortune cookies all say the same thing.",
+"gap": 0.85,
+"sp": 1.2
+},
+{
+"id": "p2b",
+"who": "COOK",
+"text": "Oh, boy.",
+"gap": 0.3
+},
+{
+"id": "p3",
+"who": "GEMM",
+"text": "And in history class, they just got on the Titanic.",
+"gap": 0.4,
+"sp": 1.2
+},
+{
+"id": "p3b",
+"who": "GEMM",
+"text": "The kids are so happy for them.",
+"gap": 0.35,
+"sp": 1.2
+},
+{
+"id": "n1",
+"who": "GEMM",
+"text": "I'm Gemma. I'm 34. I sell insurance.",
+"gap": 0.45,
+"sp": 1.2
+},
+{
+"id": "n1b",
+"who": "GEMM",
+"text": "I've pictured all of it.",
+"gap": 0.3,
+"sp": 1.2
+},
+{
+"id": "w",
+"who": "GEMM",
+"text": "I'd just like somebody to tell me it turns out okay.",
+"gap": 0.35,
+"sp": 1.2
+},
+{
+"id": "a1",
+"who": "GEMM",
+"text": "So I went to a psychic.",
+"gap": 0.35,
+"sp": 1.2
+},
+{
+"id": "a1b",
+"who": "GEMM",
+"text": "She gave me my money back.",
+"gap": 1.1,
+"sp": 1.2
+},
+{
+"id": "a1c",
+"who": "GEMM",
+"text": "And a hug.",
+"gap": 0.3,
+"sp": 1.2
+},
+{
+"id": "a2",
+"who": "GEMM",
+"text": "My grandma's knee can tell when it's going to rain.",
+"gap": 0.35,
+"sp": 1.2
+},
+{
+"id": "a2b",
+"who": "GEMM",
+"text": "So I asked it about me.",
+"gap": 0.25,
+"sp": 1.2
+},
+{
+"id": "c2",
+"who": "GRNK",
+"text": "No spoilers!",
+"gap": 0.35,
+"shout": 1
+},
+{
+"id": "a2c",
+"who": "GEMM",
+"text": "It's been shaking ever since.",
+"gap": 0.35,
+"sp": 1.2
+},
+{
+"id": "a3",
+"who": "GEMM",
+"text": "So I built a time machine. And I met me, at eighty.",
+"gap": 0.45,
+"sp": 1.2
+},
+{
+"id": "o1",
+"who": "OLDG",
+"text": "Oh, honey.",
+"gap": 0.55
+},
+{
+"id": "o2",
+"who": "OLDG",
+"text": "No spoilers!",
+"gap": 0.35,
+"shout": 1
+},
+{
+"id": "a3b",
+"who": "GEMM",
+"text": "I'm going to be so annoying.",
+"gap": 0.45,
+"sp": 1.2
+},
+{
+"id": "b1",
+"who": "GEMM",
+"text": "That night, my old teacher was digging under the sign.",
+"gap": 0.4
+},
+{
+"id": "r1",
+"who": "PRUI",
+"text": "Time capsule. It's due today.",
+"gap": 0.45,
+"sp": 1.1
+},
+{
+"id": "g1",
+"who": "GEMM",
+"text": "Mr. Pruitt? Why won't anybody just tell me?",
+"gap": 0.45
+},
+{
+"id": "r2",
+"who": "PRUI",
+"text": "You asked me that every day.",
+"gap": 0.45,
+"sp": 1.1
+},
+{
+"id": "r3",
+"who": "PRUI",
+"text": "Will it rain? Will the bus crash? Will everybody be okay?",
+"gap": 0.3,
+"sp": 1.1
+},
+{
+"id": "r4",
+"who": "PRUI",
+"text": "How would I know? I teach fifth grade.",
+"gap": 0.35,
+"sp": 1.1
+},
+{
+"id": "r5",
+"who": "PRUI",
+"text": "So one day I said, no spoilers. And you laughed.",
+"gap": 0.35,
+"sp": 1.1
+},
+{
+"id": "r6",
+"who": "PRUI",
+"text": "First time all year. So I kept saying it.",
+"gap": 0.3,
+"sp": 1.1
+},
+{
+"id": "g2",
+"who": "GEMM",
+"text": "So nobody knows how it turns out.",
+"gap": 0.55
+},
+{
+"id": "r8",
+"who": "PRUI",
+"text": "Well. Somebody does.",
+"gap": 0.5,
+"sp": 1.1
+},
+{
+"id": "g3",
+"who": "GEMM",
+"text": "It was my handwriting. I was ten.",
+"gap": 0.8
+},
+{
+"id": "k1",
+"who": "GEMK",
+"text": "Dear me. You're thirty-four now. That's so old.",
+"gap": 0.5
+},
+{
+"id": "k2",
+"who": "GEMK",
+"text": "Are you still scared of everything?",
+"gap": 0.3
+},
+{
+"id": "g4",
+"who": "GEMM",
+"text": "Yeah. Pretty much.",
+"gap": 0.45
+},
+{
+"id": "k3",
+"who": "GEMK",
+"text": "Did the bus crash?",
+"gap": 0.4
+},
+{
+"id": "g5",
+"who": "GEMM",
+"text": "Only a little.",
+"gap": 0.35
+},
+{
+"id": "k4",
+"who": "GEMK",
+"text": "Did you make any friends?",
+"gap": 0.45
+},
+{
+"id": "g6",
+"who": "GEMM",
+"text": "Kind of a lot.",
+"gap": 0.7
+},
+{
+"id": "k5",
+"who": "GEMK",
+"text": "So, does it turn out okay?",
+"gap": 0.55
+},
+{
+"id": "g7",
+"who": "GEMM",
+"text": "She was asking me.",
+"gap": 0.6,
+"sp": 0.98
+},
+{
+"id": "g8",
+"who": "GEMM",
+"text": "Yeah. It does.",
+"gap": 0.9,
+"sp": 0.92
+},
+{
+"id": "s1",
+"who": "GEMM",
+"text": "In the morning, they changed the sign.",
+"gap": 0.8,
+"sp": 1.2
+},
+{
+"id": "q1",
+"who": "GEMM",
+"text": "The road sign says lake now. He drove in anyway.",
+"gap": 0.4,
+"sp": 1.2
+},
+{
+"id": "q2",
+"who": "GEMM",
+"text": "The cookies got specific.",
+"gap": 0.45,
+"sp": 1.2
+},
+{
+"id": "q2b",
+"who": "COOK",
+"text": "You're about to spill that.",
+"gap": 0.35
+},
+{
+"id": "q3",
+"who": "GEMM",
+"text": "And Mr. Pruitt finished the lesson.",
+"gap": 0.55,
+"sp": 1.2
+},
+{
+"id": "q3b",
+"who": "KIDH",
+"text": "Is the iceberg okay?",
+"gap": 0.55
+},
+{
+"id": "k6",
+"who": "GEMK",
+"text": "P.S. Do we have a horse?",
+"gap": 0.6
+},
+{
+"id": "z1",
+"who": "GEMM",
+"text": "Not yet.",
+"gap": 0.5,
+"sp": 1.2
+},
+{
+"id": "z2",
+"who": "GEMM",
+"text": "What? What's everybody looking at?",
+"gap": 0.65,
+"sp": 1.2
+},
+{
+"id": "c3",
+"who": "TOWN",
+"text": "No spoilers!",
+"gap": 0.45,
+"crowd": 1,
+"shout": 1,
+"tail": 1.6
+}
+]

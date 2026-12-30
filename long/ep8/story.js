@@ -270,7 +270,7 @@ L('SLOANE',"You've lost your voice.",{c:'two:REX,SLOANE',to:'REX',a:{REX:'nod'},
 B(1.4,{c:'mcu:REX',a:{REX:'beg8'},f:{REX:'sad'},lk:{REX:'SLOANE'},fx:[['squeak8',.2]]});
 L('SLOANE',"No. I don't shout.",{c:'mcu:SLOANE',to:'REX',f:{SLOANE:'worry'},g:.15,d:.25});
 scene('track',{WALTER:W(1),BISCUIT:CO(1,{mood:'worry'}),GWEN:GW({mood:'worry'}),MOSS:MC()},{tv:1,ft:1,mi:.6,clk:'12:59 PM',cr:'gasp',tape:1,bag:4});
-B(1.3,{mu:'hush8',c:foot(1,0,3.4),a:{WALTER:'heel'},fx:[['heart',.1],['heart',.8]]});
+B(1.3,{np:1,mu:'hush8',c:foot(1,0,3.4),a:{WALTER:'heel'},fx:[['heart',.1],['heart',.8]]});
 scene('booth',booth({mood:'scared'},{mood:'worry'}),{});
 L('SLOANE',"He's lifting the foot.",{c:'cu:SLOANE',lk:{SLOANE:[.6,2,8]},f:{SLOANE:'worry'},g:.2,d:.1});
 scene('road',{DASH:at(.2,1.2,1.05,{mood:'firm',act0:'sprint8'})},{tv:2,ft:1,mi:.4,clk:'12:59 PM',land:4,sp:1.4,gear:6});
@@ -278,7 +278,7 @@ L('SLOANE',"The hare's in the high street.",{mu:'final8',c:[[1.2,2.4,10.4,.8,1.9
 scene('booth',booth({mood:'joy'},{mood:'shock',y:.25}),{});
 L('SLOANE',"Come on, Walter. Come on.",{c:'mcu:SLOANE',lk:{SLOANE:[.6,2,8]},f:{SLOANE:'worry'},a:{SLOANE:'fists8'},g:.05});
 scene('track',{WALTER:W(.7),BISCUIT:CO(1,{mood:'joy'}),GWEN:GW({mood:'shock'}),MOSS:MC()},{tv:1,ft:1,mi:.2,clk:'12:59 PM',cr:'cheer',tape:1,bag:4});
-B(1.6,{split8:2,c:foot(.7,.3,3.6),a:{WALTER:'air'},fx:[['heart',0],['heart',.7]]});
+B(1.6,{np:1,split8:2,c:foot(.7,.3,3.6),a:{WALTER:'air'},fx:[['heart',0],['heart',.7]]});
 scene('booth',{REX:RX({mood:'joy',act0:'flap8'}),SLOANE:at(1.2,.85,-.05,{mood:'joy',y:1.27})},{});
 L('SLOANE',"COME ON, WALTER! COME ON, YOU BEAUTIFUL SLOW OLD MAN! KNEES!",{c:[[.4,3.0,8.0,.2,3.0,0,36],[.7,3.2,5.6,.8,3.5,0,36]],a:{SLOANE:'yell8'},f:{SLOANE:'angry'},lk:{SLOANE:[1,3.4,8]},g:.05,sh:.02});
 scene('track',{WALTER:W(.4,{act0:'airhold'}),BISCUIT:CO(1,{mood:'shock'}),GWEN:GW({mood:'shock'}),MOSS:MC({act0:'hold'})},{tv:1,ft:0,mi:0,clk:'1:00 PM',cr:'gasp',tape:1,bag:4,gear:6});
@@ -358,7 +358,7 @@ scene('track',{WALTER:at(8.0,-.3,-.25,{mode:'sit',y:.62,mood:'soft'}),MOSS:at(10
 L('DASH',"Somebody TELL me how to...",{mu:'hare8',p:{DASH:at(-16,-2.2,1.5,{mood:'scared',act0:'sprint8'})},m:{DASH:{x:26,z:-2.2,slide:1,keep:1,lin:1,d:1.25}},c:[[5.6,3.0,12.6,6.2,2.1,-.4,40],[5.6,3.0,12.4,6.2,2.1,-.4,40]],lk:{WALTER:'DASH',MOSS:'DASH',BISCUIT:'DASH',GWEN:'DASH'},wind8:1,g:.05,d:.05,fx:[['zoom8',.2]]});
 L('WALTER',"Hello, Dash.",{mu:'stop',c:'mcu:WALTER',lk:{WALTER:[12,2.2,-1]},f:{WALTER:'happy'},p:{DASH:null},g:.4,d:.15});
 B(.7,{p:{DASH:at(-14,-2.2,1.5,{mood:'scared',act0:'sprint8'})},m:{DASH:{x:26,z:-2.2,slide:1,keep:1,lin:1}},wind8:1,c:[[7.4,2.6,7.4,7.8,2.0,-.2,36],[7.4,2.6,7.4,7.8,2.0,-.2,36]],lk:{WALTER:'DASH'},fx:[['zoom8',0]]});
-L('WALTER',"It's,",{c:'mcu:WALTER',lk:{WALTER:[12,2.2,-1]},p:{DASH:null},f:{WALTER:'soft'},g:.15,d:.1});
+L('WALTER',"It is...",{c:'mcu:WALTER',lk:{WALTER:[12,2.2,-1]},p:{DASH:null},f:{WALTER:'soft'},g:.15,d:.1});
 B(.7,{p:{DASH:at(-14,-2.2,1.5,{mood:'scared',act0:'sprint8'})},m:{DASH:{x:26,z:-2.2,slide:1,keep:1,lin:1}},wind8:1,c:[[7.4,2.6,7.4,7.8,2.0,-.2,36],[7.4,2.6,7.4,7.8,2.0,-.2,36]],lk:{WALTER:'DASH'},fx:[['zoom8',0]]});
 L('WALTER',"lunchtime.",{c:'cu:WALTER',lk:{WALTER:[7.6,2.0,6]},p:{DASH:null},f:{WALTER:'happy'},g:.3,d:.2});
 B(2.0,{p:{DASH:at(-9,1.6,1.4,{mood:'shock',act0:'skid8'})},m:{DASH:{x:4.6,z:1.7,slide:1,keep:1,d:1.5,ry:.8}},skid8:1,c:[[3.0,2.6,11.4,2.6,1.7,.4,40],[5.2,2.5,9.6,5.4,1.8,.4,40]],lk:{WALTER:'DASH',MOSS:'DASH',BISCUIT:'DASH',GWEN:'DASH'},fx:[['skid',0],['skid',.5],['skid',1.0],['pop',1.6]]});
@@ -395,5 +395,5 @@ scene('booth',{REX:RX({mood:'joy'}),SLOANE:at(1.5,.85,-.1,{mood:'joy',y:1.27})},
 L('REX',"He's lifted the foot! HE'S LIFTED THE FOOT!",{mu:'race8',c:[[-.2,2.9,8.0,0,2.6,0,36],[-.2,2.8,7.2,0,2.6,0,36]],a:{REX:'flap8',SLOANE:'yell8s'},f:{REX:'joy'},lk:{REX:[-1,2.2,8],SLOANE:[1,2.8,8]},g:.1,sh:.012,fx:[['cheer',.8]]});
 scene('lunch',{MOSS:at(4.2,-.5,-.5,{mode:'sit',y:.5,mood:'soft'}),WALTER:at(-2.4,2.2,1.05,{mood:'happy',act0:'airhold'}),BISCUIT:at(.4,2.8,-.9,{mood:'joy',act0:'marchin8'})},{fd:3,cr:'cheer',tv:1,ft:5280,mi:0,clk:'2:15 PM',cup8:1});
 L('SLOANE',"The hare's gone the wrong way.",{c:[[1.4,3.0,12.0,1.4,2.0,0,38],[2.6,2.7,9.8,2.8,1.9,-.2,38]],lk:{MOSS:[3.4,1.9,8],BISCUIT:'WALTER',WALTER:[4,1.8,1.4]},g:.15});
-L('MOSS',"Okay.",{c:'cu:MOSS',lk:{MOSS:[3.8,1.9,7]},f:{MOSS:'happy'},a:{MOSS:'sip8'},cupM:1,g:.5,d:.7,fadeOut:.4});
+L('MOSS',"Okay.",{c:'cu:MOSS',lk:{MOSS:[3.8,1.9,7]},f:{MOSS:'happy'},a:{MOSS:'sip8'},cupM:1,tv:0,g:.5,d:.7,fadeOut:.4});
 B(6.0,{end:1,mu:'end8',c:[0,0,0,0,0,0]});

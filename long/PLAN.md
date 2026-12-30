@@ -43,7 +43,7 @@ One line: a capybara who is never worried walks into other people's emergencies,
 5. The Hotel That Won't Let You Leave (the owner is lonely)
 6. He Was Declared a King. He Wanted a Sandwich.
 7. The Bomb Squad's Calmest Member
-8. This Raccoon Has 400 Backup Plans (all are needed in one day)
+8. This Raccoon Has 400 Backup Plans (made, ep9, as "400 Backup Plans Couldn't Save This Wedding")
 9. The Dragon Who Was Afraid of Visitors
 10. They Sent the Wrong Capybara to Space (made, ep4)
 11. The Judge Who Couldn't Decide

@@ -1,0 +1,308 @@
+[
+{
+"id": "rule",
+"who": "MOLL",
+"text": "In this town, nobody is allowed to have a favorite.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "I love them all!",
+"gap": 0.15,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "p1",
+"who": "MOLL",
+"text": "The ice cream shop has forty flavors.",
+"gap": 0.2
+},
+{
+"id": "p1b",
+"who": "MOLL",
+"text": "You get forty.",
+"gap": 0.26
+},
+{
+"id": "p2",
+"who": "MOLL",
+"text": "My neighbor roots for both teams.",
+"gap": 0.3
+},
+{
+"id": "p2b",
+"who": "MOLL",
+"text": "He's exhausted.",
+"gap": 0.26
+},
+{
+"id": "p3",
+"who": "MOLL",
+"text": "And the radio plays everybody's favorite song.",
+"gap": 0.3
+},
+{
+"id": "p3b",
+"who": "MOLL",
+"text": "At the same time.",
+"gap": 0.2
+},
+{
+"id": "n1",
+"who": "MOLL",
+"text": "I'm Molly. I'm 34. I'm one of five kids.",
+"gap": 1.35
+},
+{
+"id": "n2",
+"who": "CARO",
+"text": "Rob! Ben! Sue! Tim! Waffles! Molly!",
+"gap": 0.26
+},
+{
+"id": "n3",
+"who": "MOLL",
+"text": "Waffles is the dog.",
+"gap": 0.3
+},
+{
+"id": "n4",
+"who": "MOLL",
+"text": "When I was six, they forgot me at a gas station.",
+"gap": 0.34
+},
+{
+"id": "n5",
+"who": "MOLL",
+"text": "I would just like to be the favorite. Even for an hour.",
+"gap": 0.26
+},
+{
+"id": "a1",
+"who": "MOLL",
+"text": "So for Mom's birthday, I bought her a car.",
+"gap": 0.3
+},
+{
+"id": "a1b",
+"who": "MOLL",
+"text": "My brother Rob got her a candle.",
+"gap": 0.25
+},
+{
+"id": "c2",
+"who": "CARO",
+"text": "I love them all!",
+"gap": 0.38,
+"shout": 1
+},
+{
+"id": "a2",
+"who": "MOLL",
+"text": "So I named my baby after her.",
+"gap": 0.3
+},
+{
+"id": "a2b",
+"who": "MOLL",
+"text": "So did everybody else.",
+"gap": 0.3
+},
+{
+"id": "a2c",
+"who": "CARO",
+"text": "Carol?",
+"gap": 0.38
+},
+{
+"id": "a3",
+"who": "MOLL",
+"text": "So I got a lie detector.",
+"gap": 0.77
+},
+{
+"id": "a3b",
+"who": "MOLL",
+"text": "It said she was telling the truth.",
+"gap": 0.26
+},
+{
+"id": "a3c",
+"who": "MOLL",
+"text": "And then it said:",
+"gap": 0.26
+},
+{
+"id": "c3",
+"who": "GPS",
+"text": "I love them all.",
+"gap": 0.38,
+"shout": 1
+},
+{
+"id": "t0",
+"who": "MOLL",
+"text": "That Sunday, my brother Tim was late for dinner.",
+"gap": 0.51
+},
+{
+"id": "t1",
+"who": "MOLL",
+"text": "Mom was out on the porch, looking at the road.",
+"gap": 0.25
+},
+{
+"id": "b1",
+"who": "MOLL",
+"text": "Mom. Do you have a favorite?",
+"gap": 0.42
+},
+{
+"id": "b2",
+"who": "CARO",
+"text": "Of course I do.",
+"gap": 0.77
+},
+{
+"id": "b3",
+"who": "CARO",
+"text": "Whoever isn't home yet.",
+"gap": 0.68
+},
+{
+"id": "b4",
+"who": "MOLL",
+"text": "You forgot me at a gas station.",
+"gap": 0.85
+},
+{
+"id": "b5",
+"who": "CARO",
+"text": "I said all the names in the car. Like always.",
+"gap": 0.51
+},
+{
+"id": "b6",
+"who": "CARO",
+"text": "And I got to yours. And nobody answered.",
+"gap": 0.38
+},
+{
+"id": "b7",
+"who": "MOLL",
+"text": "So she stopped in the middle of the highway. And she ran.",
+"gap": 0.51
+},
+{
+"id": "b8",
+"who": "MOLL",
+"text": "Four miles. In church shoes.",
+"gap": 0.26
+},
+{
+"id": "b9",
+"who": "CARO",
+"text": "For one hour, honey, I only had one kid.",
+"gap": 0.68
+},
+{
+"id": "b9b",
+"who": "CARO",
+"text": "The other four were very upset. So I made a rule.",
+"gap": 0.34
+},
+{
+"id": "b10",
+"who": "MOLL",
+"text": "All those names. You're not getting it wrong.",
+"gap": 0.59
+},
+{
+"id": "b11",
+"who": "CARO",
+"text": "I'm counting.",
+"gap": 0.42
+},
+{
+"id": "b12",
+"who": "MOLL",
+"text": "So who's your favorite now?",
+"gap": 1.1
+},
+{
+"id": "b13",
+"who": "CARO",
+"text": "Tim.",
+"gap": 0.3
+},
+{
+"id": "b14",
+"who": "TIMM",
+"text": "Hi, Mom.",
+"gap": 0.77
+},
+{
+"id": "b15",
+"who": "CARO",
+"text": "Not anymore.",
+"gap": 0.3
+},
+{
+"id": "q0",
+"who": "MOLL",
+"text": "So we fixed the sign.",
+"gap": 0.51
+},
+{
+"id": "q1",
+"who": "MOLL",
+"text": "I got one scoop. The other thirty nine are being very mature about it.",
+"gap": 0.3
+},
+{
+"id": "q2",
+"who": "MOLL",
+"text": "My neighbor picked a team. They're terrible. He loves it.",
+"gap": 0.26
+},
+{
+"id": "q3",
+"who": "MOLL",
+"text": "The radio plays one song. It's nobody's favorite.",
+"gap": 0.26
+},
+{
+"id": "z1",
+"who": "MOLL",
+"text": "And now, every Sunday, I'm late for dinner. On purpose.",
+"gap": 0.42
+},
+{
+"id": "z3",
+"who": "CARO",
+"text": "Rob! Ben! Sue! Tim!",
+"gap": 0.42
+},
+{
+"id": "z4",
+"who": "MOLL",
+"text": "So is everybody else.",
+"gap": 0.77
+},
+{
+"id": "z5",
+"who": "CARO",
+"text": "Waffles?",
+"gap": 0.59
+},
+{
+"id": "c5",
+"who": "CARO",
+"text": "I love them all!",
+"gap": 1.1,
+"shout": 1,
+"tail": 1.6
+}
+]

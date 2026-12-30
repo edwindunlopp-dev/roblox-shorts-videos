@@ -26,7 +26,7 @@ L('BISCUIT',"Knees, Walter. Knees.",{c:'mcu:BISCUIT',to:'WALTER',a:{WALTER:'heel
 B(2.8,{cr:'gasp',c:foot(11,.4,3.4),a:{WALTER:'air'},fx:[['drumroll6',0],['slowwhoosh',.1]],lk:{BISCUIT:[wx(11),.3,1.4]}});
 B(1.1,{mu:'stop',c:foot(11,.6,2.9),a:{WALTER:'land'},ft:10,sh:u=>u>.42&&u<.62?.03:0,fx:[['stomp',.42]]});
 L('REX',"HE'S DONE IT! HE'S TAKEN THE STEP!",{mu:'sport8',cr:'cheer',ft:10,p:{WALTER:W(10),BISCUIT:CO(10,{mood:'joy'})},c:wideT(),conf:1,a:{BISCUIT:'cheer',GWEN:'clap'},g:.05,fx:[['cheer',0]]});
-B(1.6,{cr:'cheer',conf:1,c:[[-1,5.2,5.5,1.5,4.2,-9,42],[2,5.2,5.0,3,4.2,-9,42]],fx:[['airhorn8',.3]]});
+B(1.6,{ft:10,cr:'cheer',conf:1,c:[[-1,5.2,5.5,1.5,4.2,-9,42],[2,5.2,5.0,3,4.2,-9,42]],fx:[['airhorn8',.3]]});
 scene('booth',booth({mood:'joy'},{}),{});
 L('SLOANE',"That's his second one today.",{c:'mcu:SLOANE',lk:{SLOANE:[.6,2,8]},a:{SLOANE:'sip8'},cupS:1,g:.2});
 L('REX',"Let's see that again in slow motion!",{c:'mcu:REX',a:{REX:'point'},lk:{REX:[-.6,2,8]}});

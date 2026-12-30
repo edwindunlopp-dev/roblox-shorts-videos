@@ -19,12 +19,17 @@ V['KINGP']=V['KING'][:3]+('lowpass=f=1300,equalizer=f=700:g=6:w=500,volume=1.0',
 V.update({ # ep7 (HAZELV = the page Hazel wrote, read in her voice; BERTM = Bert with a plaster over his mouth)
    'HAZEL':('bf_lily+bf_isabella',1.04,1.0),'HAZELV':('bf_lily+bf_isabella',.98,1.0),'RORY':('af_nova+am_puck',1.12,1.27),'MAYOR':('bm_george+am_onyx',1.05,.8),'MABEL':('af_bella+af_aoede',1.12,1.03),'OLIVE':('bf_alice+af_nicole',.9,.94),'HOB':('am_adam+am_michael',1.04,.88),'TWILL':('bf_emma+af_bella',1.08,1.14),
    'BERTM':('am_echo+bm_daniel',1.0,1.12,'lowpass=f=700,equalizer=f=350:g=6:w=300,volume=1.3')})
+V.update({ # ep8 (NEWS8 = the 1950 newsreel; LEEK etc. unchanged)
+   'REX':('am_fenrir+am_puck',1.2,1.09),'SLOANE':('af_kore+bf_emma',.94,.9),'WALTER':('bm_lewis+bm_george',.84,.93),'DASH':('am_liam+am_echo',1.3,1.1),'BISCUIT':('af_bella+af_sky',1.12,1.2),'ANT':('bm_daniel+am_fenrir',1.1,1.42),
+   'LEEK':('af_sky',1.05,1.32),'ADV':('am_michael+bm_george',.88,.93),
+   'NEWS8':('am_eric+bm_daniel',1.12,1.05,'highpass=f=420,lowpass=f=3000,equalizer=f=1500:g=6:w=1200,volume=1.1')})
 for _n in('THISTLE','JUNE','QUEEN','GUS','BRAM','BERT'):V[_n+'W']=(V[_n][0],V[_n][1]*.96,V[_n][2])
 for _n in('MAGS','TINY','NOODLE'):V[_n+'V']=V[_n]
+V['NOODLER']=V['NOODLE'][:3]+('highpass=f=300,lowpass=f=4000,equalizer=f=1700:g=4:w=1400,volume=1.1',)
 V['GWENP']=V['GWEN'][:3]+('highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400',)
 RAD='highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400,volume=1.15'
 for _n in('MOSS','RUSK','KIP','PATIENCE'):V[_n+'R']=V[_n][:3]+(RAD,)
-GB={'HAZEL','HAZELV','MAYOR','OLIVE','TWILL','THISTLE','THISTLEW','QUEEN','QUEENW','GUS','GUSW','KING','KINGP','KINGB','KINGQ','KINGW','COW1','SHREW1','DOLORESV','VELVET','DOLORES','NARR','PELL','PELLB','PELLM','WICK','DOLLY','MAGS','MAGSV','MAGSB','MAGSS','DROOP','GUARD','NEWS'}
+GB={'SLOANE','WALTER','ANT','HAZEL','HAZELV','MAYOR','OLIVE','TWILL','THISTLE','THISTLEW','QUEEN','QUEENW','GUS','GUSW','KING','KINGP','KINGB','KINGQ','KINGW','COW1','SHREW1','DOLORESV','VELVET','DOLORES','NARR','PELL','PELLB','PELLM','WICK','DOLLY','MAGS','MAGSV','MAGSB','MAGSS','DROOP','GUARD','NEWS'}
 items=json.loads(subprocess.run(['node','--input-type=module','-e',f"import I from './{ep}/story.js';console.log(JSON.stringify(I.map(i=>({{w:i.w,x:i.x,g:i.g,d:i.d}}))))"],capture_output=True,text=True,check=True).stdout)
 def whisper(a,mix=.42):
     # stage whisper: the same spectral shape, spoken by breath noise, with a little of the real voice kept underneath

@@ -1,0 +1,286 @@
+[
+{
+"id": "rule",
+"who": "OSCA",
+"text": "In this town, nobody is allowed to say when.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "Say when!",
+"gap": 0.15,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "p0",
+"who": "OSCA",
+"text": "I ordered the spaghetti. I think it's under there.",
+"gap": 0.22
+},
+{
+"id": "p1",
+"who": "OSCA",
+"text": "My neighbor wanted a push on the swing.",
+"gap": 0.3
+},
+{
+"id": "p1b",
+"who": "OSCA",
+"text": "That was in April.",
+"gap": 0.25
+},
+{
+"id": "p2",
+"who": "OSCA",
+"text": "My aunt wanted a splash of milk in her coffee.",
+"gap": 0.3
+},
+{
+"id": "p2b",
+"who": "OSCA",
+"text": "She has a dock now.",
+"gap": 0.25
+},
+{
+"id": "p3",
+"who": "OSCA",
+"text": "And my uncle got a massage.",
+"gap": 0.3
+},
+{
+"id": "p3b",
+"who": "OSCA",
+"text": "He's nine feet long.",
+"gap": 0.3
+},
+{
+"id": "n1",
+"who": "OSCA",
+"text": "I'm Oscar. I'm 34. I sell shovels.",
+"gap": 0.45
+},
+{
+"id": "n2",
+"who": "OSCA",
+"text": "My big sister Carla owns the restaurant.",
+"gap": 0.3
+},
+{
+"id": "n2b",
+"who": "OSCA",
+"text": "I've had dinner there every night since I was nine.",
+"gap": 0.2
+},
+{
+"id": "n3",
+"who": "OSCA",
+"text": "I would just like to see a noodle.",
+"gap": 0.3
+},
+{
+"id": "a1",
+"who": "OSCA",
+"text": "So I held up my hand.",
+"gap": 0.35
+},
+{
+"id": "a1b",
+"who": "OSCA",
+"text": "She gave me a high five.",
+"gap": 0.35
+},
+{
+"id": "a2",
+"who": "OSCA",
+"text": "So I hid her cheese grater.",
+"gap": 0.95
+},
+{
+"id": "a2b",
+"who": "OSCA",
+"text": "She rented a wood chipper.",
+"gap": 0.3
+},
+{
+"id": "c2",
+"who": "CARL",
+"text": "Say when!",
+"gap": 0.3,
+"shout": 1
+},
+{
+"id": "a2c",
+"who": "OSCA",
+"text": "The next town closed their schools.",
+"gap": 0.45
+},
+{
+"id": "a3",
+"who": "OSCA",
+"text": "So I stayed home.",
+"gap": 0.4
+},
+{
+"id": "c3",
+"who": "CARL",
+"text": "Say when!",
+"gap": 0.95,
+"shout": 1,
+"echo": 1
+},
+{
+"id": "t0",
+"who": "OSCA",
+"text": "That night, after closing, she made me one more plate.",
+"gap": 0.95
+},
+{
+"id": "b1",
+"who": "CARL",
+"text": "Say when.",
+"gap": 0.5
+},
+{
+"id": "b2",
+"who": "OSCA",
+"text": "Carla. On the sign. Who's he?",
+"gap": 0.7
+},
+{
+"id": "b3",
+"who": "CARL",
+"text": "You are.",
+"gap": 0.7
+},
+{
+"id": "b4",
+"who": "CARL",
+"text": "You were nine. I was nineteen. And it was just us.",
+"gap": 0.6
+},
+{
+"id": "b5",
+"who": "CARL",
+"text": "That first night, all I had was spaghetti and some cheese.",
+"gap": 0.4
+},
+{
+"id": "b6",
+"who": "CARL",
+"text": "I said, say when. And you never said it.",
+"gap": 0.4
+},
+{
+"id": "b7",
+"who": "CARL",
+"text": "So I figured, it's not enough yet.",
+"gap": 0.55
+},
+{
+"id": "b8",
+"who": "OSCA",
+"text": "But I remember that night.",
+"gap": 0.8
+},
+{
+"id": "b8b",
+"who": "OSCA",
+"text": "When the cheese stopped, she put on her coat and went to work.",
+"gap": 0.3
+},
+{
+"id": "b9",
+"who": "OSCA",
+"text": "I wasn't hungry, Carla. I just didn't want you to go.",
+"gap": 0.7
+},
+{
+"id": "b10",
+"who": "CARL",
+"text": "So, was it enough?",
+"gap": 1.3
+},
+{
+"id": "b11",
+"who": "OSCA",
+"text": "It was enough the first night.",
+"gap": 0.6
+},
+{
+"id": "b12",
+"who": "OSCA",
+"text": "When.",
+"gap": 1.3
+},
+{
+"id": "d1",
+"who": "OSCA",
+"text": "And after twenty five years, my sister sat down.",
+"gap": 1.5
+},
+{
+"id": "b13",
+"who": "OSCA",
+"text": "Say when.",
+"gap": 0.7
+},
+{
+"id": "d2",
+"who": "OSCA",
+"text": "She said it around four in the morning.",
+"gap": 2.0
+},
+{
+"id": "q0",
+"who": "OSCA",
+"text": "So we fixed the sign.",
+"gap": 0.6
+},
+{
+"id": "q1",
+"who": "OSCA",
+"text": "My neighbor got off the swing. At the top.",
+"gap": 0.3
+},
+{
+"id": "q2",
+"who": "OSCA",
+"text": "My uncle kept the extra feet. He likes the high shelf.",
+"gap": 0.35
+},
+{
+"id": "q3",
+"who": "OSCA",
+"text": "And I finally saw my spaghetti.",
+"gap": 0.35
+},
+{
+"id": "q3b",
+"who": "OSCA",
+"text": "It was ravioli.",
+"gap": 0.6
+},
+{
+"id": "z1",
+"who": "OSCA",
+"text": "And Carla doesn't do the cheese anymore.",
+"gap": 0.5
+},
+{
+"id": "z2",
+"who": "CARL",
+"text": "Pepper?",
+"gap": 0.4
+},
+{
+"id": "c5",
+"who": "TOWN",
+"text": "Say when!",
+"gap": 0.55,
+"shout": 1,
+"crowd": 1,
+"tail": 1.5
+}
+]

@@ -64,10 +64,19 @@ def creakg(d,f0,f1,seed=3):
 BT=[(67,1),(72,1),(74,1),(76,1),(79,2),(76,1),(72,1),(77,1.5),(76,.5),(74,1),(71,1),(72,3),(None,1)]
 BM=[(64,1),(69,1),(71,1),(72,1),(76,1.5),(75,.5),(72,1),(69,1),(74,1.5),(72,.5),(71,1),(68,1),(69,2),(None,2)]
 def bong(n=48,d=3.2):x=tt(d);f=hz(n);return nm(sum(a*np.sin(2*np.pi*f*k*x)*np.exp(-x*q) for k,a,q in((1,.8,.9),(2,1,1.3),(2.4,.6,1.8),(3,.4,2.4),(4.2,.35,3.6),(5.4,.2,6))))
+# ---- episode 9: the wedding tune, W9. It hurries in the plans, plays muffled under the ground, and only gets to finish at the end
+W9=[(67,1),(72,1.5),(74,.5),(76,1),(74,1),(72,1),(69,2),(None,1),(69,1),(74,1.5),(76,.5),(77,1),(76,1),(74,1),(71,2),(None,1),(67,1),(76,1.5),(77,.5),(79,1),(77,1),(76,1),(81,2),(None,1),(79,1),(77,1),(76,.5),(74,.5),(72,1),(71,1),(72,3),(None,1)]
+W9W=[(n,l if l!=1.5 else 1.5) for n,l in W9]
 # ---- episode 8: one tune, L8. At full speed it is the broadcast's fanfare; at a walk it is lunch
 L8=[(67,.5),(67,.5),(72,1),(76,1),(74,.5),(72,.5),(79,2),(77,1),(76,.5),(74,.5),(72,1),(69,1),(74,1.5),(None,.5),(67,.5),(67,.5),(72,1),(76,1),(74,.5),(72,.5),(81,2),(79,1),(76,.5),(72,.5),(74,1),(71,1),(72,1.5),(None,.5)]
 FX={
  # episode 8
+ 'chain9':lambda:nm(join((0,sum(np.sin(2*np.pi*f*tt(.35))*np.exp(-tt(.35)*18) for f in(820,1390,2210))),(.1,.6*sum(np.sin(2*np.pi*f*tt(.3))*np.exp(-tt(.3)*22) for f in(700,1190,1910))),(.05,.8*sw(300,90,.25)*np.exp(-tt(.25)*16))))*.6,
+ 'bigsplash9':lambda:nm(join((0,sw(120,36,.6)*np.exp(-tt(.6)*7)),(0,bp(nz(1.6),300,5200)*np.exp(-tt(1.6)*3.2)*np.minimum(1,tt(1.6)*60))))*1.0,
+ 'bong9':lambda:nm(ad(bong(60,2.6),.5*bell(84,2.0)))*.36,'fuse9':lambda:nm(env(hp(nz(1.6),3200)*(.55+.45*np.abs(np.sin(2*np.pi*13*tt(1.6))*np.sin(2*np.pi*5.3*tt(1.6)))),.08,.2))*.26,
+ 'burner9':lambda:nm(env(bp(nz(1.1),200,2400)*(1+.3*np.sin(2*np.pi*19*tt(1.1))),.06,.5))*.4,'cart9':lambda:nm(join(*[(i*.11,wood(180+30*(i%3))) for i in range(20)],(0,.35*lp(nz(2.2),300))))*.4,
+ 'dig9':lambda:nm(join(*[(i*.21,bp(nz(.16),400,2600)*np.exp(-tt(.16)*22)) for i in range(16)]))*.24,'gulp9':lambda:nm(join((0,sw(210,60,.4)*np.exp(-tt(.4)*7)),(.1,.6*lp(nz(.5),260)*np.exp(-tt(.5)*8))))*.95,
+ 'muff9':lambda:nm(lp(join(*[(t,clar(n,.24)) for t,n in((0,60),(.25,64),(.5,67),(.75,72))]),620))*.3,
  'airhorn8':lambda:nm(env(np.tanh(2*sum(np.sin(2*np.pi*f*tt(.75)*(1+.004*np.sin(2*np.pi*6*tt(.75)))) for f in(466,587,698))),.02,.12))*.17,
  'projector8':lambda:nm(join(*[(i*.085,bp(nz(.03),1800,6000)*np.exp(-tt(.03)*120)*(.6+.4*(i%2))) for i in range(22)]))*.12,
  'clockspin8':lambda:nm(join(*[(.05+i*.075,(.5+.5*(i%2))*np.sin(2*np.pi*(1500+300*(i%2))*tt(.04))*np.exp(-tt(.04)*110)) for i in range(28)],(2.25,.7*bell(84,1.0))))*.3,
@@ -332,6 +341,39 @@ def cue(name,D):
     elif name=='lunch8':song(60,L8C,L8,lambda n,d:piano(n,d+1.8),.18,lambda n:piano(n-12,2.8),.055,bassf=False,sty='arp');padc(1.0,L8C,.045,12,.14)
     elif name=='lunch8b':song(92,L8C,L8,lambda n,d:ad(flute(n,d),.5*strings(n,d),.3*uke(n,d)),.11,lambda n:uke(n,.8),.1,sty='bossa');padc(60/92,L8C,.045)
     elif name=='end8':song(112,L8C,L8,lambda n,d:ad(clar(n,d),.4*bell(n+12,d),.4*brass(n-12,d)),.12,lambda n:ad(uke(n),.4*pizz(n)),.1,sty='bossa');padc(60/112,L8C,.035)
+    # ---- episode 9
+    W9C=[C7,Am7,(38,(57,62,65)),Gs,(40,(59,62,67)),F7m,Gs,C7];Wd=[(n,l*.5) for n,l in W9]
+    if name=='hq9':song(116,[C7,Am7,(38,(57,62,65)),Gs],[(67,.5),(None,.5),(72,.5),(74,.5),(76,.5),(None,.5),(74,.5),(72,.5),(69,1),(None,2)],lambda n,d:pizz(n,.4),.16,lambda n:marimba(n-12,.35),.07,sty='walk');ticks(60/116,.035)
+    elif name=='plan9':song(96,W9C,W9,lambda n,d:ad(clar(n,d),.5*bell(n+12,d+.5)),.12,lambda n:ad(pizz(n),.4*uke(n)),.1,sty='bossa');padc(60/96,W9C,.03)
+    elif name=='title9':
+        for q,n in((.03,(48,55,64,67)),(.42,(48,57,65,69)),(1.03,(43,55,62,71)),(1.43,(48,60,64,72,76))):[a(q,brass(m,.3 if q<1.4 else 1.5),.08) for m in n];a(q,kick(),.6);a(q,snare(),.18)
+        [a(1.7+i*.1,bell(n,1.2),.05) for i,n in enumerate((84,88,91,96,91,96,100))]
+    elif name=='float9':song(92,[C7,F7m,C7,Gs],[(79,2),(76,1),(77,2),(74,1),(76,1),(74,1),(72,1),(74,3)],lambda n,d:ad(flute(n,d),.4*bell(n,d)),.09,lambda n:uke(n,.8),.09,sty='waltz2');padc(60/92,[C7,F7m],.025)
+    elif name=='farce9':song(176,W9C,Wd,lambda n,d:ad(clar(n,d*.7),.6*marimba(n+12,d)),.13,pizz,.12,sty='walk')
+    elif name=='hurry9':song(208,[(45,(57,60,64)),(41,(57,60,65)),(43,(59,62,67)),(40,(56,59,64))],[(n-3 if n else n,l) for n,l in Wd],lambda n,d:ad(clar(n+12,d*.7),.5*marimba(n+12,d)),.12,lambda n:np.tanh(1.6*pizz(n)),.12,sty='drive')
+    elif name=='moss9':song(80,[F7m,C7,(38,(57,62,65)),C7],[(None,1),(72,1),(69,.5),(None,.5),(67,2),(None,2),(65,1),(67,.5),(None,.5),(64,2),(None,2)],lambda n,d:flute(n,d),.1,lambda n:uke(n,.9),.1,sty='arp')
+    elif name=='dawn9':song(140,[C7,F7m,Gs,C7],[(84,.5),(83,.5),(84,.5),(88,1),(86,.5),(84,.5),(81,1),(None,.5),(83,.5),(81,.5),(83,.5),(86,1),(84,.5),(83,.5),(79,1),(None,.5)],lambda n,d:ad(flute(n,d*.8),.5*bell(n,.6)),.085,lambda n:uke(n,.4),.1,sty='bossa')
+    elif name=='cake9':song(92,[C7,(43,(59,62,65)),Am7,F7m],W9,lambda n,d:ad(strings(n-12,d),.5*clar(n,d)),.12,lambda n:pizz(n,.6),.1,sty='waltz2')
+    elif name=='quiet9':song(66,W9C,[(None,2)]+W9,lambda n,d:piano(n,d+1.6),.16,lambda n:piano(n-12,2.6),.05,bassf=False,sty='arp');padc(60/66,W9C,.025)
+    elif name=='up9':song(120,[C7,F7m],[(60+i*2 if i<4 else 65+(i-4)*2,.5) for i in range(9)],lambda n,d:ad(strings(n,d+.3),.4*bell(n+12,d)),.12,lambda n:uke(n),.1,sty='arp');[a(i*.25,flute(72+[0,2,4,5,7,9,11,12,14,16,17,19][min(11,i)],.3),.07) for i in range(12)]
+    elif name=='under9':b[:]=0;song(132,W9C,W9,lambda n,d:ad(bug(n-12,d*.8),.3*clar(n,d*.8)),.16,lambda n:marimba(n-12,.4),.08,sty='march2');drums6(60/132,.3)
+    elif name=='muffled9':song(132,W9C,W9,lambda n,d:ad(bug(n-12,d*.8),.4*clar(n-12,d*.8)),.2,lambda n:marimba(n-12,.4),.09,sty='march2');drums6(60/132,.35);b[:]=lp(b,430)
+    elif name=='whale9a':
+        t=0;i=0
+        while t<D:[a(t,strings(n,3.4),.07) for n in((29,41,48),(30,42,49))[i%2]];t+=2.6;i+=1
+    elif name=='whale9':song(58,[F7m,C7],[(None,1),(48,2),(55,2),(53,1),(52,2),(48,3),(None,1)],lambda n,d:ad(strings(n,d),.6*clar(n,d)),.16,lambda n:piano(n-12,2),.07,sty='arp')
+    elif name=='win9':song(168,W9C,Wd,lambda n,d:ad(brass(n,d),.5*brass(n-12,d),.4*bell(n+12,d)),.14,lambda n:pizz(n),.11,sty='march');padc(60/168,W9C,.05)
+    elif name=='low9':song(54,[Am7,F7m,C7,Gs],[(None,2),(64,1),(69,1),(71,1),(72,2),(None,1),(69,1),(72,1),(71,1),(67,3),(None,2)],lambda n,d:piano(n,d+1.9),.17,lambda n:piano(n-12,2.8),.05,bassf=False,sty='arp');padc(60/54,[Am7,F7m,C7,Gs],.03,12,.08)
+    elif name=='sit9':song(60,[F7m,C7],[(None,.5),(72,1),(74,1),(76,2)],lambda n,d:ad(piano(n,d+1.8),.4*flute(n,d)),.16,lambda n:piano(n-12,2.6),.05,bassf=False,sty='arp');padc(1.0,[F7m,C7],.05)
+    elif name=='come9':
+        song(84,W9C,[(None,4)]+W9,lambda n,d:ad(uke(n,d+.6),.6*flute(n,d)),.12,lambda n:uke(n-12,.8),.07,sty='arp',bassf=False);padc(60/84,W9C,.045,12,.14)
+    elif name=='come9b':song(96,W9C,W9,lambda n,d:ad(strings(n,d),.6*clar(n,d),.4*bell(n+12,d)),.12,lambda n:ad(uke(n,.8),.5*pizz(n)),.09,sty='bossa');padc(60/96,W9C,.07,12,.2)
+    elif name in('wed9','wed9b'):song(126,W9C,W9 if name=='wed9' else W9[16:]+W9[:16],lambda n,d:ad(brass(n,d),.7*bug(n,d),.5*strings(n+12,d),.4*bell(n+12,d)),.14,lambda n:ad(pizz(n),.5*uke(n)),.11,sty='march2');padc(60/126,W9C,.07);drums6(60/126,.26)
+    elif name=='vow9':song(66,W9C,[(None,3)]+W9,lambda n,d:ad(strings(n-12,d),.6*piano(n,d+1.4)),.13,lambda n:piano(n-12,2.6),.05,bassf=False,sty='arp');padc(60/66,W9C,.045)
+    elif name=='dance9':song(168,W9C,W9,lambda n,d:ad(clar(n,d),.5*strings(n+12,d),.4*bell(n+12,d)),.12,lambda n:ad(uke(n),.4*pizz(n)),.11,sty='waltz2');padc(60/168,W9C,.04)
+    elif name=='night9':song(56,W9C,[(None,3)]+W9,lambda n,d:ad(piano(n,d+1.9),.35*bell(n+12,d+1)),.15,lambda n:piano(n-12,2.8),.05,bassf=False,sty='arp');padc(60/56,W9C,.05,12,.1)
+    elif name in('morn9','morn9b'):song(88,W9C,([(None,2)] if name=='morn9' else [])+W9,lambda n,d:ad(flute(n,d),.4*uke(n,d)),.1,lambda n:uke(n,.9),.1,sty='arp');padc(60/88,W9C,.025)
+    elif name=='end9':song(120,W9C,W9,lambda n,d:ad(clar(n,d),.4*bell(n+12,d),.4*bug(n,d)),.12,lambda n:ad(uke(n),.4*pizz(n)),.1,sty='bossa');padc(60/120,W9C,.035)
     # ---- episode 5: a night caper in D minor, three ways of remembering it, and the van's tune
     NC=[(50,(60,65,69)),(50,(59,65,69)),(43,(58,62,65)),(45,(61,64,67))]
     def jz(b,ld,lg,cp,cg,sty='waltz2',up=0):song(b,JC,JM,ld,lg,cp,cg,sty=sty,up=up)

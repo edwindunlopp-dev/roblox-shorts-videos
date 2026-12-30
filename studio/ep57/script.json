@@ -1,0 +1,297 @@
+[
+{
+"id": "rule",
+"who": "PENN",
+"text": "In this town, nobody is allowed to count to ten.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "Who's counting?",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "p1",
+"who": "PENN",
+"text": "Our boxing champion got knocked out in March.",
+"gap": 0.2
+},
+{
+"id": "p1b",
+"who": "PENN",
+"text": "The referee is still on nine.",
+"gap": 0.25
+},
+{
+"id": "rf",
+"who": "REFN",
+"text": "Nine.",
+"gap": 0.25
+},
+{
+"id": "p2",
+"who": "PENN",
+"text": "My neighbor's baby was born with ten toes.",
+"gap": 0.3
+},
+{
+"id": "p2b",
+"who": "PENN",
+"text": "The police are looking into it.",
+"gap": 0.3
+},
+{
+"id": "p3",
+"who": "PENN",
+"text": "And in 1975, my mom started a game of hide and seek.",
+"gap": 0.35
+},
+{
+"id": "p3b",
+"who": "PENN",
+"text": "She's still hiding. She raised me from a bush.",
+"gap": 0.35
+},
+{
+"id": "n1",
+"who": "PENN",
+"text": "I'm Penny. I'm 34. I skipped ten.",
+"gap": 0.35
+},
+{
+"id": "n2",
+"who": "PENN",
+"text": "I'd just like to have dinner with my mom. Indoors.",
+"gap": 0.3
+},
+{
+"id": "a1",
+"who": "PENN",
+"text": "So I went and found her.",
+"gap": 0.35
+},
+{
+"id": "a1b",
+"who": "BETS",
+"text": "That's nice, honey. You're not it.",
+"gap": 0.4
+},
+{
+"id": "a2",
+"who": "PENN",
+"text": "So I counted to ten myself. In French.",
+"gap": 0.4
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "Who's counting?",
+"gap": 0.3,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "a2b",
+"who": "PENN",
+"text": "We have a guy who speaks French.",
+"gap": 0.35
+},
+{
+"id": "a3",
+"who": "PENN",
+"text": "So I drove to the next town and bought a ten.",
+"gap": 0.4
+},
+{
+"id": "a3b",
+"who": "PENN",
+"text": "At the border, they took the one.",
+"gap": 0.35
+},
+{
+"id": "a3c",
+"who": "PENN",
+"text": "I still have the zero.",
+"gap": 0.5
+},
+{
+"id": "t0",
+"who": "PENN",
+"text": "That night, I sat down next to the old man at the lamp post.",
+"gap": 0.6
+},
+{
+"id": "t1",
+"who": "PENN",
+"text": "He's always there. I always thought he was crying.",
+"gap": 0.3
+},
+{
+"id": "b1",
+"who": "PENN",
+"text": "Are you okay?",
+"gap": 0.6
+},
+{
+"id": "b2",
+"who": "TEDY",
+"text": "Nine.",
+"gap": 0.9
+},
+{
+"id": "b3",
+"who": "PENN",
+"text": "Nine what?",
+"gap": 0.7
+},
+{
+"id": "b4",
+"who": "TEDY",
+"text": "I'm counting. I'm it.",
+"gap": 0.5
+},
+{
+"id": "b5",
+"who": "TEDY",
+"text": "It was the last day of summer.",
+"gap": 0.8
+},
+{
+"id": "b5b",
+"who": "TEDY",
+"text": "My best friend was moving away in the morning.",
+"gap": 0.3
+},
+{
+"id": "b6",
+"who": "TEDY",
+"text": "I got to nine. And I thought, if I say ten, it's over.",
+"gap": 0.5
+},
+{
+"id": "b7",
+"who": "PENN",
+"text": "And the whole town stopped counting. So he wouldn't lose his place.",
+"gap": 0.6
+},
+{
+"id": "b9",
+"who": "TEDY",
+"text": "She's long gone by now.",
+"gap": 0.6
+},
+{
+"id": "b10",
+"who": "PENN",
+"text": "Teddy. She never moved.",
+"gap": 0.7
+},
+{
+"id": "b11",
+"who": "PENN",
+"text": "They couldn't find her.",
+"gap": 0.6
+},
+{
+"id": "b12",
+"who": "PENN",
+"text": "You can't find anybody if you stop at nine.",
+"gap": 1.1
+},
+{
+"id": "b13",
+"who": "TEDY",
+"text": "Ten.",
+"gap": 1.5
+},
+{
+"id": "b14",
+"who": "TEDY",
+"text": "Ready or not, here I come.",
+"gap": 0.9
+},
+{
+"id": "r1",
+"who": "PENN",
+"text": "It took him four seconds.",
+"gap": 0.6
+},
+{
+"id": "r2",
+"who": "TEDY",
+"text": "Found you.",
+"gap": 0.9
+},
+{
+"id": "r3",
+"who": "BETS",
+"text": "What took you so long?",
+"gap": 0.7
+},
+{
+"id": "r4",
+"who": "TEDY",
+"text": "Who's counting?",
+"gap": 0.8
+},
+{
+"id": "s1",
+"who": "PENN",
+"text": "In the morning, they changed the sign. They used my zero.",
+"gap": 0.95
+},
+{
+"id": "q1",
+"who": "PENN",
+"text": "The champion lost. He's never felt better.",
+"gap": 0.4
+},
+{
+"id": "q2",
+"who": "PENN",
+"text": "The baby was cleared. Now they're looking at the fingers.",
+"gap": 0.35
+},
+{
+"id": "q3",
+"who": "PENN",
+"text": "And my mom finally came inside for dinner.",
+"gap": 0.4
+},
+{
+"id": "q3b",
+"who": "PENN",
+"text": "She brought the bush.",
+"gap": 0.4
+},
+{
+"id": "z1",
+"who": "PENN",
+"text": "After dinner, everybody wanted to play one more game.",
+"gap": 0.5
+},
+{
+"id": "z2",
+"who": "PENN",
+"text": "We've been hiding for nine days.",
+"gap": 0.35
+},
+{
+"id": "z3",
+"who": "PENN",
+"text": "Wait.",
+"gap": 0.7
+},
+{
+"id": "c5",
+"who": "TOWN",
+"text": "Who's counting?",
+"gap": 0.5,
+"crowd": 1,
+"shout": 1,
+"tail": 1.6
+}
+]

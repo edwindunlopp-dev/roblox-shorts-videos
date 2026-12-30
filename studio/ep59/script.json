@@ -1,0 +1,281 @@
+[
+{
+"id": "rule",
+"who": "LYLE",
+"text": "In this town, nobody is allowed to sit down.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "Everybody up!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "p1",
+"who": "LYLE",
+"text": "Our cowboy walks next to his horse.",
+"gap": 0.2
+},
+{
+"id": "p2",
+"who": "LYLE",
+"text": "My neighbor bought a couch in March.",
+"gap": 0.3
+},
+{
+"id": "p2b",
+"who": "LYLE",
+"text": "He stands on it.",
+"gap": 0.2
+},
+{
+"id": "p3",
+"who": "LYLE",
+"text": "And the hens can't sit on their eggs.",
+"gap": 0.3
+},
+{
+"id": "p3b",
+"who": "LYLE",
+"text": "They hover.",
+"gap": 0.25
+},
+{
+"id": "s0",
+"who": "LYLE",
+"text": "It's been twenty six years. Nobody remembers why.",
+"gap": 0.5
+},
+{
+"id": "n1",
+"who": "LYLE",
+"text": "I'm Lyle. I'm 34. I'm a lifeguard.",
+"gap": 0.3
+},
+{
+"id": "n2",
+"who": "LYLE",
+"text": "I have a chair. I hear it's very nice.",
+"gap": 0.25
+},
+{
+"id": "n3",
+"who": "LYLE",
+"text": "My feet hurt. And my hands, for some reason.",
+"gap": 0.3
+},
+{
+"id": "a1",
+"who": "LYLE",
+"text": "First, I leaned. A little lower every day.",
+"gap": 0.35
+},
+{
+"id": "a1b",
+"who": "COP",
+"text": "That's a sit.",
+"gap": 0.4
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "Everybody up!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "a2",
+"who": "LYLE",
+"text": "So I sat on a stool, in very long pants.",
+"gap": 0.3
+},
+{
+"id": "a2b",
+"who": "LYLE",
+"text": "It was perfect. Until somebody needed something off a shelf.",
+"gap": 0.25
+},
+{
+"id": "a3",
+"who": "LYLE",
+"text": "So I walked forty miles into the desert, where nobody could see me.",
+"gap": 0.4
+},
+{
+"id": "a3b",
+"who": "LYLE",
+"text": "And I sat down.",
+"gap": 0.35
+},
+{
+"id": "a3c",
+"who": "LYLE",
+"text": "It was a cactus.",
+"gap": 0.8
+},
+{
+"id": "c3",
+"who": "TOWN",
+"text": "Everybody up!",
+"gap": 0.5,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "a3d",
+"who": "LYLE",
+"text": "I was already up.",
+"gap": 0.25
+},
+{
+"id": "t0",
+"who": "LYLE",
+"text": "That night, I went to the old theater. Four hundred seats. Like new.",
+"gap": 0.5
+},
+{
+"id": "t1",
+"who": "LYLE",
+"text": "The only other person there was Irene. She works backstage.",
+"gap": 0.3
+},
+{
+"id": "b1",
+"who": "LYLE",
+"text": "I was in a play here once. I was eight. I was a tree.",
+"gap": 0.35
+},
+{
+"id": "b2",
+"who": "LYLE",
+"text": "And at the end, the whole town stood up and clapped.",
+"gap": 0.3
+},
+{
+"id": "b3",
+"who": "LYLE",
+"text": "And nobody wanted to be the first one to sit down.",
+"gap": 0.3
+},
+{
+"id": "b4",
+"who": "LYLE",
+"text": "That was twenty six years ago.",
+"gap": 0.8
+},
+{
+"id": "b5",
+"who": "LYLE",
+"text": "Oh, no. It was me.",
+"gap": 0.7
+},
+{
+"id": "b6",
+"who": "IREN",
+"text": "You were a very good tree.",
+"gap": 0.5
+},
+{
+"id": "b7",
+"who": "LYLE",
+"text": "Then I saw the old picture.",
+"gap": 0.6
+},
+{
+"id": "b8",
+"who": "LYLE",
+"text": "In act one, a rope broke. So Irene held up the moon. By hand. The whole play.",
+"gap": 0.35
+},
+{
+"id": "b9",
+"who": "LYLE",
+"text": "And at the end, the scenery fell down.",
+"gap": 0.35
+},
+{
+"id": "b9b",
+"who": "LYLE",
+"text": "And everybody saw her.",
+"gap": 0.4
+},
+{
+"id": "b10",
+"who": "LYLE",
+"text": "Irene. They weren't clapping for the tree.",
+"gap": 0.7
+},
+{
+"id": "b11",
+"who": "IREN",
+"text": "I thought they were all leaving.",
+"gap": 0.8
+},
+{
+"id": "b11b",
+"who": "IREN",
+"text": "So I got the lights.",
+"gap": 0.4
+},
+{
+"id": "b12",
+"who": "LYLE",
+"text": "So I got the lights.",
+"gap": 0.8
+},
+{
+"id": "b13",
+"who": "IREN",
+"text": "Thank you. You can sit down now.",
+"gap": 2.4
+},
+{
+"id": "q1",
+"who": "LYLE",
+"text": "The cowboy got on his horse. He's afraid of heights.",
+"gap": 3.2
+},
+{
+"id": "q2",
+"who": "LYLE",
+"text": "My neighbor sat down on his couch. We can't find him.",
+"gap": 0.3
+},
+{
+"id": "q3",
+"who": "LYLE",
+"text": "The hens landed. One egg finally hatched. He's twenty six.",
+"gap": 0.3
+},
+{
+"id": "z1",
+"who": "LYLE",
+"text": "And my chair? It is very nice.",
+"gap": 0.35
+},
+{
+"id": "z2",
+"who": "LYLE",
+"text": "Even Irene sat down.",
+"gap": 0.35
+},
+{
+"id": "z3",
+"who": "LYLE",
+"text": "She let go of the moon.",
+"gap": 0.45
+},
+{
+"id": "c5",
+"who": "TOWN",
+"text": "Everybody up!",
+"gap": 1.5,
+"crowd": 1,
+"shout": 1,
+"tail": 1.3
+}
+]

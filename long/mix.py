@@ -33,13 +33,13 @@ for i,(q,m) in enumerate(zip(I,tm['items'])):
         elif n in('steps','steps2','slowsteps'):
             g={'steps':.36,'steps2':.21,'slowsteps':.55}[n];x=t0+d
             while x<t1-.1:put(fx,x,step(.8+.4*R.random()),1.2 if n!='steps2' else .9,.1*(R.random()-.5));x+=g
-        elif n in('rush','furnace','rain','deep','engine','wind','waves','fire','rocket','hum','static','fluoro','deepspace','jingle','siren','stampede','stream','crickets6'):
+        elif n in('rush','furnace','rain','deep','engine','wind','waves','fire','rocket','hum','static','fluoro','deepspace','jingle','siren','stampede','stream','crickets6','projector8','antsteps8'):
             s=FX[n]();s=np.tile(s,4)[:int((t1-t0+.3)*SR)] if t1-t0>len(s)/SR else s[:int((t1-t0+.3)*SR)];put(fx,t0+d,env(s,.12,.3))
         else:put(fx,t0+d,FX[n](),1,.25*(R.random()-.5))
 cuts.append((T,'stop'))
 for (a,n),(b,_) in zip(cuts,cuts[1:]):
     if n=='stop':continue
-    s=cue(n,b-a);L=s;put(mu,a,L,{'march':.62,'tense':.8,'chase':.85,'tense2':.8,'chase2':.8,'plan':.8,'plan2':.8,'finale2':.85,'hero':.75,'heroFull':.9,'burn':.95,'control':.8,'action':.8,'jband':.95,'caper2':.85,'hold':.7,'drumroll':.7,'zero':1.0,'war6':.9,'charge6':.95,'sun6':.9,'joy6':1.0,'duet6':1.0,'hope6':.95,'hush6':.7,'tip6':.75,'silent6':.6,'case7':.8,'dread7':.8,'tea7':.75,'jail7':.75,'jail7s':.75,'party7':1.0,'party7hit':1.0,'solve7':.95,'dark7':.7}.get(n,1))
+    s=cue(n,b-a);L=s;put(mu,a,L,{'march':.62,'tense':.8,'chase':.85,'tense2':.8,'chase2':.8,'plan':.8,'plan2':.8,'finale2':.85,'hero':.75,'heroFull':.9,'burn':.95,'control':.8,'action':.8,'jband':.95,'caper2':.85,'hold':.7,'drumroll':.7,'zero':1.0,'war6':.9,'charge6':.95,'sun6':.9,'joy6':1.0,'duet6':1.0,'hope6':.95,'hush6':.7,'tip6':.75,'silent6':.6,'case7':.8,'dread7':.8,'tea7':.75,'jail7':.75,'jail7s':.75,'party7':1.0,'party7hit':1.0,'solve7':.95,'dark7':.7,'hush8':.7,'desk8':.65,'dol8':.7,'fuss8':.75,'ants8':.7,'hare8':.8,'race8':.95,'final8':1.0,'sport8':1.0}.get(n,1))
 # small room for effects and music
 ir=np.exp(-tt(.9)*7)*nz(.9);ir=lp(ir,4200);ir/=np.sqrt((ir**2).sum())
 for b,w in((fx,.1),(mu,.2)):

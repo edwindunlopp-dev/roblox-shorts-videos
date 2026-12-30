@@ -1,0 +1,280 @@
+[
+{
+"id": "rule",
+"who": "FAYE",
+"text": "In this town, nobody is allowed to hold hands.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "People can see!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1,
+"cg": 0.18
+},
+{
+"id": "p1",
+"who": "FAYE",
+"text": "Our fortune teller reads feet.",
+"gap": 0.2
+},
+{
+"id": "p1b",
+"who": "FORT",
+"text": "I see... an athlete.",
+"gap": 0.35
+},
+{
+"id": "p2",
+"who": "FAYE",
+"text": "We arm wrestle by mail.",
+"gap": 0.35
+},
+{
+"id": "p3",
+"who": "FAYE",
+"text": "And two otters at the zoo fell asleep holding hands.",
+"gap": 0.45
+},
+{
+"id": "p3b",
+"who": "FAYE",
+"text": "They got six months. Separate cells.",
+"gap": 0.3
+},
+{
+"id": "n1",
+"who": "FAYE",
+"text": "I'm Faye. I'm 34. I'm getting married on Saturday.",
+"gap": 0.4
+},
+{
+"id": "n2",
+"who": "FAYE",
+"text": "This is Doug. We wave.",
+"gap": 0.3
+},
+{
+"id": "n3",
+"who": "FAYE",
+"text": "I'd just like to hold his hand. Once. Before the wedding.",
+"gap": 0.35
+},
+{
+"id": "d1",
+"who": "FAYE",
+"text": "That's my dad. He painted the sign.",
+"gap": 0.4
+},
+{
+"id": "d2",
+"who": "FAYE",
+"text": "He walks like he lost a bucket.",
+"gap": 0.25
+},
+{
+"id": "a1",
+"who": "FAYE",
+"text": "First, Doug and I each held one end of a stick.",
+"gap": 0.45
+},
+{
+"id": "a1b",
+"who": "FAYE",
+"text": "They got us a longer stick.",
+"gap": 0.35
+},
+{
+"id": "a2",
+"who": "FAYE",
+"text": "So we tried it in the dark.",
+"gap": 0.55
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "People can see!",
+"gap": 0.55,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "a2b",
+"who": "FAYE",
+"text": "That was a cop.",
+"gap": 0.3
+},
+{
+"id": "a3",
+"who": "FAYE",
+"text": "So we got arrested on purpose. They handcuff people together.",
+"gap": 0.45
+},
+{
+"id": "a3b",
+"who": "FAYE",
+"text": "I got an otter.",
+"gap": 0.4
+},
+{
+"id": "t0",
+"who": "FAYE",
+"text": "That night, my dad picked me up, and we walked home.",
+"gap": 0.7
+},
+{
+"id": "t1",
+"who": "FAYE",
+"text": "At the corner, he put his hand out. Like always.",
+"gap": 0.35
+},
+{
+"id": "b1",
+"who": "FAYE",
+"text": "Dad. What's with the bucket?",
+"gap": 0.7
+},
+{
+"id": "b2",
+"who": "DADF",
+"text": "What bucket?",
+"gap": 0.4
+},
+{
+"id": "b3",
+"who": "FAYE",
+"text": "Your hand.",
+"gap": 0.45
+},
+{
+"id": "b4",
+"who": "DADF",
+"text": "Oh. That's just where yours was.",
+"gap": 0.8
+},
+{
+"id": "b5",
+"who": "DADF",
+"text": "First day of sixth grade. This corner.",
+"gap": 0.8
+},
+{
+"id": "b6",
+"who": "KIDF",
+"text": "Dad. People can see.",
+"gap": 0.55
+},
+{
+"id": "b7",
+"who": "DADF",
+"text": "So I let go.",
+"gap": 0.9
+},
+{
+"id": "b8",
+"who": "DADF",
+"text": "Then I went home and painted the sign.",
+"gap": 0.5
+},
+{
+"id": "b9",
+"who": "FAYE",
+"text": "I was eleven, Dad.",
+"gap": 0.7
+},
+{
+"id": "b10",
+"who": "DADF",
+"text": "I know. It was easier if it was the law.",
+"gap": 0.6
+},
+{
+"id": "b11",
+"who": "FAYE",
+"text": "So I took his hand.",
+"gap": 1.3
+},
+{
+"id": "b11b",
+"who": "FAYE",
+"text": "It was still too low. I bent my knees.",
+"gap": 0.45
+},
+{
+"id": "b12",
+"who": "DADF",
+"text": "People can see.",
+"gap": 0.8
+},
+{
+"id": "b13",
+"who": "FAYE",
+"text": "Good.",
+"gap": 0.7
+},
+{
+"id": "s1",
+"who": "FAYE",
+"text": "In the morning, he fixed the sign.",
+"gap": 0.9
+},
+{
+"id": "s2",
+"who": "FAYE",
+"text": "This time, there was a bucket.",
+"gap": 0.3
+},
+{
+"id": "q1",
+"who": "FAYE",
+"text": "The fortune teller's back to hands. She says feet were more honest.",
+"gap": 0.4
+},
+{
+"id": "q2",
+"who": "FAYE",
+"text": "The arm wrestling final is on day three. Nobody's pushing.",
+"gap": 0.35
+},
+{
+"id": "q3",
+"who": "FAYE",
+"text": "They let the otters out. They went back for the cop.",
+"gap": 0.35
+},
+{
+"id": "w1",
+"who": "FAYE",
+"text": "And on Saturday, my dad walked me down the aisle.",
+"gap": 0.45
+},
+{
+"id": "w2",
+"who": "FAYE",
+"text": "We went around four times.",
+"gap": 0.4
+},
+{
+"id": "z1",
+"who": "FAYE",
+"text": "Now the whole town holds hands. All day.",
+"gap": 0.5
+},
+{
+"id": "z2",
+"who": "FAYE",
+"text": "It's beautiful. My nose itches.",
+"gap": 0.35
+},
+{
+"id": "c5",
+"who": "TOWN",
+"text": "People can see!",
+"gap": 0.9,
+"crowd": 1,
+"shout": 1,
+"tail": 1.6
+}
+]

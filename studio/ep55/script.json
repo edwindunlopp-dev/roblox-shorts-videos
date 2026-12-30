@@ -1,0 +1,355 @@
+[
+ {
+  "id": "rule",
+  "who": "MARC",
+  "text": "In this town, nobody is allowed to fix anything.",
+  "gap": 0.05,
+  "sp": 1.27
+ },
+ {
+  "id": "c1",
+  "who": "TOWN",
+  "text": "It's always done that!",
+  "gap": 0.3,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "p1",
+  "who": "MARC",
+  "text": "In 2010, the town clock went ding.",
+  "gap": 0.2,
+  "sp": 1.27
+ },
+ {
+  "id": "p1b",
+  "who": "MARC",
+  "text": "We're still waiting for the dong.",
+  "gap": 1.0,
+  "sp": 1.27
+ },
+ {
+  "id": "p2",
+  "who": "MARC",
+  "text": "The elevator at work only goes to Kevin's house.",
+  "gap": 0.4,
+  "sp": 1.27
+ },
+ {
+  "id": "p2b",
+  "who": "MARC",
+  "text": "He's been very nice about it.",
+  "gap": 0.4,
+  "sp": 1.27
+ },
+ {
+  "id": "p3",
+  "who": "MARC",
+  "text": "The vending machine ate my dollar.",
+  "gap": 0.35,
+  "sp": 1.27
+ },
+ {
+  "id": "p3b",
+  "who": "MARC",
+  "text": "Then it ate my boss.",
+  "gap": 0.4,
+  "sp": 1.27
+ },
+ {
+  "id": "c2",
+  "who": "TOWN",
+  "text": "It's always done that!",
+  "gap": 0.3,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "n1",
+  "who": "MARC",
+  "text": "I'm Marcy. I'm 34. At eighteen, I moved out.",
+  "gap": 0.4,
+  "sp": 1.27
+ },
+ {
+  "id": "n1b",
+  "who": "MARC",
+  "text": "I went pretty far.",
+  "gap": 0.25,
+  "sp": 1.27
+ },
+ {
+  "id": "n2",
+  "who": "MARC",
+  "text": "But every night, at eleven, something squeaks.",
+  "gap": 0.4,
+  "sp": 1.27
+ },
+ {
+  "id": "n3",
+  "who": "MARC",
+  "text": "I'd just like to fix it, and get some sleep.",
+  "gap": 1.1,
+  "sp": 1.27
+ },
+ {
+  "id": "a1",
+  "who": "MARC",
+  "text": "So I told the town about the squeak.",
+  "gap": 0.4,
+  "sp": 1.27
+ },
+ {
+  "id": "a1b",
+  "who": "MARC",
+  "text": "They sent Dennis.",
+  "gap": 0.3,
+  "sp": 1.27
+ },
+ {
+  "id": "d1",
+  "who": "DENN",
+  "text": "Better?",
+  "gap": 1.3
+ },
+ {
+  "id": "a2",
+  "who": "MARC",
+  "text": "So I oiled everything in the house.",
+  "gap": 0.5,
+  "sp": 1.27
+ },
+ {
+  "id": "a2b",
+  "who": "MARC",
+  "text": "Everything.",
+  "gap": 0.35,
+  "sp": 1.27
+ },
+ {
+  "id": "a2c",
+  "who": "MARC",
+  "text": "I got to work in nine seconds.",
+  "gap": 0.75,
+  "sp": 1.27
+ },
+ {
+  "id": "a3",
+  "who": "MARC",
+  "text": "So I took the house apart, and I checked every board.",
+  "gap": 0.9,
+  "sp": 1.27
+ },
+ {
+  "id": "c3",
+  "who": "TOWN",
+  "text": "It's always done that!",
+  "gap": 0.3,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "a3b",
+  "who": "MARC",
+  "text": "Eleven o'clock.",
+  "gap": 0.6,
+  "sp": 1.27
+ },
+ {
+  "id": "a3c",
+  "who": "MARC",
+  "text": "It wasn't my house.",
+  "gap": 1.3,
+  "sp": 1.27
+ },
+ {
+  "id": "b1",
+  "who": "MARC",
+  "text": "So I went next door. And my dad was on the stairs, in the dark.",
+  "gap": 0.6,
+  "sp": 1.27
+ },
+ {
+  "id": "b2",
+  "who": "MARC",
+  "text": "What was that?",
+  "gap": 1.0,
+  "sp": 1.16
+ },
+ {
+  "id": "f1",
+  "who": "FRNK",
+  "text": "It's always done that.",
+  "gap": 0.5,
+  "sp": 1.06
+ },
+ {
+  "id": "f2",
+  "who": "FRNK",
+  "text": "Your mom could never fall asleep until she heard this stair.",
+  "gap": 0.7,
+  "sp": 1.06
+ },
+ {
+  "id": "f2b",
+  "who": "FRNK",
+  "text": "It meant you were home.",
+  "gap": 0.35,
+  "sp": 1.06
+ },
+ {
+  "id": "b4",
+  "who": "MARC",
+  "text": "Dad. I moved out.",
+  "gap": 0.5,
+  "sp": 1.16
+ },
+ {
+  "id": "f3",
+  "who": "FRNK",
+  "text": "The first night, she just lay there.",
+  "gap": 0.4,
+  "sp": 1.06
+ },
+ {
+  "id": "f3b",
+  "who": "FRNK",
+  "text": "So at eleven, I went down and stepped on it.",
+  "gap": 0.35,
+  "sp": 1.06
+ },
+ {
+  "id": "f3c",
+  "who": "FRNK",
+  "text": "And she went right to sleep.",
+  "gap": 0.9,
+  "sp": 1.06
+ },
+ {
+  "id": "b5",
+  "who": "MARC",
+  "text": "For sixteen years?",
+  "gap": 0.5,
+  "sp": 1.16
+ },
+ {
+  "id": "f4",
+  "who": "FRNK",
+  "text": "You've been home by eleven every night.",
+  "gap": 0.45,
+  "sp": 1.06
+ },
+ {
+  "id": "b6",
+  "who": "MARC",
+  "text": "And the rule?",
+  "gap": 0.6,
+  "sp": 1.16
+ },
+ {
+  "id": "f5",
+  "who": "FRNK",
+  "text": "Your uncle Phil bought a hammer.",
+  "gap": 0.45,
+  "sp": 1.06
+ },
+ {
+  "id": "b7",
+  "who": "MARC",
+  "text": "Dad. I used to sneak in.",
+  "gap": 0.7,
+  "sp": 1.16
+ },
+ {
+  "id": "b7b",
+  "who": "MARC",
+  "text": "I always skipped that stair.",
+  "gap": 0.35,
+  "sp": 1.16
+ },
+ {
+  "id": "f6",
+  "who": "FRNK",
+  "text": "Then who was she listening for?",
+  "gap": 0.9,
+  "sp": 1.06
+ },
+ {
+  "id": "m1",
+  "who": "MOMM",
+  "text": "Frank? Are you coming to bed?",
+  "gap": 1.0
+ },
+ {
+  "id": "b8",
+  "who": "MARC",
+  "text": "She was never waiting for me.",
+  "gap": 2.3,
+  "sp": 1.27
+ },
+ {
+  "id": "s1",
+  "who": "MARC",
+  "text": "In the morning, they fixed the sign.",
+  "gap": 0.9,
+  "sp": 1.27
+ },
+ {
+  "id": "q1",
+  "who": "MARC",
+  "text": "The elevator goes to the third floor now.",
+  "gap": 0.4,
+  "sp": 1.27
+ },
+ {
+  "id": "q1b",
+  "who": "MARC",
+  "text": "Kevin misses us.",
+  "gap": 0.35,
+  "sp": 1.27
+ },
+ {
+  "id": "q2",
+  "who": "MARC",
+  "text": "My boss got stuck on the way down.",
+  "gap": 0.4,
+  "sp": 1.27
+ },
+ {
+  "id": "q2b",
+  "who": "MARC",
+  "text": "So we bought another boss.",
+  "gap": 0.35,
+  "sp": 1.27
+ },
+ {
+  "id": "q3",
+  "who": "MARC",
+  "text": "And Uncle Phil rebuilt my house.",
+  "gap": 0.8,
+  "sp": 1.27
+ },
+ {
+  "id": "z1",
+  "who": "MARC",
+  "text": "And that night, at eleven, I heard it.",
+  "gap": 0.7,
+  "sp": 1.27
+ },
+ {
+  "id": "z2",
+  "who": "MARC",
+  "text": "Best sleep of my life.",
+  "gap": 1.3,
+  "sp": 1.27
+ },
+ {
+  "id": "c4",
+  "who": "TOWN",
+  "text": "It's never done that!",
+  "gap": 1.7,
+  "crowd": 1,
+  "shout": 1,
+  "tail": 1.4
+ }
+]

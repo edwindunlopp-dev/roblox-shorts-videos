@@ -1,0 +1,368 @@
+[
+ {
+  "id": "rule",
+  "who": "MITC",
+  "text": "In this town, nobody is allowed to get out of line.",
+  "gap": 0.05,
+  "sp": 1.27
+ },
+ {
+  "id": "c1",
+  "who": "TOWN",
+  "text": "There's a line!",
+  "gap": 0.15,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "p1",
+  "who": "MITC",
+  "text": "My neighbor was clean-shaven when he got in line.",
+  "gap": 0.2,
+  "sp": 1.27
+ },
+ {
+  "id": "p1b",
+  "who": "MITC",
+  "text": "His beard is nine people back.",
+  "gap": 0.3,
+  "sp": 1.27
+ },
+ {
+  "id": "p2",
+  "who": "MITC",
+  "text": "When the bakery caught fire, the fire truck came right away.",
+  "gap": 0.35,
+  "sp": 1.27
+ },
+ {
+  "id": "p2b",
+  "who": "MITC",
+  "text": "It's behind Linda.",
+  "gap": 0.45,
+  "sp": 1.27
+ },
+ {
+  "id": "p3",
+  "who": "MITC",
+  "text": "And a lady had a baby, right here in line.",
+  "gap": 0.4,
+  "sp": 1.27
+ },
+ {
+  "id": "p3b",
+  "who": "MITC",
+  "text": "He had to go to the back.",
+  "gap": 0.45,
+  "sp": 1.27
+ },
+ {
+  "id": "c2",
+  "who": "TOWN",
+  "text": "There's a line!",
+  "gap": 0.25,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "n1",
+  "who": "MITC",
+  "text": "I'm Mitch. I'm 34. Eleven years ago, I was on a first date.",
+  "gap": 0.45,
+  "sp": 1.27
+ },
+ {
+  "id": "n3",
+  "who": "MITC",
+  "text": "Annie said, hold my spot. I'll get us sandwiches.",
+  "gap": 0.3,
+  "sp": 1.27
+ },
+ {
+  "id": "n4",
+  "who": "MITC",
+  "text": "I'd just like to go look for her.",
+  "gap": 0.7,
+  "sp": 1.27
+ },
+ {
+  "id": "a1",
+  "who": "MITC",
+  "text": "So I put a cardboard me in my spot.",
+  "gap": 0.4,
+  "sp": 1.27
+ },
+ {
+  "id": "c3",
+  "who": "TOWN",
+  "text": "There's a line!",
+  "gap": 0.3,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "a1b",
+  "who": "MITC",
+  "text": "They made me stand behind it.",
+  "gap": 0.35,
+  "sp": 1.27
+ },
+ {
+  "id": "a2",
+  "who": "MITC",
+  "text": "So I took the line with me.",
+  "gap": 0.45,
+  "sp": 1.27
+ },
+ {
+  "id": "a2b",
+  "who": "MITC",
+  "text": "We looked at the beach. We looked at a wedding.",
+  "gap": 0.35,
+  "sp": 1.27
+ },
+ {
+  "id": "a2c",
+  "who": "MITC",
+  "text": "She wasn't there. We're in all the photos.",
+  "gap": 0.35,
+  "sp": 1.27
+ },
+ {
+  "id": "a3",
+  "who": "MITC",
+  "text": "So I whispered a message up the line.",
+  "gap": 0.45,
+  "sp": 1.27
+ },
+ {
+  "id": "w1",
+  "who": "MITC",
+  "text": "Tell Annie I'm still here.",
+  "gap": 0.35,
+  "sp": 1.27
+ },
+ {
+  "id": "a3b",
+  "who": "MITC",
+  "text": "Nine months later, it came back around.",
+  "gap": 0.6,
+  "sp": 1.27
+ },
+ {
+  "id": "w2",
+  "who": "LADQ",
+  "text": "Tell Danny he's a reindeer.",
+  "gap": 0.35
+ },
+ {
+  "id": "d1",
+  "who": "DANN",
+  "text": "Huh.",
+  "gap": 0.7
+ },
+ {
+  "id": "t0",
+  "who": "MITC",
+  "text": "Every day, somebody passes me a sandwich.",
+  "gap": 0.7,
+  "sp": 1.27
+ },
+ {
+  "id": "t1",
+  "who": "MITC",
+  "text": "That night, I looked inside.",
+  "gap": 0.35,
+  "sp": 1.27
+ },
+ {
+  "id": "t2",
+  "who": "MITC",
+  "text": "Somebody takes out the pickles.",
+  "gap": 0.55,
+  "sp": 1.27
+ },
+ {
+  "id": "t3",
+  "who": "MITC",
+  "text": "I only ever told one person I hate pickles.",
+  "gap": 0.5,
+  "sp": 1.27
+ },
+ {
+  "id": "t4",
+  "who": "MITC",
+  "text": "In eleven years, I had never turned around.",
+  "gap": 0.6,
+  "sp": 1.27
+ },
+ {
+  "id": "b1",
+  "who": "MITC",
+  "text": "Annie?",
+  "gap": 1.1,
+  "sp": 1.05
+ },
+ {
+  "id": "b2",
+  "who": "ANNI",
+  "text": "Hi, Mitch.",
+  "gap": 0.8
+ },
+ {
+  "id": "b3",
+  "who": "ANNI",
+  "text": "I came back with the sandwiches. And there was a line.",
+  "gap": 0.7
+ },
+ {
+  "id": "b4",
+  "who": "MITC",
+  "text": "It's four people.",
+  "gap": 0.5,
+  "sp": 1.05
+ },
+ {
+  "id": "b5",
+  "who": "ANNI",
+  "text": "You looked like you were waiting for somebody.",
+  "gap": 0.6
+ },
+ {
+  "id": "b6",
+  "who": "MITC",
+  "text": "I was.",
+  "gap": 0.8,
+  "sp": 1.05
+ },
+ {
+  "id": "b7",
+  "who": "ANNI",
+  "text": "I did get your message.",
+  "gap": 0.7
+ },
+ {
+  "id": "b7b",
+  "who": "DANN",
+  "text": "It's been a good year.",
+  "gap": 0.4
+ },
+ {
+  "id": "g1",
+  "who": "MITC",
+  "text": "What is this line even for?",
+  "gap": 0.7,
+  "sp": 1.05
+ },
+ {
+  "id": "g2",
+  "who": "ANNI",
+  "text": "I thought you knew. You're at the front.",
+  "gap": 0.5
+ },
+ {
+  "id": "g3",
+  "who": "MITC",
+  "text": "It was a circle.",
+  "gap": 0.9,
+  "sp": 1.27
+ },
+ {
+  "id": "g4",
+  "who": "MITC",
+  "text": "There was never a line. We were just standing there.",
+  "gap": 0.7,
+  "sp": 1.27
+ },
+ {
+  "id": "g5",
+  "who": "MITC",
+  "text": "Neither one of us wanted to go home.",
+  "gap": 0.3,
+  "sp": 1.27
+ },
+ {
+  "id": "g6",
+  "who": "DANN",
+  "text": "Excuse me. Is this the line?",
+  "gap": 0.6
+ },
+ {
+  "id": "g7",
+  "who": "MITC",
+  "text": "And I said, I guess so.",
+  "gap": 0.45,
+  "sp": 1.27
+ },
+ {
+  "id": "r1",
+  "who": "MITC",
+  "text": "So I got out of line.",
+  "gap": 1.1,
+  "sp": 1.27
+ },
+ {
+  "id": "r2",
+  "who": "MITC",
+  "text": "It was four steps.",
+  "gap": 1.3,
+  "sp": 1.27
+ },
+ {
+  "id": "s1",
+  "who": "MITC",
+  "text": "In the morning, they changed the sign.",
+  "gap": 1.1,
+  "sp": 1.27
+ },
+ {
+  "id": "q1",
+  "who": "MITC",
+  "text": "The fire truck got to the bakery. Everything was toast.",
+  "gap": 0.45,
+  "sp": 1.27
+ },
+ {
+  "id": "q2",
+  "who": "MITC",
+  "text": "My neighbor finally shaved. There were three people in there.",
+  "gap": 0.35,
+  "sp": 1.27
+ },
+ {
+  "id": "q3",
+  "who": "MITC",
+  "text": "And the baby got to the front. We all work for him now.",
+  "gap": 0.35,
+  "sp": 1.27
+ },
+ {
+  "id": "z1",
+  "who": "MITC",
+  "text": "And I finally walked Annie home.",
+  "gap": 0.5,
+  "sp": 1.27
+ },
+ {
+  "id": "z2",
+  "who": "MITC",
+  "text": "Neither one of us wanted to say goodnight.",
+  "gap": 0.3,
+  "sp": 1.27
+ },
+ {
+  "id": "z3",
+  "who": "DANN",
+  "text": "Is this the line?",
+  "gap": 0.8
+ },
+ {
+  "id": "c4",
+  "who": "TOWN",
+  "text": "There's a line!",
+  "gap": 0.75,
+  "crowd": 1,
+  "shout": 1,
+  "tail": 1.5
+ }
+]

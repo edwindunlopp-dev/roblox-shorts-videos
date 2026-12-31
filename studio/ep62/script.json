@@ -1,0 +1,310 @@
+[
+{
+"id": "rule",
+"who": "EDDI",
+"text": "In this town, nobody is allowed to step on a crack.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "Watch your step!",
+"gap": 0.15,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "p1",
+"who": "EDDI",
+"text": "My neighbor's driveway cracked in 2011.",
+"gap": 0.25
+},
+{
+"id": "p1b",
+"who": "EDDI",
+"text": "He still lives in the car.",
+"gap": 0.2
+},
+{
+"id": "p2",
+"who": "EDDI",
+"text": "Our mailman can jump eleven feet.",
+"gap": 0.3
+},
+{
+"id": "p3",
+"who": "EDDI",
+"text": "And my cousin got married on the only good tile.",
+"gap": 0.3
+},
+{
+"id": "p3b",
+"who": "EDDI",
+"text": "It was a big wedding.",
+"gap": 0.3
+},
+{
+"id": "n1",
+"who": "EDDI",
+"text": "I'm Eddie. I'm 34. And the rule is kind of my fault.",
+"gap": 0.45
+},
+{
+"id": "n2",
+"who": "EDDI",
+"text": "When I was ten, I stepped on a crack.",
+"gap": 0.3
+},
+{
+"id": "n2x",
+"who": "EDDI",
+"text": "And my mom's back went out.",
+"gap": 0.25
+},
+{
+"id": "n2b",
+"who": "EDDI",
+"text": "It never came back.",
+"gap": 0.25
+},
+{
+"id": "n3",
+"who": "MUMA",
+"text": "Nice shoes, Frank.",
+"gap": 0.35
+},
+{
+"id": "n3b",
+"who": "EDDI",
+"text": "She knows everybody by their shoes.",
+"gap": 0.25
+},
+{
+"id": "n4",
+"who": "EDDI",
+"text": "I would just like to take her for a walk.",
+"gap": 0.3
+},
+{
+"id": "a1",
+"who": "EDDI",
+"text": "So I filled every crack in town.",
+"gap": 0.35
+},
+{
+"id": "a1b",
+"who": "EDDI",
+"text": "The plumber is still mad at me.",
+"gap": 0.35
+},
+{
+"id": "a2",
+"who": "EDDI",
+"text": "So I took her ice skating. No cracks.",
+"gap": 0.45
+},
+{
+"id": "a2b",
+"who": "EDDI",
+"text": "We stood very still until April.",
+"gap": 1.25
+},
+{
+"id": "a3",
+"who": "EDDI",
+"text": "So I took her out to the country.",
+"gap": 0.4
+},
+{
+"id": "a3b",
+"who": "EDDI",
+"text": "I should have read the brochure.",
+"gap": 0.35
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "Watch your step!",
+"gap": 0.35,
+"shout": 1,
+"crowd": 1,
+"echo": 1
+},
+{
+"id": "t0",
+"who": "EDDI",
+"text": "That night, I showed her the only crack I never filled.",
+"gap": 1.0
+},
+{
+"id": "b1",
+"who": "EDDI",
+"text": "This is the one, Mom. I stepped on it on my way to school.",
+"gap": 0.45
+},
+{
+"id": "b1b",
+"who": "EDDI",
+"text": "And when I came home, you couldn't stand up.",
+"gap": 0.3
+},
+{
+"id": "b2",
+"who": "MUMA",
+"text": "Oh, honey. No. That was from the night before.",
+"gap": 0.8
+},
+{
+"id": "b3",
+"who": "MUMA",
+"text": "We drove home from the lake, and you fell asleep in the car.",
+"gap": 0.45
+},
+{
+"id": "b4",
+"who": "MUMA",
+"text": "You were ten. You weighed a ton.",
+"gap": 0.35
+},
+{
+"id": "b4b",
+"who": "MUMA",
+"text": "And I carried you up all these steps.",
+"gap": 0.25
+},
+{
+"id": "c3",
+"who": "MUMY",
+"text": "Watch your step.",
+"gap": 0.35,
+"sp": 0.86
+},
+{
+"id": "b5",
+"who": "EDDI",
+"text": "Mom?",
+"gap": 0.9
+},
+{
+"id": "b5b",
+"who": "EDDI",
+"text": "I wasn't asleep.",
+"gap": 0.55
+},
+{
+"id": "b6",
+"who": "MUMA",
+"text": "I know.",
+"gap": 0.8
+},
+{
+"id": "b7",
+"who": "MUMA",
+"text": "You were smiling.",
+"gap": 0.6
+},
+{
+"id": "b8",
+"who": "EDDI",
+"text": "Then why did you carry me?",
+"gap": 0.8
+},
+{
+"id": "b9",
+"who": "MUMA",
+"text": "You were getting so big.",
+"gap": 0.9
+},
+{
+"id": "b10",
+"who": "MUMA",
+"text": "I figured it was the last time.",
+"gap": 0.7
+},
+{
+"id": "q0",
+"who": "EDDI",
+"text": "So we changed the sign.",
+"gap": 2.2
+},
+{
+"id": "q1",
+"who": "EDDI",
+"text": "My neighbor finally got out of his car.",
+"gap": 0.4
+},
+{
+"id": "q1b",
+"who": "EDDI",
+"text": "And locked his keys in it.",
+"gap": 0.3
+},
+{
+"id": "q2",
+"who": "EDDI",
+"text": "The mailman just walks now. He hates it.",
+"gap": 0.35
+},
+{
+"id": "q3",
+"who": "EDDI",
+"text": "My cousin's wife got her own tile.",
+"gap": 0.35
+},
+{
+"id": "w1",
+"who": "EDDI",
+"text": "And I took my mom for a walk.",
+"gap": 0.35
+},
+{
+"id": "w2",
+"who": "MUMA",
+"text": "Nice crack.",
+"gap": 0.45
+},
+{
+"id": "w3",
+"who": "PLUM",
+"text": "Thank you.",
+"gap": 0.35
+},
+{
+"id": "z1",
+"who": "EDDI",
+"text": "On Sunday, we drove home from the lake.",
+"gap": 0.6
+},
+{
+"id": "z2",
+"who": "EDDI",
+"text": "Mom fell asleep in the car.",
+"gap": 0.3
+},
+{
+"id": "z3",
+"who": "EDDI",
+"text": "So I carried her up all those steps.",
+"gap": 0.4
+},
+{
+"id": "c4",
+"who": "MUMA",
+"text": "Watch your step.",
+"gap": 0.75
+},
+{
+"id": "z5",
+"who": "EDDI",
+"text": "She was smiling.",
+"gap": 0.75
+},
+{
+"id": "z6",
+"who": "EDDI",
+"text": "Worth it.",
+"gap": 1.5,
+"tail": 1.4,
+"sp": 0.95
+}
+]

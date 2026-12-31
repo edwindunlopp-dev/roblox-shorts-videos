@@ -1,0 +1,285 @@
+[
+{
+"id": "rule",
+"who": "RUSL",
+"text": "In this town, nobody is allowed to move the cone.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "There's a reason!",
+"gap": 0.12,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "why",
+"who": "RUSL",
+"text": "Nobody knows the reason.",
+"gap": 0.25
+},
+{
+"id": "road",
+"who": "RUSL",
+"text": "So the road goes around it. Through my neighbor's kitchen.",
+"gap": 0.25
+},
+{
+"id": "toast",
+"who": "RUSL",
+"text": "He makes toast.",
+"gap": 0.3
+},
+{
+"id": "guys",
+"who": "RUSL",
+"text": "Then six guys in vests showed up, to stand around it.",
+"gap": 0.3
+},
+{
+"id": "guys2",
+"who": "RUSL",
+"text": "Nobody hired them.",
+"gap": 0.3
+},
+{
+"id": "may",
+"who": "RUSL",
+"text": "Last year, the cone ran for mayor.",
+"gap": 0.3
+},
+{
+"id": "may2",
+"who": "RUSL",
+"text": "It won. No scandals.",
+"gap": 0.25
+},
+{
+"id": "russ",
+"who": "RUSL",
+"text": "I'm Russ. I'm 34. And it's in front of my house.",
+"gap": 0.35
+},
+{
+"id": "park",
+"who": "RUSL",
+"text": "So I park four miles away.",
+"gap": 0.25
+},
+{
+"id": "home",
+"who": "RUSL",
+"text": "I get home at nine. Everybody's asleep.",
+"gap": 0.25
+},
+{
+"id": "wife",
+"who": "RUSL",
+"text": "My wife coaches soccer. I hear it's going well.",
+"gap": 0.3
+},
+{
+"id": "want",
+"who": "RUSL",
+"text": "I'd just like to park at home.",
+"gap": 0.3
+},
+{
+"id": "a1",
+"who": "RUSL",
+"text": "First, I made an appointment with the mayor.",
+"gap": 0.35
+},
+{
+"id": "sec",
+"who": "GUYV",
+"text": "There's a reason.",
+"gap": 1.4
+},
+{
+"id": "a2",
+"who": "RUSL",
+"text": "In May, we had a tornado.",
+"gap": 0.4
+},
+{
+"id": "a2b",
+"who": "RUSL",
+"text": "It took my roof. Then it went around the cone.",
+"gap": 0.45
+},
+{
+"id": "a2c",
+"who": "RUSL",
+"text": "Through the kitchen.",
+"gap": 0.35
+},
+{
+"id": "a3",
+"who": "RUSL",
+"text": "So I dressed my car up as a cone.",
+"gap": 0.45
+},
+{
+"id": "a3b",
+"who": "RUSL",
+"text": "It worked. Now nobody can move my car.",
+"gap": 0.4
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "There's a reason!",
+"gap": 0.12,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "nt",
+"who": "RUSL",
+"text": "That night, I'd had enough. I picked it up.",
+"gap": 0.6
+},
+{
+"id": "j1",
+"who": "JONI",
+"text": "Hey! Put that back! That's my husband's spot!",
+"gap": 0.9
+},
+{
+"id": "r1",
+"who": "RUSL",
+"text": "Joanie?",
+"gap": 0.7
+},
+{
+"id": "j2",
+"who": "JONI",
+"text": "Russ? You're late.",
+"gap": 0.5
+},
+{
+"id": "r2",
+"who": "RUSL",
+"text": "That's your cone?",
+"gap": 0.4
+},
+{
+"id": "j3",
+"who": "JONI",
+"text": "You never made it home for dinner. So I saved you a spot.",
+"gap": 0.4
+},
+{
+"id": "r3",
+"who": "RUSL",
+"text": "Because there's never a spot!",
+"gap": 0.25
+},
+{
+"id": "j4",
+"who": "JONI",
+"text": "There's a spot right there!",
+"gap": 0.2
+},
+{
+"id": "r4",
+"who": "RUSL",
+"text": "There's a cone in it!",
+"gap": 0.15
+},
+{
+"id": "r5",
+"who": "RUSL",
+"text": "Nine years. Why didn't you just ask me?",
+"gap": 1.35
+},
+{
+"id": "j5",
+"who": "JONI",
+"text": "I figured, there's a reason.",
+"gap": 0.6
+},
+{
+"id": "j6",
+"who": "JONI",
+"text": "And I didn't want to hear it.",
+"gap": 0.5
+},
+{
+"id": "r6",
+"who": "RUSL",
+"text": "I run home, Joanie. Four miles. Every night.",
+"gap": 0.8
+},
+{
+"id": "j7",
+"who": "JONI",
+"text": "You run?",
+"gap": 0.5
+},
+{
+"id": "r7",
+"who": "RUSL",
+"text": "There's a reason.",
+"gap": 0.7
+},
+{
+"id": "j8",
+"who": "JONI",
+"text": "Go park the car, Russ.",
+"gap": 1.3
+},
+{
+"id": "r8",
+"who": "RUSL",
+"text": "It's dressed as a cone.",
+"gap": 0.4
+},
+{
+"id": "sg",
+"who": "RUSL",
+"text": "So now, the sign tells you the reason.",
+"gap": 0.9
+},
+{
+"id": "q1",
+"who": "RUSL",
+"text": "Traffic still goes through the kitchen. It's good toast.",
+"gap": 0.35
+},
+{
+"id": "q2",
+"who": "RUSL",
+"text": "The six guys found a puddle.",
+"gap": 0.3
+},
+{
+"id": "q3",
+"who": "RUSL",
+"text": "The mayor resigned, to spend more time with his family.",
+"gap": 0.3
+},
+{
+"id": "q4",
+"who": "RUSL",
+"text": "And I made it home for dinner. My daughter got tall.",
+"gap": 0.35
+},
+{
+"id": "z1",
+"who": "RUSL",
+"text": "The next night, there was a shoe in my spot.",
+"gap": 0.7
+},
+{
+"id": "c3",
+"who": "TOWN",
+"text": "There's a reason!",
+"gap": 0.35,
+"shout": 1,
+"crowd": 1,
+"tail": 1.4
+}
+]

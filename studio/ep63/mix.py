@@ -1,0 +1,81 @@
+import os;D_=os.path.dirname(os.path.abspath(__file__))
+exec(open(os.path.join(D_,'../town/sound.py')).read())
+def wind(d,k=110):x=tt(d);n=lp(R.normal(size=len(x)),k);n/=abs(n).max();return n*(.65+.35*np.sin(2*np.pi*.9*x))*np.minimum(1,x*3)*np.minimum(1,(d-x)*3)
+def scrape(d=.3):x=tt(d);n=R.normal(size=len(x));n=lp(n-lp(n,8),3);return n/abs(n).max()*np.sin(np.pi*x/d)
+def horn(f=392,d=.22):x=tt(d);return np.tanh(2*(np.sin(2*np.pi*f*x)+.8*np.sin(2*np.pi*f*1.26*x)))*np.minimum(1,x*60)*np.minimum(1,(d-x)*30)
+def trill(d=.5):x=tt(d);return np.sin(2*np.pi*2350*x+6*np.sin(2*np.pi*28*x))*np.minimum(1,x*40)*np.minimum(1,(d-x)*15)
+def beep():x=tt(.28);return np.sin(2*np.pi*980*x)*np.minimum(1,x*80)*np.minimum(1,(.28-x)*40)
+for i in('guys','may','russ','park','wife','want','a1','a2','a3','nt','sg','q1','q2','q3','q4','z1'):add(fx,max(0,S(i)-.2),whoosh(.24,12),.14)
+for i in('c1','c2','c3'):add(fx,S(i),crowdm(1.0),.5);add(fx,S(i)-.05,pop(420),.35)
+for t in(.6,1.9,S('russ')+.5,S('wife')+1.9,S('q3')+.3,S('sg')+1.2):add(fx,t,bird(3000+R.random()*500),.05)
+for i in range(5):add(fx,S('why')+.3+i*.08,pop(300+i*30),.12)
+# road and kitchen
+add(fx,S('road')-.1,engine(E('toast')-S('road')+.3,50),.2);add(fx,S('road')+.9,horn(),.07);add(fx,S('road')+2.0,horn(330,.3),.07)
+for i in range(4):add(fx,S('road')+1.7+i*.22,clang(1500+i*130),.03)
+add(fx,S('toast')+.05,ding(1568),.2);add(fx,S('toast')+.1,pop(600),.3)
+for i in range(6):add(fx,S('guys')+.05+i*.17,clang(700+i*40),.06);add(fx,S('guys')+.05+i*.17,step(),.35)
+add(fx,E('guys2')+.02,bonk(),.2)
+add(fx,S('may'),crowdm(1.9),.35);[add(fx,S('may')+.05+i*.07,ding(q),.1) for i,q in enumerate((784,988,1175))]
+for i in range(5):add(fx,S('may2')+.1+i*.28,scrape(.06),.2)
+for i in range(4):add(fx,S('park')+i*.39,step(),.3)
+for i in range(6):add(fx,S('home')-.1+i*.21,step(),.45)
+for t in np.arange(S('home'),E('home'),.9):add(fx,t,cricket(),.025)
+add(fx,S('wife')-.05,trill(.5),.12);add(fx,S('wife')+.8,bonk(),.2);add(fx,S('wife')+1.7,bonk(),.2)
+# the meeting: a clock and nothing else
+for i in range(10):add(fx,S('a1')+1.0+i*.5,tick(),.3)
+for i in range(3):add(fx,S('a1')+i*.3,step(),.3)
+# tornado, with a turn signal
+a=S('a2')-.1;b=E('a2c')+.15
+add(fx,a,wind(b-a),.75);add(fx,a,rumble(b-a),.35)
+for t in np.arange(a+.2,b-.1,1/2.6):add(fx,t,tick(),.35);add(fx,t+.19,tick(),.2)
+add(fx,S('a2b')+.05,boom(1.2),.6);add(fx,S('a2b')+.1,slide(300,900,.8),.08);add(fx,S('a2c')+.35,pop(700),.3);add(fx,S('a2c')+.65,ding(1568),.1)
+# the disguise
+add(fx,S('a3')-.1,engine(2.0,44),.3);add(fx,S('a3')+.5,horn(),.08)
+for i in range(6):add(fx,S('a3b')+.7+i*.05,step(),.4)
+add(fx,S('a3b')+.95,tuba(36,.4),.35)
+# night
+for t in np.arange(S('nt')-.2,S('nt')+1.3,1.0):add(fx,t,cricket(),.03)
+k=S('nt')+1.45;add(fx,k,pop(260),.6);add(fx,k,scrape(.2),.2);add(fx,E('nt')+.2,crowdm(.35),.4)
+for i in range(6):add(fx,E('nt')+.3+i*.02,clang(600+i*90),.03)
+add(fx,S('j1')-.25,step(),.9);add(fx,S('j1')-.22,bonk(),.3)
+for t in np.arange(S('r1')-.4,S('r3'),1.2):add(fx,t,cricket(),.028)
+for i in range(2):add(fx,S('j2')+.1+i*.5,step(),.25)
+add(fx,E('r4')+.5,clang(1100),.05)
+for t in np.arange(E('r4')+.2,S('r6')+.6,1.25):add(fx,t,cricket(),.024)
+r0=S('r6')+.95;add(fx,r0,wind(.95,20),.25);add(fx,r0+1.0,wind(1.0,140),.35)
+for i in range(9):add(fx,r0+.03+i*.21,step(),.55)
+for t in np.arange(S('j7')-.1,S('sg')-.7,1.25):add(fx,t,cricket(),.024)
+add(fx,E('r7')+.75,pop(330),.25);add(fx,E('r8')+.1,tuba(34,.4),.3)
+f=S('sg');[add(fx,f+i*.07,ding(q),.18) for i,q in enumerate((784,988,1175,1568,1976))];add(fx,f+.1,crowdm(1.2),.4);add(fx,f,boom(.8),.3)
+add(fx,S('q1')-.1,engine(2.8,50),.2);add(fx,S('q1')+.3,horn(),.07);add(fx,S('q1')+1.7,ding(1568),.18)
+for i in range(4):add(fx,S('q2')+.1+i*.2,clang(700+i*40),.05)
+add(fx,S('q2')+1.1,splash(.5),.12);add(fx,S('q3')+.1,trill(.35),.08);add(fx,S('q3')+.3,crowdm(1.4),.25)
+add(fx,S('q4')+1.2,slide(260,980,.35),.14);add(fx,S('q4')+1.55,ding(1319),.14)
+for i in range(3):add(fx,S('z1')+i*.35,step(),.35)
+add(fx,E('z1')+.05,bonk(),.35)
+for i in range(3):add(fx,E('c3')+.35+i*.42,beep(),.05)
+# ---------- music
+MAR=((67,.5),(72,.5),(72,.5),(None,.5),(76,.5),(74,.5),(72,1),(74,.5),(71,.5),(67,1),(None,1),(69,.5),(72,.5),(76,.5),(76,.5),(77,.5),(76,.5),(74,.5),(72,.5),(74,1),(71,.5),(74,.5),(72,1),(None,1))
+bounce(0,E('guys2')+.05,1,120,MAR);bounce(S('may')-.05,S('home')-.3,1,120,MAR);bounce(S('wife')-.05,E('want')+.1,.9,120,MAR)
+bounce(S('a1')-.05,E('a1')-.1,.8,120,MAR)
+t=S('a2')
+while t<E('a2c'):add(mu,t,pizz(48+int((t-S('a2'))/.17)%2*3),.24);t+=.17
+bounce(S('a3')-.05,S('nt')-.3,1,126,MAR)
+q=[(53,57,60,72),(55,59,62,74),(57,60,64,76),(52,55,60,67)]
+def night(a,b,g=1,k=0,st=2.4):
+    t=a
+    while t<b-1.0:
+        c=q[k%4]
+        for j,n in enumerate(c[:3]):add(mu,t+j*.3,piano(n),.15*g)
+        add(mu,t+1.2,piano(c[3]),.13*g);add(mu,t+1.8,piano(c[3]-2 if k%2 else c[3]+3),.09*g)
+        for n in c[:3]:add(mu,t,pad(n-12,2.6),.035*g)
+        k+=1;t+=st
+night(S('nt')-.2,S('nt')+1.6,.8)
+night(S('j3')-.1,S('r3'),.6,2)
+night(S('r5')-.3,S('j7')-.1,1)
+for j,n in enumerate((48,55,60,64,67,72)):add(mu,E('r7')+.05+j*.15,piano(n,3.0),.19)
+for n in(48,55,60,64):add(mu,E('r7')+.05,pad(n,2.4),.045)
+bounce(f-.02,S('z1')-.25,1,126,MAR)
+for i,n in enumerate((60,59,57,55)):add(mu,S('z1')+.05+i*.45,pizz(n),.3)
+bounce(S('c3')-.02,E('c3')+1.2,1,126,MAR)
+finish()

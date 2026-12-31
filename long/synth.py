@@ -69,7 +69,32 @@ W9=[(67,1),(72,1.5),(74,.5),(76,1),(74,1),(72,1),(69,2),(None,1),(69,1),(74,1.5)
 W9W=[(n,l if l!=1.5 else 1.5) for n,l in W9]
 # ---- episode 8: one tune, L8. At full speed it is the broadcast's fanfare; at a walk it is lunch
 L8=[(67,.5),(67,.5),(72,1),(76,1),(74,.5),(72,.5),(79,2),(77,1),(76,.5),(74,.5),(72,1),(69,1),(74,1.5),(None,.5),(67,.5),(67,.5),(72,1),(76,1),(74,.5),(72,.5),(81,2),(79,1),(76,.5),(72,.5),(74,1),(71,1),(72,1.5),(None,.5)]
+
+# ---- episode 10: the music hall tune, M10. A brisk band for the show, a music box in Elsewhere, one finger on a piano for the laces, and the whole theatre at once when somebody finally says it
+M10=[(67,.5),(69,.5),(72,1),(71,.5),(72,.5),(76,1.5),(74,.5),(72,1),(69,2),(None,1),(69,.5),(71,.5),(74,1),(73,.5),(74,.5),(77,1.5),(76,.5),(74,1),(71,2),(None,1),(67,.5),(69,.5),(72,1),(71,.5),(72,.5),(76,1),(79,1),(81,2),(79,1),(77,.5),(76,.5),(74,1),(71,1),(72,2),(None,1)]
+H10=[(48,(60,64,67)),(48,(60,64,67)),(45,(60,64,69)),(50,(60,62,66)),(43,(59,62,65)),(43,(59,62,65)),(48,(60,64,67)),(43,(59,62,65))]
+def quackg(f=310,d=.2):x=tt(d);v=2*np.pi*np.cumsum(f*(1+.35*np.exp(-x*30)-.25*x/d))/SR;return env(bp(np.sign(np.sin(v))*(.6+.4*np.sin(2*np.pi*46*x)),700,2900),.01,.06)
+def coog(d=.75):x=tt(d);f=np.interp(x,(0,.12,.3,.5,.75),(430,540,500,560,470));return env(np.sin(2*np.pi*np.cumsum(f)/SR)*(.65+.35*np.sin(2*np.pi*27*x)),.06,.2)
+def claps(d,n,seed=5):
+    r=np.random.default_rng(seed);o=np.zeros(int((d+.1)*SR))
+    for i in range(n):
+        s=bp(r.normal(size=int(.05*SR)),700+900*r.random(),2600+2400*r.random())*np.exp(-tt(.05)*95)*(.3+.7*r.random());k=int(r.random()**.9*d*SR);o[k:k+len(s)]+=s[:len(o)-k]
+    return o
 FX={
+ # episode 10
+ 'poof10':lambda:nm(join((0,.9*sw(150,46,.35)*np.exp(-tt(.35)*11)),(0,.8*bp(nz(.9),500,6000)*np.exp(-tt(.9)*6)*np.minimum(1,tt(.9)*80)),*[(.05+.055*i,.42*bell(n,1.0)) for i,n in enumerate((84,88,91,96,100,103))]))*.62,
+ 'quack10':lambda:nm(join((0,quackg(330,.17)),(.24,quackg(300,.2))))*.34,'coo10':lambda:nm(join((0,.7*coog(.45)),(.42,coog(.8))))*.16,
+ 'flap10':lambda:nm(env(sum(bp(nz(1.7),500+200*k,2600+500*k)*np.maximum(0,np.sin(2*np.pi*(8.5+1.7*k)*tt(1.7)+k))**2 for k in range(5)),.05,.7))*.4,
+ 'fluff10':lambda:nm(env(lp(nz(.6),900)*np.exp(-tt(.6)*7),.015,.2))*.5,'cough10':lambda:nm(join((0,env(bp(nz(.13),350,2400),.008,.08)),(.24,.8*env(bp(nz(.17),300,2100),.008,.1))))*.3,
+ 'clap10':lambda:nm(env(claps(2.3,520),.12,.9))*.5,'clap10s':lambda:nm(claps(2.4,26,9))*.2,
+ 'squawk10':lambda:nm(join((0,env(np.sign(np.sin(2*np.pi*np.cumsum(np.interp(tt(.32),(0,.1,.32),(700,1250,800))*(1+.04*np.sin(2*np.pi*55*tt(.32))))/SR)),.01,.08)),(.4,.7*env(np.sign(np.sin(2*np.pi*np.cumsum(np.interp(tt(.22),(0,.08,.22),(800,1100,900)))/SR)),.01,.06))))*.14,
+ 'yap10':lambda:nm(join(*[(i*.17,env(np.sin(2*np.pi*np.cumsum(np.interp(tt(.11),(0,.03,.11),(700,1300,760)))/SR)+.4*np.sin(4*np.pi*np.cumsum(np.interp(tt(.11),(0,.03,.11),(700,1300,760)))/SR),.006,.05)) for i in range(2)]))*.26,
+ 'saw10':lambda:nm(join(*[(i*.29,env(bp(nz(.24),900+300*(i%2),4200)*(.5+.5*np.sign(np.sin(2*np.pi*48*tt(.24)))),.03,.06)) for i in range(2)]))*.2,
+ 'slurp10':lambda:nm(join((0,.7*env(bp(nz(.42),400,3000)*np.linspace(.2,1,int(.42*SR)),.05,.03)),(0,.6*sw(180,1100,.42)*np.linspace(.1,1,int(.42*SR))),(.42,np.sin(2*np.pi*(620*tt(.12)-1500*tt(.12)**2))*np.exp(-tt(.12)*30))))*.5,
+ 'cards10':lambda:nm(join(*[(i*.028+.01*(i%3),bp(nz(.03),1800,7500)*np.exp(-tt(.03)*130)*(.5+.5*((i*7)%5)/4)) for i in range(24)]))*.3,
+ 'coin10':lambda:nm(join((0,bell(100,.9)),(.09,.5*bell(103,.8))))*.2,'coindrop10':lambda:nm(join(*[(t,g*(bell(101,.5)+.6*bell(106,.5))) for t,g in((0,1),(.22,.7),(.37,.5),(.47,.4),(.55,.32),(.61,.26),(.66,.22),(.7,.18),(.735,.15),(.765,.12))]))*.3,
+ 'splat10':lambda:nm(join((0,env(lp(nz(.22),700)*np.exp(-tt(.22)*16),.004,.05)),(0,.6*sw(240,70,.16)*np.exp(-tt(.16)*14))))*.6,
+ 'laugh10':lambda:nm(ad(crowd(1.5,1.5,18)*np.concatenate([np.minimum(1,tt(1.5)*8)*(.55+.45*np.sin(2*np.pi*5.2*tt(1.5)))]),.35*env(claps(1.4,60),.1,.4)))*.42,
  # episode 8
  'chain9':lambda:nm(join((0,sum(np.sin(2*np.pi*f*tt(.35))*np.exp(-tt(.35)*18) for f in(820,1390,2210))),(.1,.6*sum(np.sin(2*np.pi*f*tt(.3))*np.exp(-tt(.3)*22) for f in(700,1190,1910))),(.05,.8*sw(300,90,.25)*np.exp(-tt(.25)*16))))*.6,
  'bigsplash9':lambda:nm(join((0,sw(120,36,.6)*np.exp(-tt(.6)*7)),(0,bp(nz(1.6),300,5200)*np.exp(-tt(1.6)*3.2)*np.minimum(1,tt(1.6)*60))))*1.0,
@@ -479,6 +504,60 @@ def cue(name,D):
         t=0;i=0
         while t<D:[a(t,strings(n,3.3),.05) for n in[C,G,Am,F][i%4][1]];t+=3;i+=1
     elif name=='finale':song(124,[C,Am,F,G],[(76,.5),(79,.5),(84,1),(83,.5),(81,.5),(79,1),(81,.5),(79,.5),(77,1),(74,1),(None,1),(79,1)],clar,.12,marimba,.09,sty='bossa')
+    # ---- episode 10: music hall
+    elif name=='show10':song(152,H10,M10,lambda n,d:brass(n,d*.8)+.5*clar(n+12,d*.8),.12,lambda n:pizz(n)+.4*uke(n,.45),.1,sty='march2')
+    elif name=='roll10':
+        t=0;i=0
+        while t<D:a(t,snare(),.12+.16*t/max(D,.5));t+=.052;i+=1
+        [a(0,strings(n,D+.4),.03) for n in(55,59,62)]
+    elif name=='title10':
+        for i,(q,ns) in enumerate(((0,(48,60,64,67)),(.45,(45,60,64,69)),(1.1,(50,62,66,69)),(1.55,(43,55,59,65,71)),(2.1,(48,60,64,67,72,76)))):[a(q,brass(m,.36 if i<4 else 1.1),.1) for m in ns];a(q,kick(),.55);a(q,snare(),.2)
+        [a(1.55+i*.06,bell(n,1.3),.05) for i,n in enumerate((84,88,91,96,100))]
+    elif name=='dress10':song(112,[(45,(60,64,69)),(50,(60,65,69)),(43,(59,65,69)),(48,(59,64,67))],[(76,.5),(75,.5),(76,1),(None,.5),(72,.5),(69,1),(74,.5),(73,.5),(74,1),(None,1),(71,.5),(72,.5),(71,1),(67,1),(None,2)],lambda n,d:clar(n-12,d*.8),.12,lambda n:pizz(n),.1,sty='walk')
+    elif name in('laces10a','laces10'):
+        song(66,H10,M10,lambda n,d:piano(n,d+1.6),.19,lambda n:piano(n-12,2.4),.05 if name=='laces10' else .035,bassf=False,sty='arp')
+        if name=='laces10':
+            t=0;i=0
+            while t<D:[a(t,strings(n-12,60/66*4.3),.045*min(1,.25+i*.2)) for n in H10[i%8][1]];t+=60/66*4;i+=1
+    elif name=='dive10':
+        for i in range(int(D/.13)+1):a(i*.13,marimba((60,64,67,72,76,79,84,79,76,72,67,64)[i%12]+(i//12)%3*2),.12)
+        a(0,strings(43,D),.07)
+    elif name=='fall10':song(176,[(45,(57,60,64)),(41,(57,60,65)),(43,(55,59,62)),(40,(56,59,64))],[(81,.5),(79,.5),(77,.5),(76,.5),(74,.5),(72,.5),(71,.5),(69,.5),(80,.5),(77,.5),(76,.5),(74,.5),(71,.5),(69,.5),(68,1)],lambda n,d:clar(n,d)+.4*brass(n-12,d),.12,pizz,.11,sty='drive')
+    elif name=='doves10':song(72,[(41,(60,64,69)),(48,(60,64,67)),(43,(59,62,69)),(45,(60,64,67))],[(81,1.5),(79,.5),(76,2),(None,.5),(77,.5),(79,1),(74,2),(None,1),(76,1),(72,2),(None,1)],lambda n,d:ad(flute(n,d),.35*bell(n,d+.8)),.09,lambda n:uke(n,1),.07,sty='arp');pad4(60/72,[(41,(60,64,69)),(48,(60,64,67)),(43,(59,62,69)),(45,(60,64,67))],.035)
+    elif name=='rabbits10':song(124,[(43,(58,62,65)),(48,(58,64,67)),(41,(57,60,65)),(46,(58,62,65))],[(62,.5),(None,.5),(65,.5),(None,.5),(67,.5),(65,.5),(62,1),(None,1),(60,.5),(62,.5),(65,1),(None,1)],lambda n,d:ad(clar(n-12,d*.6),.5*pizz(n)),.15,pizz,.09,sty='walk')
+    elif name in('satin10','satin10b'):
+        z=name=='satin10b';song(84 if z else 92,[(45,(60,64,68)),(41,(60,65,69)),(38,(57,62,65)),(40,(56,62,64))],[(76,1.5),(77,.5),(76,1),(72,1),(74,2),(None,1),(69,1),(72,1.5),(74,.5),(71,2),(None,2)],lambda n,d:(clar(n-12,d) if z else flute(n,d)),.1,lambda n:uke(n,.9),.08,sty='bossa')
+        t=.5;i=0
+        while t<D:a(t,bell((88,93,84,91,86)[i%5],2),.03);t+=1.7;i+=1
+    elif name=='town10':
+        song(96,H10,M10,lambda n,d:bell(n+12,d+.7),.075,lambda n:bell(n,.8),.03,bassf=False,sty='arp')
+    elif name=='hole10':
+        for j,n in enumerate((48,55,60,64,67,71,74)):a(j*.12,strings(n,D),.065)
+        [a(.9+j*.16,bell(n,2),.05) for j,n in enumerate((84,88,91,95,98))]
+    elif name=='low10':
+        [a(0,strings(n,D+.5),.06) for n in(45,52,57,60)];a(.6,piano(69,3),.12);a(1.8,piano(68,3),.1)
+    elif name=='letter10':song(60,[(45,(57,60,64)),(41,(57,60,65)),(48,(55,60,64)),(43,(55,59,62))],[(76,2),(74,1),(72,1),(72,2),(None,2),(71,1),(72,1),(67,3),(None,3)],lambda n,d:piano(n,d+1.8),.16,lambda n:piano(n-12,2.6),.05,bassf=False,sty='arp');pad4(1.0,[(45,(57,60,64)),(41,(57,60,65)),(48,(55,60,64)),(43,(55,59,62))],.03)
+    elif name=='rise10':
+        t=0;i=0
+        while t<D:
+            q=t/max(D,1);a(t,snare(),.05+.22*q);a(t,marimba(60+(i%5)*3+int(q*14),.4),.05+.1*q);t+=.09;i+=1
+        [a(0,strings(n,D+.3),.07) for n in(43,55,59,62,65)]
+    elif name in('burst10','burst10b'):
+        song(148,H10,M10,lambda n,d:brass(n,d)+.6*clar(n+12,d)+.35*flute(n+12,d)+.3*bell(n+12,d),.14,lambda n:uke(n)+.6*pizz(n,.6),.11,sty='march2');pad4(60/148,H10,.055)
+        for i in range(int(D/(60/148*2))+1):a(i*60/148*2,kick(),.45);a(i*60/148*2+60/148,snare(),.28)
+        if name=='burst10':a(0,bong(48,3),.5)
+    elif name=='solve10':
+        B=.5;i=0;t=0
+        while t<D:[a(t+j*.125,marimba((60,64,67,72)[j]+(0,2,4,5,7,9,11,12)[i%8]),.15) for j in range(4)];a(t,bass(36+(0,2,4,5,7,9,11,12)[i%8],.4),.3);a(t+.25,hat(),.4);t+=B;i+=1
+    elif name in('after10','after10b'):song(76 if name=='after10' else 80,[(48,(59,64,67)),(45,(60,64,67)),(50,(60,65,69)),(43,(59,65,69))],[(None,1),(67,.5),(69,.5),(72,1),(71,.5),(72,.5),(76,2),(None,1),(74,1),(72,1),(69,2),(None,2)],lambda n,d:(clar(n-0,d) if name=='after10' else flute(n,d)),.075,lambda n:piano(n,1.8),.075,sty='bossa')
+    elif name=='lesson10':song(104,H10,M10,lambda n,d:marimba(n+12,d)+.5*pizz(n,d),.13,pizz,.09,sty='walk')
+    elif name=='coin10':
+        [a(0,strings(n,D+.5),.045) for n in(67,71,74)]
+        for i in range(int(D/.42)+1):a(i*.42,pizz((67,71,74,71)[i%4]),.07)
+    elif name=='wonder10':
+        song(60,H10,M10,lambda n,d:piano(n,d+1.6),.17,lambda n:bell(n+12,1.6),.02,bassf=False,sty='arp');pad4(1.0,H10,.055)
+    elif name=='home10':song(100,H10,M10,lambda n,d:clar(n,d)*.8+.4*uke(n,d),.1,lambda n:uke(n,.7),.1,sty='bossa')
+    elif name=='end10':song(140,H10,M10,lambda n,d:brass(n,d*.8)+.5*clar(n+12,d*.8)+.4*marimba(n+12,d*.8),.12,lambda n:pizz(n)+.5*uke(n,.45),.1,sty='march2');pad4(60/140,H10,.04)
     # ---- episode 2: a night-time ghost waltz, a slow dive, and one 'waiting' tune (promise) that comes home in 'moment'
     elif name=='mystery':song(92,[Am,(41,(60,65,68)),Am,(40,(59,62,68))],[(81,2),(80,1),(76,3),(77,2),(76,1),(71,3),(None,3)],lambda n,d:bell(n,d+1),.1,lambda n:pizz(n-12),.13,sty='waltz2')
     elif name=='door':

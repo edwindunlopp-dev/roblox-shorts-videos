@@ -1,0 +1,356 @@
+[
+ {
+  "id": "rule",
+  "who": "SILA",
+  "text": "In this town, nobody is allowed to whistle.",
+  "gap": 0.05
+ },
+ {
+  "id": "c1",
+  "who": "TOWN",
+  "text": "Wasn't me!",
+  "gap": 0.75,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "ref",
+  "who": "SILA",
+  "text": "At the game, the referee just clears his throat.",
+  "gap": 0.35
+ },
+ {
+  "id": "ahem",
+  "who": "REFE",
+  "text": "ahemm!",
+  "gap": 0.3,
+  "caption": "Ahem!",
+  "sp": 0.8
+ },
+ {
+  "id": "ref2",
+  "who": "SILA",
+  "text": "It's been nine hours.",
+  "gap": 0.35
+ },
+ {
+  "id": "ket",
+  "who": "SILA",
+  "text": "The kettle isn't allowed to, either.",
+  "gap": 0.35
+ },
+ {
+  "id": "ket2",
+  "who": "KETL",
+  "text": "Hello. I'm boiling.",
+  "gap": 0.45
+ },
+ {
+  "id": "trn",
+  "who": "SILA",
+  "text": "And the train just follows you until you notice.",
+  "gap": 0.4
+ },
+ {
+  "id": "trn2",
+  "who": "TRAN",
+  "text": "Take your time.",
+  "gap": 0.35
+ },
+ {
+  "id": "sil",
+  "who": "SILA",
+  "text": "I'm Cylus.",
+  "gap": 0.45,
+  "caption": "I'm Silas.",
+  "sp": 1.0
+ },
+ {
+  "id": "sil2",
+  "who": "SILA",
+  "text": "I'm 34. I have a gap in my teeth.",
+  "gap": 0.55
+ },
+ {
+  "id": "sil3",
+  "who": "SILA",
+  "text": "So my own name is illegal.",
+  "gap": 0.3
+ },
+ {
+  "id": "bob",
+  "who": "SILA",
+  "text": "At work, I'm Bob. I sell foot mittens.",
+  "gap": 0.35
+ },
+ {
+  "id": "wan",
+  "who": "SILA",
+  "text": "I'd just like to say my name.",
+  "gap": 0.35
+ },
+ {
+  "id": "a1",
+  "who": "SILA",
+  "text": "So I got braces.",
+  "gap": 0.4
+ },
+ {
+  "id": "a1s",
+  "who": "SILA",
+  "text": "I'm Cylus.",
+  "gap": 0.4,
+  "caption": "I'm Silas.",
+  "sp": 1.0
+ },
+ {
+  "id": "c2",
+  "who": "TOWN",
+  "text": "Wasn't me!",
+  "gap": 0.75,
+  "crowd": 1,
+  "shout": 1
+ },
+ {
+  "id": "a2",
+  "who": "SILA",
+  "text": "So I said it underwater.",
+  "gap": 0.4
+ },
+ {
+  "id": "a2b",
+  "who": "SILA",
+  "text": "Four dolphins came.",
+  "gap": 1.2
+ },
+ {
+  "id": "a2c",
+  "who": "SILA",
+  "text": "It's a swimming pool.",
+  "gap": 0.3
+ },
+ {
+  "id": "a3",
+  "who": "SILA",
+  "text": "So I said it on top of a mountain.",
+  "gap": 0.4
+ },
+ {
+  "id": "a3b",
+  "who": "SILA",
+  "text": "Eleven taxis came.",
+  "gap": 0.9
+ },
+ {
+  "id": "a3c",
+  "who": "SILA",
+  "text": "The dolphins were in one.",
+  "gap": 0.35
+ },
+ {
+  "id": "nt",
+  "who": "SILA",
+  "text": "So I walked home. And I said it one more time.",
+  "gap": 0.7
+ },
+ {
+  "id": "nts",
+  "who": "SILA",
+  "text": "I'm Cylus.",
+  "gap": 0.6,
+  "caption": "I'm Silas.",
+  "sp": 0.9
+ },
+ {
+  "id": "dg",
+  "who": "SILA",
+  "text": "And a dog came running.",
+  "gap": 1.1
+ },
+ {
+  "id": "dg2",
+  "who": "SILA",
+  "text": "She looked so happy. And then she saw it was me.",
+  "gap": 0.8
+ },
+ {
+  "id": "w1",
+  "who": "WEND",
+  "text": "She does that to everybody.",
+  "gap": 1.0
+ },
+ {
+  "id": "w2",
+  "who": "WEND",
+  "text": "She's waiting for my whistle.",
+  "gap": 0.4
+ },
+ {
+  "id": "s2",
+  "who": "SILA",
+  "text": "So whistle.",
+  "gap": 0.4
+ },
+ {
+  "id": "w3",
+  "who": "WEND",
+  "text": "I got new teeth.",
+  "gap": 0.45
+ },
+ {
+  "id": "w4",
+  "who": "WEND",
+  "text": "That's all that comes out.",
+  "gap": 1.7
+ },
+ {
+  "id": "w5",
+  "who": "WEND",
+  "text": "So when somebody whistled, she ran. Right past me.",
+  "gap": 0.6
+ },
+ {
+  "id": "w6",
+  "who": "WEND",
+  "text": "And somebody had to look at that face, and tell her.",
+  "gap": 0.5
+ },
+ {
+  "id": "w7",
+  "who": "OLDT",
+  "text": "Wasn't me.",
+  "gap": 0.45
+ },
+ {
+  "id": "s3",
+  "who": "SILA",
+  "text": "They were talking to the dog.",
+  "gap": 0.8
+ },
+ {
+  "id": "w8",
+  "who": "WEND",
+  "text": "So I made a sign. And now I carry her home.",
+  "gap": 0.5
+ },
+ {
+  "id": "s4",
+  "who": "SILA",
+  "text": "What's her name?",
+  "gap": 0.8
+ },
+ {
+  "id": "w10",
+  "who": "WEND",
+  "text": "Sassafras.",
+  "gap": 0.4
+ },
+ {
+  "id": "s5",
+  "who": "SILA",
+  "text": "Say that again?",
+  "gap": 0.9
+ },
+ {
+  "id": "nx",
+  "who": "SILA",
+  "text": "The next night, he stood at his gate. And I hid.",
+  "gap": 0.8
+ },
+ {
+  "id": "s6",
+  "who": "SILA",
+  "text": "Sassafras.",
+  "gap": 0.8,
+  "sp": 0.88
+ },
+ {
+  "id": "s7",
+  "who": "SILA",
+  "text": "And she ran. Right past me.",
+  "gap": 1.3
+ },
+ {
+  "id": "w11",
+  "who": "WEND",
+  "text": "Was that you?",
+  "gap": 1.5
+ },
+ {
+  "id": "s8",
+  "who": "SILA",
+  "text": "Wasn't me.",
+  "gap": 0.9
+ },
+ {
+  "id": "s9",
+  "who": "SILA",
+  "text": "She still makes him carry her.",
+  "gap": 0.9
+ },
+ {
+  "id": "sg",
+  "who": "SILA",
+  "text": "So he changed the sign.",
+  "gap": 0.7
+ },
+ {
+  "id": "q1",
+  "who": "SILA",
+  "text": "The referee blew his whistle. It was halftime.",
+  "gap": 0.35
+ },
+ {
+  "id": "q2",
+  "who": "SILA",
+  "text": "The kettle can whistle now. He'd rather talk.",
+  "gap": 0.4
+ },
+ {
+  "id": "q3",
+  "who": "SILA",
+  "text": "The train finally blew its whistle.",
+  "gap": 0.4
+ },
+ {
+  "id": "q3b",
+  "who": "GUYT",
+  "text": "You could have just said something.",
+  "gap": 0.75
+ },
+ {
+  "id": "z1",
+  "who": "SILA",
+  "text": "And I told everybody my name.",
+  "gap": 0.4
+ },
+ {
+  "id": "z2",
+  "who": "SILA",
+  "text": "I'm Cylus.",
+  "gap": 0.3,
+  "caption": "I'm Silas.",
+  "sp": 1.0
+ },
+ {
+  "id": "z3",
+  "who": "SILA",
+  "text": "That was me.",
+  "gap": 0.6
+ },
+ {
+  "id": "tx",
+  "who": "TAXI",
+  "text": "Somebody call a taxi?",
+  "gap": 0.8
+ },
+ {
+  "id": "c3",
+  "who": "TOWN",
+  "text": "Wasn't me!",
+  "gap": 0.15,
+  "crowd": 1,
+  "shout": 1,
+  "tail": 2.0
+ }
+]

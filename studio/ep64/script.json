@@ -1,0 +1,300 @@
+[
+{
+"id": "rule",
+"who": "BRID",
+"text": "In this town, nobody is allowed to mention the elephant.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "What elephant?",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "car",
+"who": "BRID",
+"text": "It sat on my neighbor's car.",
+"gap": 0.3
+},
+{
+"id": "car2",
+"who": "BRID",
+"text": "He still drives it.",
+"gap": 0.25
+},
+{
+"id": "mov",
+"who": "BRID",
+"text": "At the movies, it sits in the front row.",
+"gap": 0.3
+},
+{
+"id": "mov2",
+"who": "BRID",
+"text": "Great film. Very gray.",
+"gap": 0.25
+},
+{
+"id": "elv",
+"who": "BRID",
+"text": "I used to work on the ninth floor. Then it took the elevator.",
+"gap": 0.3
+},
+{
+"id": "elv2",
+"who": "BRID",
+"text": "Now we're in the basement.",
+"gap": 0.8
+},
+{
+"id": "bri",
+"who": "BRID",
+"text": "I'm Bridget. I'm 34. And it lives in my apartment.",
+"gap": 0.35
+},
+{
+"id": "cou",
+"who": "BRID",
+"text": "This is my half of the couch.",
+"gap": 0.3
+},
+{
+"id": "gn",
+"who": "BRID",
+"text": "Every night, I say good night to the plant, and the lamp.",
+"gap": 0.35
+},
+{
+"id": "gn2",
+"who": "BRID",
+"text": "And that's everybody.",
+"gap": 0.35
+},
+{
+"id": "a1",
+"who": "BRID",
+"text": "So I told my landlord there was something big in my living room.",
+"gap": 0.4
+},
+{
+"id": "ld",
+"who": "LAND",
+"text": "What elephant?",
+"gap": 0.35,
+"shout": 1
+},
+{
+"id": "a1b",
+"who": "BRID",
+"text": "I never said elephant.",
+"gap": 0.3
+},
+{
+"id": "a1c",
+"who": "BRID",
+"text": "He raised the rent.",
+"gap": 0.35
+},
+{
+"id": "a2",
+"who": "BRID",
+"text": "So I got a mouse.",
+"gap": 0.4
+},
+{
+"id": "a2b",
+"who": "BRID",
+"text": "Now they share the couch.",
+"gap": 0.9
+},
+{
+"id": "a3",
+"who": "BRID",
+"text": "So I took it to the zoo.",
+"gap": 0.4
+},
+{
+"id": "a3b",
+"who": "BRID",
+"text": "At five, they said all visitors had to leave.",
+"gap": 0.3
+},
+{
+"id": "a3c",
+"who": "BRID",
+"text": "Both of us.",
+"gap": 0.3
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "What elephant?",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "nt",
+"who": "BRID",
+"text": "That night, I couldn't sleep. So I said it.",
+"gap": 0.7
+},
+{
+"id": "b1",
+"who": "BRID",
+"text": "There's an elephant in my living room.",
+"gap": 0.7
+},
+{
+"id": "d1",
+"who": "DENI",
+"text": "You can see me?",
+"gap": 1.3
+},
+{
+"id": "b2",
+"who": "BRID",
+"text": "You're an elephant.",
+"gap": 0.5
+},
+{
+"id": "d2",
+"who": "DENI",
+"text": "Eleven years. I was starting to wonder.",
+"gap": 0.4
+},
+{
+"id": "b3",
+"who": "BRID",
+"text": "So why does everybody say, what elephant?",
+"gap": 0.45
+},
+{
+"id": "d3",
+"who": "DENI",
+"text": "My first day here, I backed into the clock tower. In front of everybody.",
+"gap": 0.5
+},
+{
+"id": "d4",
+"who": "DENI",
+"text": "I wanted to disappear.",
+"gap": 0.7
+},
+{
+"id": "d5",
+"who": "DENI",
+"text": "And then somebody said, what elephant?",
+"gap": 0.6
+},
+{
+"id": "d6",
+"who": "DENI",
+"text": "It was the nicest thing anybody ever did.",
+"gap": 0.6
+},
+{
+"id": "d7",
+"who": "DENI",
+"text": "They all looked away. And then, nobody ever looked back.",
+"gap": 0.7
+},
+{
+"id": "b4",
+"who": "BRID",
+"text": "Why did you pick my apartment?",
+"gap": 0.9
+},
+{
+"id": "d8",
+"who": "DENI",
+"text": "You scooted over.",
+"gap": 0.7
+},
+{
+"id": "b5",
+"who": "BRID",
+"text": "I'm Bridget.",
+"gap": 1.3
+},
+{
+"id": "d9",
+"who": "DENI",
+"text": "Denise.",
+"gap": 0.4
+},
+{
+"id": "b6",
+"who": "BRID",
+"text": "Good night, Denise.",
+"gap": 0.6
+},
+{
+"id": "sg",
+"who": "BRID",
+"text": "So the next day, everybody said it.",
+"gap": 1.0
+},
+{
+"id": "hi",
+"who": "TOWN",
+"text": "Hi, Denise!",
+"gap": 0.1,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "q1",
+"who": "BRID",
+"text": "She said sorry about the car. She drives him to work now.",
+"gap": 0.35
+},
+{
+"id": "q2",
+"who": "BRID",
+"text": "At the movies, she sits in the back. It's a terrible film.",
+"gap": 0.3
+},
+{
+"id": "q3",
+"who": "BRID",
+"text": "She takes the stairs now.",
+"gap": 0.3
+},
+{
+"id": "q4",
+"who": "BRID",
+"text": "So we don't have stairs.",
+"gap": 0.25
+},
+{
+"id": "q5",
+"who": "BRID",
+"text": "And she backed into the clock tower again. It's straight now.",
+"gap": 0.3
+},
+{
+"id": "z1",
+"who": "BRID",
+"text": "On Saturday, I fell in the fountain. In front of everybody.",
+"gap": 0.5
+},
+{
+"id": "c3",
+"who": "TOWN",
+"text": "What Bridget?",
+"gap": 0.9,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "d10",
+"who": "DENI",
+"text": "I saw it.",
+"gap": 0.7,
+"tail": 1.6
+}
+]

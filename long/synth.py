@@ -82,7 +82,7 @@ def claps(d,n,seed=5):
     return o
 FX={
  # episode 10
- 'poof10':lambda:nm(join((0,.9*sw(150,46,.35)*np.exp(-tt(.35)*11)),(0,.8*bp(nz(.9),500,6000)*np.exp(-tt(.9)*6)*np.minimum(1,tt(.9)*80)),*[(.05+.055*i,.42*bell(n,1.0)) for i,n in enumerate((84,88,91,96,100,103))]))*.62,
+ 'poof10':lambda:nm(join((0,.9*sw(150,46,.35)*np.exp(-tt(.35)*11)),(0,.8*bp(nz(.9),500,6000)*np.exp(-tt(.9)*6)*np.minimum(1,tt(.9)*80)),*[(.05+.055*i,.42*bell(n,1.0)) for i,n in enumerate((84,88,91,96,100,103))]))*.5,
  'quack10':lambda:nm(join((0,quackg(330,.17)),(.24,quackg(300,.2))))*.34,'coo10':lambda:nm(join((0,.7*coog(.45)),(.42,coog(.8))))*.16,
  'flap10':lambda:nm(env(sum(bp(nz(1.7),500+200*k,2600+500*k)*np.maximum(0,np.sin(2*np.pi*(8.5+1.7*k)*tt(1.7)+k))**2 for k in range(5)),.05,.7))*.4,
  'fluff10':lambda:nm(env(lp(nz(.6),900)*np.exp(-tt(.6)*7),.015,.2))*.5,'cough10':lambda:nm(join((0,env(bp(nz(.13),350,2400),.008,.08)),(.24,.8*env(bp(nz(.17),300,2100),.008,.1))))*.3,

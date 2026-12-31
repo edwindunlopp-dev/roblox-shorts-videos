@@ -49,10 +49,10 @@ L('TAN',"Ladies and gentlemen, there will now be an interval of twenty minutes."
 L('MERV',"Sir? Are you all right in there?",{c:'mcu:MERV',lk:{MERV:[0,1.4,.9]},g:.1});
 L('MOSSH',"Yes.",{off:1,c:HD,g:.45,d:.2});
 L('MERV',"What can you see?",{c:'mcu:MERV',lk:{MERV:[0,1.4,.9]},g:.05});
-L('MOSSH',"Hat.",{off:1,c:HD,g:.5,d:.4});
+L('MOSSH',"It's a hat.",{off:1,c:HD,g:.5,d:.4});
 L('MERV',"Hold on! I'll get you out!",{c:[[-.9,2.8,7.6,-.7,1.8,.4,34],[-.8,2.7,7.0,-.6,1.8,.4,34]],a:{MERV:'reach10'},f:{MERV:'firm'},lk:{MERV:[0,1.2,.9],PEG:[0,1.6,.9]},g:.1,fx:[['clatter6',.6]]});
 L('PEG',"That's not him.",{pull:1,c:[[-.5,2.7,7.2,-.4,2.1,.4,34],[-.5,2.7,6.9,-.4,2.1,.4,34]],a:{MERV:'show10'},lk:{MERV:[-1.1,3,1.8],PEG:'MERV'},g:.4,fx:[['pop',.02]]});
-L('PEG',"Nor's that.",{pull:2,c:[[-.5,2.7,7.2,-.4,2.1,.4,34],[-.5,2.7,6.9,-.4,2.1,.4,34]],a:{MERV:'show10'},lk:{MERV:[-1.1,3,1.8],PEG:'MERV'},g:.35,fx:[['pop',.02],['quack10',.12]]});
+L('PEG',"And nor is that.",{pull:2,c:[[-.5,2.7,7.2,-.4,2.1,.4,34],[-.5,2.7,6.9,-.4,2.1,.4,34]],a:{MERV:'show10'},lk:{MERV:[-1.1,3,1.8],PEG:'MERV'},g:.35,fx:[['pop',.02],['quack10',.12]]});
 L('MERV',"I spent six YEARS on that trapdoor. I just wanted to do ONE trick, Peg. One real trick.",{pull:0,c:'mcu:MERV',to:'PEG',f:{MERV:'sad'},g:.15});
 L('MERV',"Where I know how it's done.",{c:'cu:MERV',to:'PEG',f:{MERV:'sad'},g:.12,d:.35});
 L('PEG',"There's somebody at the door. I'll get it.",{c:'mcu:PEG',lk:{PEG:[4.6,2,-3]},g:.55,fx:[['knock',.0]]});
@@ -100,7 +100,7 @@ L('PEG',"Take my legs. They're the sensible half.",{c:[[2.2,2.4,8.6,2.3,1.5,.6,3
 L('PEG',"Whatever they feel, I feel. If you're in trouble, I'll know.",{c:'mcu:PEG',to:'MERV',g:.05,d:.1});
 L('PEG',"Mervyn. My laces.",{c:'cu:PEG',to:'MERV',f:{PEG:'soft'},g:.35,d:.25});
 B(2.6,{mu:'laces10a',lace:1,p:{MERV:at(2.0,1.75,.62,{mood:'soft',act0:'kneel10'}),VELVET:null,LOR:null,LEGS:at(3.25,2.15,-.3)},c:[[2.5,1.9,8.0,2.6,1.05,1.8,32],[2.6,1.6,7.2,2.7,.9,1.8,32]],lk:{MERV:[3.0,.6,3.4]},fx:[['towel',.5],['towel',1.3]]});
-L('PEG',"He does them every night. I can't reach. Not since March.",{c:'mcu:PEG',lk:{PEG:[3.4,1.2,3]},f:{PEG:'soft'},g:.1});
+L('PEG',"He does them every night. I can't reach. Not since March.",{hide:['MERV'],c:'mcu:PEG',lk:{PEG:[3.4,1.2,3]},f:{PEG:'soft'},g:.1});
 L('MERV',"Double knot. Sorry, Peg. About the sawing.",{lace:1,c:[[2.2,2.2,8.4,2.3,1.45,1.6,33],[2.2,2.2,8.1,2.3,1.45,1.6,33]],lk:{MERV:'PEG'},f:{MERV:'sad'},g:.2,d:.1});
 B(1.5,{ket:1,poof:[-4.9,1.9,-1.5,.05,.7],p:{MERV:null,LEGS:null},c:[[-4.3,2.4,3.4,-4.8,1.9,-1.6,32],[-4.4,2.4,3.0,-4.8,1.9,-1.6,32]],fx:[['poof10',.03],['squawk10',.55]]});
 L('PEG',"I liked that kettle.",{ket:1,mu:'stop',c:'mcu:PEG',lk:{PEG:[-4.9,1.9,-1.5]},f:{PEG:'tired'},g:.3,d:.2});
@@ -123,7 +123,7 @@ L('LOR',"FALLING!",{c:'cu:LOR',to:'MERV',f:{LOR:'scared'},sk0:.6,g:.05});
 B(1.9,{hank:1,c:[[-.8,3.6,10.6,-.4,3.6,0,38],[-.8,3.4,10.2,-.4,3.4,0,38]],a:{MERV:'climb10'},p:{MERV:at(-2.25,.3,.3,{y:2.2,mood:'scared',act0:'flail'})},lk:{MERV:[-1.2,6,1],LOR:'MERV'},f:{MERV:'firm'},fx:[['zip',.1],['zip',.55],['zip',1.0]]});
 L('MERV',"It isn't tied to ANYTHING!",{hank:1,c:'mcu:MERV',a:{MERV:'climb10'},lk:{MERV:'LOR'},f:{MERV:'scared'},g:.02});
 L('LOR',"They never ARE! Brace yourself! Here comes the FALSE BOTTOM!",{c:'mcu:LOR',lk:{LOR:[1,-1,5]},f:{LOR:'joy'},sk0:.6,g:.02});
-L('MERV',"SORRYYYY!",{c:[[.2,5.4,10.4,.6,2.0,0,40],[.2,8.0,11.4,.6,1.4,0,44]],lk:{MERV:[-1,-4,4]},f:{MERV:'scared'},white:1,g:.02,d:.35,sh:.03});
+L('MERV',"SORRY!",{c:[[.2,5.4,10.4,.6,2.0,0,40],[.2,8.0,11.4,.6,1.4,0,44]],lk:{MERV:[-1,-4,4]},f:{MERV:'scared'},white:1,g:.02,d:.35,sh:.03});
 
 // ===== 6. WHERE THE DOVES GO
 scene('doves',{MERV:at(-1.7,1.5,.2,{y:-.75,mood:'shock',act0:'flail'}),LOR:at(.8,1.5,-.2,{y:-1.25,mood:'shock',act0:'flail'}),LEGS:at(3.6,1.2,-.3)},{heap:1});
@@ -210,7 +210,7 @@ L('MOSS',"Did I miss the ice cream?",{cup:1,c:'mcu:MOSS',to:'MERV',g:.5,d:.35});
 L('MERV',"Right! Everybody! We're going HOME!",{c:[[0,4.0,15.4,0,2.6,-2,40],[0,3.9,14.8,0,2.6,-2,40]],lk:{MERV:[0,3,-6]},a:{MERV:'cheer'},cr:'cheer',f:{MERV:'joy',TUP:'joy'},g:.05,fx:[['cheer',.7]]});
 L('MERV',"Which way is out?",{mu:'stop',c:'mcu:MERV',lk:{MERV:[1,2,8]},f:{MERV:'happy'},g:.05,d:.1});
 const RA=at(-1.2,2.6,-.1,{mood:'tired'}),RD=at(1.55,2.6,-.2,{mood:'tired'});
-L('ABRA',"Up.",{p:{ABRA:RA,DABRA:RD,LEGS:at(-3.9,2.9,.6)},hop:1,c:[[0,2.9,11.8,0,1.8,0,36],[0,2.9,11.6,0,1.8,0,36]],lk:{ABRA:[0,9,-6],DABRA:[0,9,-6],MERV:'ABRA',LOR:'ABRA',MOSS:'ABRA'},g:.35,d:.15,fx:[['pop',.05],['pop',.17]]});
+L('ABRA',"Up there.",{p:{ABRA:RA,DABRA:RD,LEGS:at(-3.9,2.9,.6)},hop:1,c:[[0,2.9,11.8,0,1.8,0,36],[0,2.9,11.6,0,1.8,0,36]],lk:{ABRA:[0,9,-6],DABRA:[0,9,-6],MERV:'ABRA',LOR:'ABRA',MOSS:'ABRA'},g:.35,d:.15,fx:[['pop',.05],['pop',.17]]});
 B(2.4,{p:{ABRA:null,DABRA:null},cr:'lookup',mu:'hole10',c:[[0,1.9,13.5,0,3.0,-3,42],[0,1.8,13.5,0,10.5,-24,42]],lk:{MERV:[0,13,-28],LOR:[0,13,-28],TUP:[0,13,-28],MOSS:[0,13,-28]}});
 L('MERV',"Is that the top of the HAT?",{c:'cu:MERV',lk:{MERV:[-1,8,3]},f:{MERV:'shock'},g:.1});
 L('DABRA',"And nobody can pull himself out of a hat.",{p:{ABRA:RA,DABRA:RD},c:'mcu:DABRA',to:'MERV',g:.1});

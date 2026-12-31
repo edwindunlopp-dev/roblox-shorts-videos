@@ -235,7 +235,7 @@ L('PEG',"Not YOU!",{inhat:1,c:'cu:PEG',lk:{PEG:[-.6,2.3,1.5]},f:{PEG:'angry'},g:
 L('PEG',"Open sesame! Hocus pocus! PLEASE!",{p:{ABRA:null,DABRA:null},c:'mcu:PEG',a:{PEG:'wand10'},lk:{PEG:[-.6,1.8,1.5]},f:{PEG:'angry'},g:.1});
 L('VELVET',"Have you tried saying it as though it MATTERS?",{c:'mcu:VELVET',to:'PEG',f:{VELVET:'smug'},g:.05,d:.1});
 L('PEG',"OI!",{c:[[-.9,2.8,6.6,-.9,2.0,1,33],[-.9,2.8,6.2,-.9,2.0,1,33]],a:{PEG:'peer10'},lk:{PEG:[-.6,.8,1.6]},f:{PEG:'angry'},g:.15,d:.1});
-scene('town',{MOSS:TS(),TUP:TT({mood:'shock'}),MERV:TM_(),LOR:TL(),LEGS:TG(),PEG:at(0,-33,0,{sz:6.2,y:-2.6,mood:'angry',act0:'peer10b'})},{cr:'duck',cup:1,sky10:1});
+scene('town',{MOSS:TS(),TUP:TT({mood:'shock'}),MERV:TM_(),LOR:TL(),LEGS:TG(),PEG:at(0,-36.4,0,{sz:6.5,y:-3.2,mood:'angry',act0:'peer10b'})},{cr:'duck',cup:1,sky10:1});
 L('PEGS',"MERVYN! ARE YOU DOWN THERE?",{mu:'stop',c:[[0,2.0,15.0,0,6.4,-10,42],[0,2.0,14.4,0,8.6,-14,30]],lk:{PEG:[0,4,0],MERV:'PEG',LOR:'PEG',TUP:'PEG',MOSS:'PEG'},sh:.03,g:.25,d:.1,fx:[['rumble',0]]});
 L('MERV',"PEG! We're DOWN here! PEG!",{cr:'lookup',c:'mcu:MERV',lk:{MERV:[-1,8,3]},a:{MERV:'wave'},f:{MERV:'joy'},g:.05});
 L('PEGS',"I CAN'T HEAR A THING. IT'S JUST A HAT.",{c:[[0,2.0,14.4,0,10.8,-20,24],[0,2.0,14.4,0,11.0,-20,22]],lk:{PEG:[0,4,0],MERV:'PEG',LOR:'PEG',TUP:'PEG',MOSS:'PEG'},f:{PEG:'worry'},sh:.02,g:.1,d:.3});

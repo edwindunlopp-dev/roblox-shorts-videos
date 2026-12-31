@@ -1,0 +1,7 @@
+9360
+7 1224 1224
+-rw-r--r-- 1 root root 92928267 Dec 30 23:13 ep10/final.mp4
+stream|codec_name=h264|width=1920|height=1080|r_frame_rate=24/1
+stream|codec_name=aac|r_frame_rate=0/0
+format|duration=611.958333|size=92928267
+FINISHED

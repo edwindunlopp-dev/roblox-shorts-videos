@@ -303,7 +303,7 @@ L('GWEN',"Scream.",{c:'cu:GWEN',lk:{GWEN:[1.6,2.7,8]},g:.3,d:.35});
 B(1.5,{c:[[1.6,3.9,9.2,1.6,2.4,-.5,36],[1.6,3.6,8.6,1.6,2.4,-.5,36]],fast:1,f:{TROT:'joy',GWEN:'joy'},a:{TROT:'cheer',GWEN:'grip12'},lk:{TROT:[1.4,3,8],GWEN:[1.5,2.6,8]},sh:.02,fx:[['cheer',0]]});
 scene('sq',{GWEN:at(2.5,-.2,.5,{mood:'neutral'}),BERT:at(7.2,-6,0,{mood:'joy'})},{tod:'dusk',lit:1,slide:'BERT',crowd:'cheer'});
 L('BERT',"Wheeeeeeeee!",{crowd:'none',c:[[5.4,5.6,7.4,7.0,7.4,-6,52],[4.9,2.8,7.0,6.8,2.6,-5,50]],a:{BERT:'slide12'},lk:{GWEN:'BERT'},g:.15,d:1.3,fx:[['slidedown',.1],['thud',2.2]]});
-L('GWEN',"He said 'whee'.",{slide:0,p:{BERT:at(6.2,.6,-.35,{mood:'joy'}),STILL:at(2.0,-.1,.4,{mood:'happy'})},c:'mcu:GWEN',to:'STILL',g:.25});
+L('GWEN',"He said 'whee'.",{slide:0,p:{BERT:at(6.2,.6,-.35,{mood:'joy'}),STILL:at(.2,.1,.45,{mood:'happy'})},c:'mcu:GWEN',to:'STILL',g:.25});
 L('STILL',"I HEARD him.",{slide:0,c:'mcu:STILL',to:'GWEN',f:{STILL:'smug'},g:.3,d:.2});
 B(1.7,{slide:0,clk:1,c:[[-3.6,3.0,8.4,-4.8,4.4,-4.5,46],[-3.4,3.0,8.4,-4.8,6.2,-4.5,46]],fx:[['whoosh',.3],['bong12',1.0]]});
 scene('sq',{},{tod:'dusk',lit:1,crowd:'cheer'});

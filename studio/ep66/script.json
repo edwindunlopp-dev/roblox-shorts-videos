@@ -1,0 +1,310 @@
+[
+ {
+  "id": "rule",
+  "who": "TODD",
+  "text": "In this town, nobody is allowed to make a mistake.",
+  "gap": 0.05
+ },
+ {
+  "id": "c1",
+  "who": "TOWN",
+  "text": "I meant to do that!",
+  "gap": 0.35,
+  "crowd": 1,
+  "shout": 1,
+  "cg": 0.13
+ },
+ {
+  "id": "lib",
+  "who": "TODD",
+  "text": "The architect held the plans upside down.",
+  "gap": 0.35
+ },
+ {
+  "id": "lib2",
+  "who": "TODD",
+  "text": "That's our library.",
+  "gap": 0.3
+ },
+ {
+  "id": "lib3",
+  "who": "TDAD",
+  "text": "I meant to do that.",
+  "gap": 0.45
+ },
+ {
+  "id": "pho",
+  "who": "TODD",
+  "text": "My neighbor's wedding photographer held the camera backwards.",
+  "gap": 0.4
+ },
+ {
+  "id": "pho2",
+  "who": "TODD",
+  "text": "She has four hundred pictures of his nose.",
+  "gap": 0.35
+ },
+ {
+  "id": "pil",
+  "who": "TODD",
+  "text": "And a pilot once landed on my street.",
+  "gap": 0.45
+ },
+ {
+  "id": "pil2",
+  "who": "TODD",
+  "text": "We're an airport now.",
+  "gap": 0.4
+ },
+ {
+  "id": "tod",
+  "who": "TODD",
+  "text": "I'm Todd. I'm 34. I sell erasers.",
+  "gap": 0.45
+ },
+ {
+  "id": "tod2",
+  "who": "TODD",
+  "text": "It's slow.",
+  "gap": 0.45
+ },
+ {
+  "id": "bro",
+  "who": "TODD",
+  "text": "My brothers are Matthew, Mark, and Luke.",
+  "gap": 0.4
+ },
+ {
+  "id": "pln",
+  "who": "TODD",
+  "text": "My dad plans everything. Five hooks. Five chairs.",
+  "gap": 0.55
+ },
+ {
+  "id": "six",
+  "who": "TODD",
+  "text": "There are six of us.",
+  "gap": 0.4
+ },
+ {
+  "id": "wan",
+  "who": "TODD",
+  "text": "I'd just like to hear somebody say, oops.",
+  "gap": 0.55
+ },
+ {
+  "id": "a1",
+  "who": "TODD",
+  "text": "So I knocked over a vase at the museum.",
+  "gap": 0.45
+ },
+ {
+  "id": "a1b",
+  "who": "TODD",
+  "text": "Now it's forty of their best pieces.",
+  "gap": 0.85
+ },
+ {
+  "id": "a2",
+  "who": "TODD",
+  "text": "So I went out with my pants on my head.",
+  "gap": 0.45
+ },
+ {
+  "id": "a2b",
+  "who": "TODD",
+  "text": "By lunch, they were sold out.",
+  "gap": 0.5
+ },
+ {
+  "id": "a3",
+  "who": "TODD",
+  "text": "So I just said it. Out loud.",
+  "gap": 0.45
+ },
+ {
+  "id": "oo",
+  "who": "TODD",
+  "text": "Oops.",
+  "gap": 0.45
+ },
+ {
+  "id": "c2",
+  "who": "TOWN",
+  "text": "He meant to do that!",
+  "gap": 1.1,
+  "crowd": 1,
+  "shout": 1,
+  "cg": 0.13
+ },
+ {
+  "id": "a3b",
+  "who": "TODD",
+  "text": "Now it's a perfume.",
+  "gap": 0.4
+ },
+ {
+  "id": "nt",
+  "who": "TODD",
+  "text": "That night, I found my dad in the library.",
+  "gap": 0.8
+ },
+ {
+  "id": "t1",
+  "who": "TODD",
+  "text": "Dad. When I was six, I asked you if I was a mistake.",
+  "gap": 0.6
+ },
+ {
+  "id": "t2",
+  "who": "TODD",
+  "text": "You never answered.",
+  "gap": 0.7
+ },
+ {
+  "id": "d1",
+  "who": "TDAD",
+  "text": "I built a sign.",
+  "gap": 0.7
+ },
+ {
+  "id": "t3",
+  "who": "TODD",
+  "text": "That was for me?",
+  "gap": 1.7
+ },
+ {
+  "id": "d2",
+  "who": "TDAD",
+  "text": "The town took it pretty hard.",
+  "gap": 0.5
+ },
+ {
+  "id": "d3",
+  "who": "TDAD",
+  "text": "I only ever made one mistake, Todd.",
+  "gap": 1.0
+ },
+ {
+  "id": "t4",
+  "who": "TODD",
+  "text": "I know.",
+  "gap": 0.9
+ },
+ {
+  "id": "d4",
+  "who": "TDAD",
+  "text": "The library.",
+  "gap": 0.9
+ },
+ {
+  "id": "d5",
+  "who": "TDAD",
+  "text": "People ask. I tell them, I meant to do that.",
+  "gap": 0.7
+ },
+ {
+  "id": "t5",
+  "who": "TODD",
+  "text": "Did you?",
+  "gap": 0.45
+ },
+ {
+  "id": "d6",
+  "who": "TDAD",
+  "text": "No.",
+  "gap": 0.8
+ },
+ {
+  "id": "ft",
+  "who": "TODD",
+  "text": "There was a footprint on the plans. A small one.",
+  "gap": 1.0
+ },
+ {
+  "id": "d7",
+  "who": "TDAD",
+  "text": "It was the day you came home.",
+  "gap": 0.6
+ },
+ {
+  "id": "d8",
+  "who": "TDAD",
+  "text": "I had the plans in this arm. And you in this one.",
+  "gap": 0.4
+ },
+ {
+  "id": "d9",
+  "who": "TDAD",
+  "text": "Guess which one I was looking at.",
+  "gap": 0.6
+ },
+ {
+  "id": "d10",
+  "who": "TDAD",
+  "text": "Oops.",
+  "gap": 1.5
+ },
+ {
+  "id": "sg",
+  "who": "TODD",
+  "text": "So he fixed the sign.",
+  "gap": 1.0
+ },
+ {
+  "id": "q1",
+  "who": "TODD",
+  "text": "They turned the library right side up.",
+  "gap": 1.0
+ },
+ {
+  "id": "q1b",
+  "who": "TODD",
+  "text": "They forgot about the books.",
+  "gap": 0.3
+ },
+ {
+  "id": "q2",
+  "who": "TODD",
+  "text": "The photographer tried again.",
+  "gap": 0.7
+ },
+ {
+  "id": "q2b",
+  "who": "TODD",
+  "text": "It's his ear.",
+  "gap": 0.35
+ },
+ {
+  "id": "q3",
+  "who": "TODD",
+  "text": "And the pilot made an announcement.",
+  "gap": 0.4
+ },
+ {
+  "id": "q3b",
+  "who": "TPIL",
+  "text": "Folks, this is not Chicago.",
+  "gap": 0.4
+ },
+ {
+  "id": "z1",
+  "who": "TODD",
+  "text": "And my dad built me a chair.",
+  "gap": 0.6
+ },
+ {
+  "id": "z2",
+  "who": "TODD",
+  "text": "Dad?",
+  "gap": 1.2
+ },
+ {
+  "id": "z3",
+  "who": "TDAD",
+  "text": "I meant to do that!",
+  "gap": 0.6,
+  "shout": 1,
+  "tail": 1.9
+ }
+]

@@ -1,0 +1,294 @@
+[
+{
+"id": "rule",
+"who": "MEGG",
+"text": "In this town, nobody is allowed to read the instructions.",
+"gap": 0.05
+},
+{
+"id": "h1",
+"who": "TOWN",
+"text": "How hard can it be?",
+"gap": 0.12,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "p1",
+"who": "MEGG",
+"text": "My neighbor bought a bookshelf.",
+"gap": 0.2
+},
+{
+"id": "p1b",
+"who": "MEGG",
+"text": "He's been sailing it since June.",
+"gap": 0.15
+},
+{
+"id": "p2",
+"who": "MEGG",
+"text": "Nobody knew how to set the town clock.",
+"gap": 0.25
+},
+{
+"id": "p2b",
+"who": "MEGG",
+"text": "It's been noon for nine years.",
+"gap": 0.12
+},
+{
+"id": "p2c",
+"who": "MEGG",
+"text": "We've had a lot of lunch.",
+"gap": 0.15
+},
+{
+"id": "p3",
+"who": "MEGG",
+"text": "And we have a space program.",
+"gap": 0.25
+},
+{
+"id": "p3b",
+"who": "MEGG",
+"text": "So far, they've found the wipers.",
+"gap": 0.15
+},
+{
+"id": "n1",
+"who": "MEGG",
+"text": "I'm Meg. I'm 34. I'm having a baby.",
+"gap": 0.55
+},
+{
+"id": "n2",
+"who": "MEGG",
+"text": "And I'd just like to build the crib.",
+"gap": 0.12
+},
+{
+"id": "a1",
+"who": "MEGG",
+"text": "So my dad came over to help.",
+"gap": 0.2
+},
+{
+"id": "h2",
+"who": "MEGD",
+"text": "How hard can it be?",
+"gap": 0.12
+},
+{
+"id": "a1b",
+"who": "MEGG",
+"text": "We had one piece left over.",
+"gap": 0.5
+},
+{
+"id": "a1c",
+"who": "MEGG",
+"text": "It was the bottom.",
+"gap": 0.35
+},
+{
+"id": "a1d",
+"who": "MEGG",
+"text": "Dad wrote that down. He writes everything down.",
+"gap": 0.75
+},
+{
+"id": "a2",
+"who": "MEGG",
+"text": "So I bought the instructions, from a guy in an alley.",
+"gap": 0.25
+},
+{
+"id": "a2b",
+"who": "MEGG",
+"text": "There weren't any words. Just a man, looking at a box.",
+"gap": 0.35
+},
+{
+"id": "a2c",
+"who": "MEGG",
+"text": "He didn't know, either.",
+"gap": 0.3
+},
+{
+"id": "a3",
+"who": "MEGG",
+"text": "So I let the whole town help.",
+"gap": 0.3
+},
+{
+"id": "h3",
+"who": "TOWN",
+"text": "How hard can it be?",
+"gap": 0.1,
+"shout": 1,
+"crowd": 1
+},
+{
+"id": "a3b",
+"who": "MEGG",
+"text": "Now the crib has an elevator.",
+"gap": 0.45
+},
+{
+"id": "a3c",
+"who": "MEGG",
+"text": "It still doesn't have a bottom.",
+"gap": 0.5
+},
+{
+"id": "t1",
+"who": "MEGG",
+"text": "That night, I sat on the floor with all the pieces.",
+"gap": 0.8
+},
+{
+"id": "t2",
+"who": "MEGG",
+"text": "I said, Dad. I don't think it's about the crib.",
+"gap": 0.5
+},
+{
+"id": "g1",
+"who": "MEGD",
+"text": "You know, when they handed you to me,",
+"gap": 0.9
+},
+{
+"id": "g1b",
+"who": "MEGD",
+"text": "I turned you over.",
+"gap": 0.25
+},
+{
+"id": "g2",
+"who": "MEGD",
+"text": "I was looking for the instructions.",
+"gap": 0.55
+},
+{
+"id": "h4",
+"who": "NURS",
+"text": "How hard can it be?",
+"gap": 0.5,
+"shout": 1
+},
+{
+"id": "g3",
+"who": "MEGD",
+"text": "Everybody else looked like they got some.",
+"gap": 0.6
+},
+{
+"id": "g4",
+"who": "MEGD",
+"text": "So I made it a rule. Then it wasn't just me.",
+"gap": 0.4
+},
+{
+"id": "b1",
+"who": "MEGG",
+"text": "And he handed me the red book.",
+"gap": 0.7
+},
+{
+"id": "b2",
+"who": "MEGG",
+"text": "It said, Meg. Instructions.",
+"gap": 0.35
+},
+{
+"id": "b3",
+"who": "MEGG",
+"text": "Thirty four years. Every page was crossed out.",
+"gap": 0.4
+},
+{
+"id": "b4",
+"who": "MEGG",
+"text": "Except the first one.",
+"gap": 1.0
+},
+{
+"id": "b5",
+"who": "MEGD",
+"text": "Step one. Hold her.",
+"gap": 0.9
+},
+{
+"id": "q1",
+"who": "MEGG",
+"text": "Dad? How hard can it be?",
+"gap": 1.5
+},
+{
+"id": "q2",
+"who": "MEGD",
+"text": "So hard.",
+"gap": 0.6
+},
+{
+"id": "q3",
+"who": "MEGD",
+"text": "Best thing I ever got wrong.",
+"gap": 0.7
+},
+{
+"id": "s1",
+"who": "MEGG",
+"text": "The next day, he changed the sign.",
+"gap": 0.9
+},
+{
+"id": "s2",
+"who": "MEGG",
+"text": "Somebody set the clock. We finally had dinner.",
+"gap": 0.25
+},
+{
+"id": "s3",
+"who": "MEGG",
+"text": "My neighbor's bookshelf is a bookshelf. He misses the sea.",
+"gap": 0.25
+},
+{
+"id": "s4",
+"who": "MEGG",
+"text": "And the space program found the other button.",
+"gap": 0.25
+},
+{
+"id": "z1",
+"who": "MEGG",
+"text": "Then they handed me my daughter.",
+"gap": 1.2
+},
+{
+"id": "z2",
+"who": "MEGG",
+"text": "I turned her over. Just to check.",
+"gap": 0.35
+},
+{
+"id": "z3",
+"who": "MEGG",
+"text": "That was nine days ago. Nobody's slept.",
+"gap": 0.8
+},
+{
+"id": "h5",
+"who": "TOWN",
+"text": "How hard can it be?",
+"gap": 0.45,
+"shout": 1,
+"crowd": 1,
+"p": 0.92,
+"sp": 0.82,
+"tail": 2.4
+}
+]

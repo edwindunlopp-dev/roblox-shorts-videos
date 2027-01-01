@@ -1,0 +1,342 @@
+[
+{
+"id": "rule",
+"who": "SIMO",
+"text": "In this town, nobody is allowed to buy the right size.",
+"gap": 0.05
+},
+{
+"id": "c1",
+"who": "TOWN",
+"text": "You'll grow into it!",
+"gap": 0.15,
+"shout": 1,
+"crowd": 1,
+"cg": 0.16
+},
+{
+"id": "p1",
+"who": "SIMO",
+"text": "My neighbor bought some shoes.",
+"gap": 0.25
+},
+{
+"id": "p1b",
+"who": "SIMO",
+"text": "He lives in the left one.",
+"gap": 0.2
+},
+{
+"id": "p2",
+"who": "SIMO",
+"text": "My uncle got a goldfish.",
+"gap": 0.25
+},
+{
+"id": "p2b",
+"who": "SIMO",
+"text": "So he dug it a lake.",
+"gap": 0.25
+},
+{
+"id": "p3",
+"who": "SIMO",
+"text": "And my cousin had a baby boy.",
+"gap": 0.25
+},
+{
+"id": "p3b",
+"who": "SIMO",
+"text": "She named him Grandpa.",
+"gap": 0.25
+},
+{
+"id": "c2",
+"who": "TOWN",
+"text": "He'll grow into it!",
+"gap": 0.25,
+"shout": 1,
+"crowd": 1,
+"cg": 0.16
+},
+{
+"id": "n1",
+"who": "SIMO",
+"text": "I'm Simon. I'm 34. I sell belts.",
+"gap": 0.3
+},
+{
+"id": "n1b",
+"who": "SIMO",
+"text": "It's going great.",
+"gap": 0.3
+},
+{
+"id": "n2",
+"who": "SIMO",
+"text": "I live with my grandpa. The real one.",
+"gap": 0.3
+},
+{
+"id": "n3",
+"who": "SIMO",
+"text": "I came when I was seven, just for the winter.",
+"gap": 0.25
+},
+{
+"id": "n4",
+"who": "SIMO",
+"text": "He bought me this coat.",
+"gap": 0.25
+},
+{
+"id": "n5",
+"who": "SIMO",
+"text": "I would just like to see my hands.",
+"gap": 0.3
+},
+{
+"id": "a1",
+"who": "SIMO",
+"text": "So I hung from a tree for a week.",
+"gap": 0.35
+},
+{
+"id": "a1b",
+"who": "SIMO",
+"text": "I gained an inch.",
+"gap": 0.25
+},
+{
+"id": "a1c",
+"who": "SIMO",
+"text": "By morning, so did the coat.",
+"gap": 0.4
+},
+{
+"id": "a2",
+"who": "SIMO",
+"text": "So I washed it. On hot.",
+"gap": 0.3
+},
+{
+"id": "a2b",
+"who": "SIMO",
+"text": "The laundromat shrank.",
+"gap": 0.45
+},
+{
+"id": "a3",
+"who": "SIMO",
+"text": "So I went to a tailor.",
+"gap": 0.3
+},
+{
+"id": "a3b",
+"who": "SIMO",
+"text": "He found a bigger guy.",
+"gap": 0.3
+},
+{
+"id": "c3",
+"who": "BIGG",
+"text": "You'll grow into it.",
+"gap": 0.45
+},
+{
+"id": "t1",
+"who": "SIMO",
+"text": "That night, I heard a sewing machine.",
+"gap": 0.6
+},
+{
+"id": "t2",
+"who": "SIMO",
+"text": "Grandpa? Are you making it bigger?",
+"gap": 0.7
+},
+{
+"id": "g1",
+"who": "GRMP",
+"text": "Just an inch.",
+"gap": 0.5
+},
+{
+"id": "t3",
+"who": "SIMO",
+"text": "Since when?",
+"gap": 0.45
+},
+{
+"id": "g2",
+"who": "GRMP",
+"text": "Every winter.",
+"gap": 0.45
+},
+{
+"id": "t4",
+"who": "SIMO",
+"text": "Why?",
+"gap": 0.45
+},
+{
+"id": "g3",
+"who": "GRMP",
+"text": "You don't remember what you asked me.",
+"gap": 0.65
+},
+{
+"id": "g4",
+"who": "GRMP",
+"text": "You had one little suitcase. And you said,",
+"gap": 0.5
+},
+{
+"id": "k1",
+"who": "KIDS",
+"text": "How long do I get to stay?",
+"gap": 0.5
+},
+{
+"id": "g5",
+"who": "GRMP",
+"text": "I didn't know how to say it.",
+"gap": 0.7
+},
+{
+"id": "g6",
+"who": "GRMP",
+"text": "So I bought the biggest coat in the store.",
+"gap": 0.4
+},
+{
+"id": "c4",
+"who": "GRMY",
+"text": "You'll grow into it.",
+"gap": 0.6
+},
+{
+"id": "t5",
+"who": "SIMO",
+"text": "That meant I was staying.",
+"gap": 1.25
+},
+{
+"id": "g7",
+"who": "GRMP",
+"text": "A coat that fits is for one winter.",
+"gap": 0.5
+},
+{
+"id": "g8",
+"who": "GRMP",
+"text": "You wore it to school. You told everybody.",
+"gap": 0.7
+},
+{
+"id": "k2",
+"who": "KIDS",
+"text": "It's too big! I get to stay!",
+"gap": 0.35
+},
+{
+"id": "g9",
+"who": "GRMP",
+"text": "By Friday, they all wanted one.",
+"gap": 0.5
+},
+{
+"id": "t6",
+"who": "SIMO",
+"text": "I'm 34. Why do you still add an inch?",
+"gap": 0.8
+},
+{
+"id": "g10",
+"who": "GRMP",
+"text": "In case you were still wondering.",
+"gap": 1.0
+},
+{
+"id": "t7",
+"who": "SIMO",
+"text": "It was cold in that kitchen. So I opened the coat.",
+"gap": 1.7
+},
+{
+"id": "t8",
+"who": "SIMO",
+"text": "It fits.",
+"gap": 0.9
+},
+{
+"id": "g11",
+"who": "GRMP",
+"text": "How about that. You grew into it.",
+"gap": 0.7
+},
+{
+"id": "s1",
+"who": "SIMO",
+"text": "So we fixed the sign.",
+"gap": 1.1
+},
+{
+"id": "q1",
+"who": "SIMO",
+"text": "My neighbor bought shoes that fit. He sleeps outside.",
+"gap": 0.6
+},
+{
+"id": "q2",
+"who": "SIMO",
+"text": "The goldfish grew into it.",
+"gap": 0.25
+},
+{
+"id": "q3",
+"who": "SIMO",
+"text": "And Grandpa said his first words.",
+"gap": 0.6
+},
+{
+"id": "q3b",
+"who": "BABG",
+"text": "Back in my day...",
+"gap": 0.35
+},
+{
+"id": "q4",
+"who": "SIMO",
+"text": "I finally saw my hands. They're fine.",
+"gap": 0.45
+},
+{
+"id": "z1",
+"who": "SIMO",
+"text": "Then a new kid moved in. One little suitcase.",
+"gap": 0.55
+},
+{
+"id": "z2",
+"who": "SIMO",
+"text": "So I gave her my coat.",
+"gap": 0.4
+},
+{
+"id": "k3",
+"who": "KIDN",
+"text": "It's too big.",
+"gap": 0.6
+},
+{
+"id": "c5",
+"who": "TOWN",
+"text": "You'll grow into it!",
+"gap": 0.45,
+"shout": 1,
+"crowd": 1,
+"cg": 0.16,
+"tail": 2.8
+}
+]

@@ -57,7 +57,7 @@ B(2.8,{mu:'stop',stm:1,p:{BERT:at(2.3,.4,.1,{mood:'neutral'})},c:[[1.3,3.5,7.4,1
 B(2.6,{mu:'rain13',kcl:1,krn:1,c:'cu:BERT',z:1.2,lk:{BERT:[2.4,4.4,2]},f:{BERT:'shock'},a:{BERT:'bliss13'},fx:[['rain',0]]});
 L('BERT',"Ohhh.",{kcl:1,krn:1,c:'cu:BERT',z:1.1,lk:{BERT:[2.4,3.4,4]},a:{BERT:'bliss13'},f:{BERT:'soft'},g:.1,d:.5,fx:[['rain',0]]});
 L('GUSTA',"I'm so SORRY! It's the STEAM! Hot and cold, it always makes RAIN!",{kcl:1,krn:1,c:[[.5,3.3,8.4,.7,2.5,0,38],[.5,3.2,8.0,.7,2.5,0,38]],to:'BERT',lk:{BERT:[2.4,4.4,2]},a:{GUSTA:'fret',BERT:'bliss13'},f:{GUSTA:'scared',BERT:'soft'},g:.05,fx:[['rain',0]]});
-L('BERT',"Don't stop. I mean STOP. No RAINING in the KITCHEN!",{mu:'stop',kcl:1,c:'mcu:BERT',to:'GUSTA',f:{BERT:'angry'},a:{BERT:'stampf13'},g:.35,d:.3,fx:[['drip',.1],['drip',.8]]});
+L('BERT',"Don't stop. I mean STOP. No RAINING in the KITCHEN!",{mu:'stop',kcl:1,hide:['GUSTA'],c:[[1.1,1.65,4.9,2.35,1.1,.3,34],[1.15,1.62,4.6,2.35,1.12,.3,34]],to:'GUSTA',f:{BERT:'angry'},a:{BERT:'stampf13'},g:.35,d:.3,fx:[['drip',.1],['drip',.8]]});
 
 // ===== 2b. THE SPARE ROOM
 scene('spare',{BERT:at(-1.9,1.2,.35,{mood:'neutral'}),GUSTA:at(1.3,.4,-.2,{mood:'joy'})},{ht:1,sn:0,tod:'gold'});
@@ -207,11 +207,11 @@ L('BERT',"Peace. And QUIET.",{c:[[-.4,3.0,9.8,-.5,1.9,-1,38],[-.4,2.9,9.2,-.5,1.
 B(2.4,{c:'mcu:BERT',lk:{BERT:[-1.3,1.5,7]},f:{BERT:'neutral'},fx:[['tick',.1],['tick',1.1],['tick',2.1]]});
 L('BERT',"At LAST.",{c:'cu:BERT',lk:{BERT:[-1.3,1.5,7]},f:{BERT:'worry'},g:.2,d:.7,fx:[['tick',.1],['tick',1.1]]});
 scene('hall',{BERT:at(.5,-1.1,.5,{mood:'joy'}),GWEN:at(2.2,-4.6,0,{mood:'neutral'})},{ht:2,door:[0,1],sn:0,hole:1,roof:0});
-L('BERT',"Come IN! Come in! Wipe your...",{mu:'less13',c:[[-.6,2.8,8.0,.9,2.1,-2,38],[-.5,2.8,7.6,.9,2.1,-2,38]],to:'GWEN',a:{BERT:'cheer'},g:.7,d:.05,fx:[['knock',0],['door',.45]]});
+L('BERT',"Come IN! Come in! Wipe your...",{mu:'less13',c:[[-.6,2.8,8.0,.9,2.1,-2,38],[-.5,2.8,7.6,.9,2.1,-2,38]],to:'GWEN',holdtray:1,a:{BERT:'cheer'},g:.7,d:.05,fx:[['knock',0],['door',.45]]});
 L('GWEN',"Is the snow in?",{door:1,c:[[1.7,2.6,1.2,2.2,2.05,-4,38],[1.7,2.6,.9,2.2,2.05,-4,38]],hide:['BERT'],lk:{GWEN:[1.0,1.6,1]},holdtray:1,g:.15,d:.1});
-L('BERT',"No. It's only me.",{door:1,c:'cu:BERT',to:'GWEN',lk:{BERT:[1.2,2.0,3]},f:{BERT:'neutral'},g:.3,d:.2});
+L('BERT',"No. It's only me.",{door:1,c:'cu:BERT',to:'GWEN',lk:{BERT:[1.2,2.0,3]},holdtray:1,f:{BERT:'neutral'},g:.3,d:.2});
 L('GWEN',"Oh.",{door:1,c:[[1.7,2.6,1.0,2.2,2.05,-4,38],[1.7,2.6,.8,2.2,2.05,-4,38]],hide:['BERT'],lk:{GWEN:[1.0,1.6,1]},holdtray:1,a:{GWEN:'slownod'},g:.3,d:.6});
-L('BERT',"You could look at the WALLPAPER.",{door:1,c:'mcu:BERT',lk:{BERT:[1.2,2.0,3]},f:{BERT:'worry'},a:{BERT:'pointL'},g:.1,d:.1});
+L('BERT',"You could look at the WALLPAPER.",{door:1,c:'mcu:BERT',lk:{BERT:[1.2,2.0,3]},holdtray:1,f:{BERT:'worry'},a:{BERT:'pointL'},g:.1,d:.1});
 L('GWEN',"No, thank you.",{door:1,c:[[1.7,2.6,1.0,2.2,2.05,-4,38],[1.7,2.6,.8,2.2,2.05,-4,38]],hide:['BERT'],lk:{GWEN:[1.0,1.6,1]},holdtray:1,g:.25,d:.2});
 B(1.7,{door:[1,0],p:{GWEN:null},c:[[-.6,2.8,8.0,.5,2.0,-2,38],[-.6,2.9,8.8,.4,2.0,-2,38]],lk:{BERT:[2.0,1.4,-2]},f:{BERT:'sad'},a:{BERT:'slump'},fx:[['door',.5]]});
 scene('kit',{BERT:at(-1.6,1.0,.1,{mood:'worry'}),GUSTA:at(-.1,-.85,0,{y:1.58,sz:.125,mood:'sad'})},{ht:1,sn:0,globe:1,in13:1});
@@ -307,7 +307,7 @@ L('BERT',"Oh, he shouldn't have said that.",{storm:.75,c:[[0,2.4,7.6,0,1.9,1.5,3
 L('GUSTAB',"I have been in a JAR! I have been LESS! I haven't relaxed since JULY!",{mu:'row13',storm:[.75,1],c:'mcu:GUSTA',to:'HUGH',a:{GUSTA:'rage13'},f:{GUSTA:'angry'},g:.1,d:.1,sh:.01,fx:[['thunder13',1.2],['wind',0]]});
 L('HUGHB',"Okay, but you're being a bit MUCH.",{mu:'stop',storm:1,c:'mcu:HUGH',to:'GUSTA',f:{HUGH:'worry'},g:.25,d:.4});
 B(1.5,{storm:1,c:[[0,2.6,8.6,0,2.0,1,39],[0,2.6,8.2,0,2.0,1,39]],lk:{BERT:[-3,10,-8],MOSS:'BERT'},f:{BERT:'angry'}});
-L('BERT',"She is EXACTLY as much as she IS!",{storm:1,p:{BERT:at(-.5,2.6,.05,{y:1.0,mood:'angry'})},crate:1,c:[[-.2,1.7,6.2,-.3,2.5,2,40],[-.2,1.6,5.7,-.3,2.6,2,40]],hide:['MOSS'],lk:{BERT:[2,7,4]},a:{BERT:'up'},f:{BERT:'angry'},g:.1,d:.15});
+L('BERT',"She is EXACTLY as much as she IS!",{storm:1,p:{BERT:at(-.5,2.6,.05,{y:1.0,mood:'angry'})},crate:1,c:[[-.2,1.7,6.2,-.3,2.5,2,40],[-.2,1.6,5.7,-.3,2.6,2,40]],hide:['MOSS'],lk:{BERT:[1.3,3.9,8]},a:{BERT:'rage13'},f:{BERT:'angry'},g:.1,d:.15});
 L('BERT',"And I LIKE it!",{storm:1,crate:1,c:'cu:BERT',lk:{BERT:[.6,4.4,8]},f:{BERT:'firm'},g:.15,d:.35});
 L('GUSTAB',"Do you?",{storm:1,mu:'hush13',c:'cu:GUSTA',lk:{GUSTA:[-3,4,10]},f:{GUSTA:'soft'},g:.35,d:.3});
 L('BERT',"GET him, Gusta!",{storm:1,crate:1,c:'mcu:BERT',lk:{BERT:[-1,6,6]},f:{BERT:'joy'},a:{BERT:'cheer'},g:.1,d:.05});

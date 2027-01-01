@@ -105,7 +105,7 @@ def storm13(d,a=1,seed=4):
 FX={
  # episode 13
  'hic13':lambda:nm(join((0,env(np.sin(2*np.pi*np.cumsum(np.interp(tt(.13),(0,.05,.13),(430,1050,700)))/SR),.006,.03)),(.0,.25*bp(nz(.1),1500,5000)*np.exp(-tt(.1)*40))))*.45,
- 'snore13':lambda:nm(ad(env(bp(nz(2.2),150,900)*np.interp(tt(2.2),(0,.9,1.0,2.2),(.1,1,.12,.75)),.1,.3),.5*env(np.sin(2*np.pi*np.cumsum(np.interp(tt(2.2),(0,.9,1.1,2.2),(240,420,700,330)))/SR)*np.interp(tt(2.2),(0,.9,1.0,2.2),(.05,.5,1,.15)),.1,.3)))*.8,
+ 'snore13':lambda:nm(ad(env(bp(nz(2.2),150,900)*np.interp(tt(2.2),(0,.9,1.0,2.2),(.1,1,.12,.75)),.1,.3),.5*env(np.sin(2*np.pi*np.cumsum(np.interp(tt(2.2),(0,.9,1.1,2.2),(240,420,700,330)))/SR)*np.interp(tt(2.2),(0,.9,1.0,2.2),(.05,.5,1,.15)),.1,.3)))*.42,
  'thunder13':lambda:nm(join((0,bp(nz(.45),250,6000)*np.exp(-tt(.45)*13)),(.04,lp(nz(2.6),190)*np.exp(-tt(2.6)*1.5)*(1+.7*np.sin(2*np.pi*2.7*tt(2.6))))))*1.0,
  'thunder13s':lambda:nm(join((0,.5*bp(nz(.16),900,6000)*np.exp(-tt(.16)*30)),(.02,bp(nz(.7),170,500)*np.exp(-tt(.7)*6))))*.4,
  # episode 12

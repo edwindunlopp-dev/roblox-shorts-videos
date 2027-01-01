@@ -37,6 +37,10 @@ V['COUNV']=(V['COUN'][0],.95,.85);V['MOSSF']=V['MOSS'][:3]+('highpass=f=300,lowp
 V.update({ # ep12 (BRAYV = Miss Bray telling how the town began)
    'BRAY':('af_heart+bf_emma',1.07,1.08),'STAN':('bm_george+bm_lewis',.97,.91),'JUDGE':('bf_alice+bf_lily',.97,1.26),'STILL':('am_eric+bm_lewis',1.05,1.08),'TROT':('bf_isabella+af_bella',1.0,.94)})
 V['BRAYV']=(V['BRAY'][0],1.0,1.05)
+V.update({ # ep13 (BERTC = Bert seizing up with cold; GUSTAS small, GUSTAT in the snow globe, GUSTAB/HUGHB as big as the sky; WX = the man on the radio; FOG = about the shed)
+   'GUSTA':('af_bella+bf_alice',1.1,.91),'HUGH':('am_michael+am_eric',.86,.88),'WX':('bm_daniel+bm_fable',1.02,1.02,'highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400,volume=1.1'),'FOG':('bm_fable+bm_lewis',.92,1.06,'lowpass=f=3000,aecho=.8:.6:90|190:.35|.2,volume=1.1'),
+   'BERTC':('am_echo+bm_daniel',.6,.92)})
+V['GUSTAS']=(V['GUSTA'][0],1.06,1.16);V['GUSTAT']=(V['GUSTA'][0],1.06,1.42,'highpass=f=300,aecho=.8:.5:22:.3,volume=1.05');V['GUSTAB']=(V['GUSTA'][0],1.02,.82,'bass=g=4,aecho=.8:.55:70|150:.25|.14');V['HUGHB']=(V['HUGH'][0],.86,.78,'bass=g=4,aecho=.8:.55:80|170:.25|.14')
 FARV='highpass=f=260,lowpass=f=3600,aecho=.8:.55:130|260:.28|.14'
 for _n in('PRIM','NED'):V[_n+'F']=V[_n][:3]+(FARV,);V[_n+'R']=V[_n][:3]+('highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400,volume=1.15',)
 V['PIMR']=V['PIM'][:3]+('highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400,volume=1.15',)
@@ -46,7 +50,7 @@ V['NOODLER']=V['NOODLE'][:3]+('highpass=f=300,lowpass=f=4000,equalizer=f=1700:g=
 V['GWENP']=V['GWEN'][:3]+('highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400',)
 RAD='highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400,volume=1.15'
 for _n in('MOSS','RUSK','KIP','PATIENCE'):V[_n+'R']=V[_n][:3]+(RAD,)
-GB={'BRAY','BRAYV','STAN','JUDGE','STILL','TROT','COUN','COUNV','MIDGE','CLIVE','MERV','PEG','PEGV','PEGS','LOR','ABRA','DABRA','TUP','TAN','DAWNA','DAWNB','DAWNC','DAWND','DAWNE','NED','NEDF','NEDR','WINNIE','SLOANE','WALTER','ANT','HAZEL','HAZELV','MAYOR','OLIVE','TWILL','THISTLE','THISTLEW','QUEEN','QUEENW','GUS','GUSW','KING','KINGP','KINGB','KINGQ','KINGW','COW1','SHREW1','DOLORESV','VELVET','DOLORES','NARR','PELL','PELLB','PELLM','WICK','DOLLY','MAGS','MAGSV','MAGSB','MAGSS','DROOP','GUARD','NEWS'}
+GB={'GUSTA','GUSTAS','GUSTAT','GUSTAB','WX','FOG','BRAY','BRAYV','STAN','JUDGE','STILL','TROT','COUN','COUNV','MIDGE','CLIVE','MERV','PEG','PEGV','PEGS','LOR','ABRA','DABRA','TUP','TAN','DAWNA','DAWNB','DAWNC','DAWND','DAWNE','NED','NEDF','NEDR','WINNIE','SLOANE','WALTER','ANT','HAZEL','HAZELV','MAYOR','OLIVE','TWILL','THISTLE','THISTLEW','QUEEN','QUEENW','GUS','GUSW','KING','KINGP','KINGB','KINGQ','KINGW','COW1','SHREW1','DOLORESV','VELVET','DOLORES','NARR','PELL','PELLB','PELLM','WICK','DOLLY','MAGS','MAGSV','MAGSB','MAGSS','DROOP','GUARD','NEWS'}
 items=json.loads(subprocess.run(['node','--input-type=module','-e',f"import I from './{ep}/story.js';console.log(JSON.stringify(I.map(i=>({{w:i.w,x:i.x,g:i.g,d:i.d}}))))"],capture_output=True,text=True,check=True).stdout)
 def whisper(a,mix=.42):
     # stage whisper: the same spectral shape, spoken by breath noise, with a little of the real voice kept underneath

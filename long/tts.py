@@ -38,7 +38,7 @@ V.update({ # ep12 (BRAYV = Miss Bray telling how the town began)
    'BRAY':('af_heart+bf_emma',1.07,1.08),'STAN':('bm_george+bm_lewis',.97,.91),'JUDGE':('bf_alice+bf_lily',.97,1.26),'STILL':('am_eric+bm_lewis',1.05,1.08),'TROT':('bf_isabella+af_bella',1.0,.94)})
 V['BRAYV']=(V['BRAY'][0],1.0,1.05)
 V.update({ # ep13 (BERTC = Bert seizing up with cold; GUSTAS small, GUSTAT in the snow globe, GUSTAB/HUGHB as big as the sky; WX = the man on the radio; FOG = about the shed)
-   'GUSTA':('af_bella+bf_alice',1.1,.91),'HUGH':('am_michael+am_eric',.86,.88),'WX':('bm_daniel+bm_fable',1.02,1.02,'highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400,volume=1.1'),'FOG':('bm_fable+bm_lewis',.92,1.06,'lowpass=f=3000,aecho=.8:.6:90|190:.35|.2,volume=1.1'),
+   'GUSTA':('af_bella+bf_alice',1.1,.91),'HUGH':('am_michael+am_eric',.86,.88),'WX':('bm_daniel+bm_fable',1.02,1.02,'highpass=f=380,lowpass=f=3300,equalizer=f=1700:g=5:w=1400,volume=1.1'),'FOG':('bm_fable+bm_lewis',.9,1.06,'lowpass=f=5000,aecho=.8:.5:90|190:.22|.12,volume=1.3'),
    'BERTC':('am_echo+bm_daniel',.6,.92)})
 V['GUSTAS']=(V['GUSTA'][0],1.06,1.16);V['GUSTAT']=(V['GUSTA'][0],1.06,1.42,'highpass=f=300,aecho=.8:.5:22:.3,volume=1.05');V['GUSTAB']=(V['GUSTA'][0],1.02,.82,'bass=g=4,aecho=.8:.55:70|150:.25|.14');V['HUGHB']=(V['HUGH'][0],.86,.78,'bass=g=4,aecho=.8:.55:80|170:.25|.14')
 FARV='highpass=f=260,lowpass=f=3600,aecho=.8:.55:130|260:.28|.14'

@@ -1,0 +1,279 @@
+[
+{
+"id": "rule",
+"who": "NELL",
+"text": "In this town, nobody is allowed to wave.",
+"gap": 0.05
+},
+{
+"id": "d1",
+"who": "NELL",
+"text": "If somebody looks happy to see you,",
+"gap": 0.15
+},
+{
+"id": "h1",
+"who": "TOWN",
+"text": "Behind you!",
+"gap": 0.1,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "p1",
+"who": "NELL",
+"text": "We have a parade. The queen just looks at you.",
+"gap": 0.3
+},
+{
+"id": "p2",
+"who": "NELL",
+"text": "The car lot had one of those inflatable guys.",
+"gap": 0.3
+},
+{
+"id": "p2b",
+"who": "NELL",
+"text": "He's in jail.",
+"gap": 0.35
+},
+{
+"id": "p3",
+"who": "NELL",
+"text": "And the ocean got a warning.",
+"gap": 0.55
+},
+{
+"id": "n1",
+"who": "NELL",
+"text": "I'm Nell. I'm 34. I drive the ferry.",
+"gap": 0.6
+},
+{
+"id": "n2",
+"who": "NELL",
+"text": "Every morning, I nod at the lighthouse keeper.",
+"gap": 0.2
+},
+{
+"id": "n2b",
+"who": "NELL",
+"text": "He looks behind him.",
+"gap": 0.35
+},
+{
+"id": "n3",
+"who": "NELL",
+"text": "I'd just like to wave at him. Once.",
+"gap": 0.8
+},
+{
+"id": "a1",
+"who": "NELL",
+"text": "So I pretended to wash my window.",
+"gap": 0.3
+},
+{
+"id": "a1b",
+"who": "NELL",
+"text": "Everybody brought me theirs.",
+"gap": 0.35
+},
+{
+"id": "a1c",
+"who": "NELL",
+"text": "I do windows now.",
+"gap": 0.35
+},
+{
+"id": "a2",
+"who": "NELL",
+"text": "So I hired an octopus.",
+"gap": 0.35
+},
+{
+"id": "a2b",
+"who": "NELL",
+"text": "He got eight tickets.",
+"gap": 1.0
+},
+{
+"id": "a3",
+"who": "NELL",
+"text": "So I held my hand perfectly still, and went out in a storm.",
+"gap": 0.45
+},
+{
+"id": "a3b",
+"who": "NELL",
+"text": "Legally, that's the boat.",
+"gap": 0.5
+},
+{
+"id": "a3c",
+"who": "NELL",
+"text": "And the whole town yelled,",
+"gap": 0.35
+},
+{
+"id": "h2",
+"who": "TOWN",
+"text": "Behind you!",
+"gap": 0.1,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "a3d",
+"who": "NELL",
+"text": "I said, yeah. I know how it works.",
+"gap": 0.25
+},
+{
+"id": "a3e",
+"who": "NELL",
+"text": "It was a rock.",
+"gap": 0.9
+},
+{
+"id": "t1",
+"who": "NELL",
+"text": "It was his rock. He made me soup.",
+"gap": 0.9
+},
+{
+"id": "q1",
+"who": "NELL",
+"text": "I said, why do you always look behind you?",
+"gap": 0.6
+},
+{
+"id": "k1",
+"who": "BARN",
+"text": "Long time ago, a ferry went by.",
+"gap": 0.8
+},
+{
+"id": "k2",
+"who": "BARN",
+"text": "There was a little girl on it, waving at me.",
+"gap": 0.3
+},
+{
+"id": "k3",
+"who": "BARN",
+"text": "So I waved back. Both arms. I jumped.",
+"gap": 0.35
+},
+{
+"id": "k4",
+"who": "BARN",
+"text": "Then I thought, nobody's that happy to see me.",
+"gap": 0.8
+},
+{
+"id": "k5",
+"who": "BARN",
+"text": "So I told myself, behind you.",
+"gap": 0.5
+},
+{
+"id": "k6",
+"who": "BARN",
+"text": "I was so embarrassed, I made it a law.",
+"gap": 0.55
+},
+{
+"id": "r1",
+"who": "NELL",
+"text": "Barnaby. You live on a rock.",
+"gap": 0.9
+},
+{
+"id": "r2",
+"who": "NELL",
+"text": "There was nobody behind you.",
+"gap": 1.9
+},
+{
+"id": "r3",
+"who": "NELL",
+"text": "I was eight. We were moving here. I didn't know anybody.",
+"gap": 0.9
+},
+{
+"id": "r4",
+"who": "NELL",
+"text": "And then a man jumped up and down for me.",
+"gap": 0.45
+},
+{
+"id": "k7",
+"who": "BARN",
+"text": "That was for me?",
+"gap": 0.9
+},
+{
+"id": "w1",
+"who": "NELL",
+"text": "So I waved.",
+"gap": 0.9
+},
+{
+"id": "w2",
+"who": "NELL",
+"text": "And he didn't look behind him.",
+"gap": 1.3
+},
+{
+"id": "s1",
+"who": "NELL",
+"text": "The next day, he changed the sign.",
+"gap": 1.5
+},
+{
+"id": "s2",
+"who": "NELL",
+"text": "The queen waved. Eleven people fainted.",
+"gap": 0.3
+},
+{
+"id": "s3",
+"who": "NELL",
+"text": "The inflatable guy got out. He's a hugger.",
+"gap": 0.3
+},
+{
+"id": "s4",
+"who": "NELL",
+"text": "And we told the ocean, go ahead.",
+"gap": 0.35
+},
+{
+"id": "z1",
+"who": "NELL",
+"text": "Now the whole town waves at Barnaby.",
+"gap": 0.5
+},
+{
+"id": "h3",
+"who": "TOWN",
+"text": "Behind you!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "k8",
+"who": "BARN",
+"text": "Nope! It's for me!",
+"gap": 0.35
+},
+{
+"id": "z2",
+"who": "NELL",
+"text": "To be fair, it was.",
+"gap": 1.7,
+"tail": 1.3
+}
+]

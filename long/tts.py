@@ -63,8 +63,8 @@ def say(w,x):
     if not os.path.exists(f):
         k=k or Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin')
         st=sum(k.get_voice_style(q) for q in v.split('+'))/len(v.split('+'))
-        X={'PEG|Abracadabra!':'Abra cadabra!','MERV|S...':'Sorry.'}.get(f'{w}|{x}',x) # said one way, written another
-        a,sr=k.create(X,voice=st,speed=sp/p,lang='en-gb' if w in GB and x!='HORNS!' else 'en-us')
+        X={'PEG|Abracadabra!':'Abra cadabra!','MERV|S...':'Sorry.','BERT|Wheeeeeeeee!':'Weeeee!'}.get(f'{w}|{x}',x) # said one way, written another
+        a,sr=k.create(X,voice=st,speed=sp/p*(.5 if x=='Wheeeeeeeee!' else 1),lang='en-gb' if w in GB and x!='HORNS!' else 'en-us')
         nz=np.where(abs(a)>.012)[0];a=a[max(0,nz[0]-400):nz[-1]+1400]
         if x=='S...':a=a[:int(.21*sr)]
         a[-600:]*=np.linspace(1,0,600);a=a*(.11/np.sqrt((a[abs(a)>.02]**2).mean()));sf.write('/tmp/a.wav',np.clip(a,-1,1),sr)

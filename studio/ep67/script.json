@@ -1,0 +1,283 @@
+[
+ {
+  "id": "rule",
+  "who": "TILD",
+  "text": "In this town, nobody is allowed to take a shortcut.",
+  "gap": 0.05
+ },
+ {
+  "id": "c1",
+  "who": "TOWN",
+  "text": "Scenic route!",
+  "gap": 0.12,
+  "shout": 1,
+  "crowd": 1
+ },
+ {
+  "id": "dash",
+  "who": "TILD",
+  "text": "Our hundred meter dash has a gift shop.",
+  "gap": 0.2
+ },
+ {
+  "id": "ton",
+  "who": "TILD",
+  "text": "My neighbor got his tonsils out.",
+  "gap": 0.25
+ },
+ {
+  "id": "foot",
+  "who": "TILD",
+  "text": "They went in through the foot.",
+  "gap": 0.12
+ },
+ {
+  "id": "prop",
+  "who": "TILD",
+  "text": "My cousin is proposing. He started with the dinosaurs.",
+  "gap": 0.25
+ },
+ {
+  "id": "ice",
+  "who": "COUZ",
+  "text": "And then came the Ice Age.",
+  "gap": 0.2
+ },
+ {
+  "id": "til",
+  "who": "TILD",
+  "text": "I'm Tilda. I'm 34. I teach second grade.",
+  "gap": 0.45
+ },
+ {
+  "id": "acr",
+  "who": "TILD",
+  "text": "I live across the street from the school.",
+  "gap": 0.15
+ },
+ {
+  "id": "two",
+  "who": "TILD",
+  "text": "It takes me two hours to get home.",
+  "gap": 0.15
+ },
+ {
+  "id": "want",
+  "who": "TILD",
+  "text": "I'd just like to walk.",
+  "gap": 0.25
+ },
+ {
+  "id": "walk",
+  "who": "TILD",
+  "text": "So I walked. I made it nine feet.",
+  "gap": 0.3
+ },
+ {
+  "id": "c2",
+  "who": "COP",
+  "text": "Scenic route!",
+  "gap": 0.12,
+  "shout": 1
+ },
+ {
+  "id": "moo",
+  "who": "TILD",
+  "text": "I got home on Tuesday. I'd seen a moose.",
+  "gap": 0.2
+ },
+ {
+  "id": "zip",
+  "who": "TILD",
+  "text": "So I built a zip line.",
+  "gap": 0.25
+ },
+ {
+  "id": "lay",
+  "who": "TILD",
+  "text": "There was a layover.",
+  "gap": 0.4
+ },
+ {
+  "id": "mail",
+  "who": "TILD",
+  "text": "So I mailed myself. Forty feet.",
+  "gap": 0.35
+ },
+ {
+  "id": "cam",
+  "who": "TILD",
+  "text": "I have a best friend now. He's a camel.",
+  "gap": 0.3
+ },
+ {
+  "id": "bus",
+  "who": "TILD",
+  "text": "So that night I took the bus, like always.",
+  "gap": 0.6
+ },
+ {
+  "id": "last",
+  "who": "TILD",
+  "text": "By the end, it's just me and Bernice. She's driven it since I was seven.",
+  "gap": 0.2
+ },
+ {
+  "id": "ask",
+  "who": "TILD",
+  "text": "Bernice? Who made that rule?",
+  "gap": 0.35
+ },
+ {
+  "id": "idid",
+  "who": "BERN",
+  "text": "Oh. I did.",
+  "gap": 0.5
+ },
+ {
+  "id": "kid",
+  "who": "BERN",
+  "text": "I had this one kid. Last stop.",
+  "gap": 0.4
+ },
+ {
+  "id": "mom",
+  "who": "BERN",
+  "text": "School let out at three. Her mom got home at five.",
+  "gap": 0.25
+ },
+ {
+  "id": "dark",
+  "who": "BERN",
+  "text": "I'd pull up, and the house was dark. And she'd say,",
+  "gap": 0.3
+ },
+ {
+  "id": "key",
+  "who": "KIDT",
+  "text": "It's okay. I have a key.",
+  "gap": 0.3
+ },
+ {
+  "id": "c3",
+  "who": "BERN",
+  "text": "So I said, scenic route.",
+  "gap": 0.55
+ },
+ {
+  "id": "why",
+  "who": "BERN",
+  "text": "And I made it a rule, so nobody would ask her why.",
+  "gap": 0.35
+ },
+ {
+  "id": "look",
+  "who": "TILD",
+  "text": "I looked out the window.",
+  "gap": 0.8
+ },
+ {
+  "id": "forty",
+  "who": "TILD",
+  "text": "My house is forty feet from the school.",
+  "gap": 0.25
+ },
+ {
+  "id": "always",
+  "who": "TILD",
+  "text": "It was always forty feet from the school.",
+  "gap": 0.3
+ },
+ {
+  "id": "far",
+  "who": "TILD",
+  "text": "Bernice. I thought we lived far away.",
+  "gap": 0.7
+ },
+ {
+  "id": "did",
+  "who": "BERN",
+  "text": "You did, honey. Until five o'clock.",
+  "gap": 0.6
+ },
+ {
+  "id": "circ",
+  "who": "TILD",
+  "text": "Every day, she drove around my house, until the kitchen light came on.",
+  "gap": 0.9
+ },
+ {
+  "id": "home",
+  "who": "TILD",
+  "text": "So, who's home at your house?",
+  "gap": 1.5
+ },
+ {
+  "id": "bkey",
+  "who": "BERN",
+  "text": "It's okay. I have a key.",
+  "gap": 0.7
+ },
+ {
+  "id": "c4",
+  "who": "TILD",
+  "text": "Scenic route.",
+  "gap": 1.1
+ },
+ {
+  "id": "sign",
+  "who": "TILD",
+  "text": "We have a new sign.",
+  "gap": 2.0
+ },
+ {
+  "id": "dash2",
+  "who": "TILD",
+  "text": "The hundred meters takes ten seconds. Everybody misses the gift shop.",
+  "gap": 0.9
+ },
+ {
+  "id": "ton2",
+  "who": "TILD",
+  "text": "The doctor tried the mouth. He says it's much closer.",
+  "gap": 0.2
+ },
+ {
+  "id": "prop2",
+  "who": "TILD",
+  "text": "My cousin finally asked her.",
+  "gap": 0.2
+ },
+ {
+  "id": "yes",
+  "who": "GIRC",
+  "text": "I said yes at the dinosaurs.",
+  "gap": 0.3
+ },
+ {
+  "id": "nine",
+  "who": "TILD",
+  "text": "And I walked home. It took nine seconds.",
+  "gap": 0.35
+ },
+ {
+  "id": "din",
+  "who": "TILD",
+  "text": "Bernice is coming over for dinner.",
+  "gap": 0.3
+ },
+ {
+  "id": "thu",
+  "who": "TILD",
+  "text": "It's forty feet. She'll be here Thursday.",
+  "gap": 0.2
+ },
+ {
+  "id": "c5",
+  "who": "TOWN",
+  "text": "Scenic route!",
+  "gap": 0.25,
+  "shout": 1,
+  "crowd": 1
+ }
+]

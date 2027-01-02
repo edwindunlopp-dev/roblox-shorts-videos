@@ -14,7 +14,7 @@ const ext=(d,o={})=>{scene('out',{},o);B(d,o)};
 // ===== 0. ONE CUP OF TEA
 const PF=(o={})=>at(1.7,1.0,-.3,{mood:'happy',...o}),PP=(o={})=>at(-1.5,.9,.3,{mood:'proud',...o});
 scene('out',{},{spd:15,tl:0});
-L('PLATT',"Three hundred passengers. Two mountains. One cup of tea.",{off:1,fadeIn:.3,mu:'night14',c:[[3,5.5,27,-5,3.2,0,38],[1,4.4,22,-5,3.0,0,38]],g:.7,d:.2,fx:[['toot14',.05]]});
+L('PLATT',"Three hundred passengers. Two mountains. One cup of tea.",{off:1,fadeIn:.3,mu:'night14',c:[[3,4.6,26,-4,4.4,0,38],[1,3.6,21,-4,3.9,0,38]],g:.7,d:.2,fx:[['toot14',.05]]});
 scene('pantry',{FERN:PF(),PLATT:PP()},{spd:15,mp:.05});
 L('FERN',"It's only my first night, Mister Platt. Who's it for?",{c:[[.1,2.9,8.8,.1,1.9,0,36],[.1,2.8,8.3,.1,1.9,0,36]],to:'PLATT',g:.15});
 L('PLATT',"The DRIVER. All the way to the front. And do NOT spill it.",{c:'mcu:PLATT',to:'FERN',a:{PLATT:'pointR'},f:{PLATT:'firm'},g:.1});
@@ -97,19 +97,19 @@ L('BEAN',"They won't know it's ME.",{mu:'stop',cord:2,c:'cu:BEAN',lk:{BEAN:[3.0,
 // ===== 3b. NEXT DOOR
 scene('out',{},{spd:12,tl:[0,-.2]});
 B(1.9,{spd:[12,22],mu:'plum14',c:[[6,5.0,25,-4,2.6,0,38],[7,4.0,23,-3,2.0,0,38]],fx:[['windlow',0]]});
-const PL=(o={})=>at(-5.0,.2,.35,{mood:'neutral',...o}),PLF=(o={})=>at(-1.5,1.2,-.5,{mood:'happy',...o});
+const PL=(o={})=>at(-5.95,.2,.35,{mood:'neutral',...o}),PLF=(o={})=>at(-1.5,1.2,-.5,{mood:'happy',...o});
 scene('sleep',{PLUM:PL({mood:'shock'})},{spd:22,tl:-.07,cord:2,ws:0});
 L('PLUM',"Ooh! There go my EARS!",{c:'mcu:PLUM',lk:{PLUM:[-3.6,2.9,5]},a:{PLUM:'ears14'},g:.2,d:.15,fx:[['pop',.05],['pop',.4]]});
 L('PLUM',"Time to do my SMALLS.",{ws:0,c:'mcu:PLUM',lk:{PLUM:[-3.4,2.6,5]},f:{PLUM:'proud'},g:.15});
-B(2.2,{ws:1,hang:1,spd:[22,11],c:[[-3.2,3.3,9.0,-3.9,2.6,-1,39],[-3.3,3.1,8.4,-3.9,2.6,-1,39]],lk:{PLUM:[-3,4,-1.4]},a:{PLUM:'heave14'},f:{PLUM:'firm'},sh:.015,fx:[['towel',.5],['thud',.75],['brake14',.85]]});
+B(2.2,{ws:1,hang:1,spd:[22,11],c:[[-4.0,3.3,9.2,-4.3,2.6,-1,39],[-4.1,3.1,8.5,-4.3,2.6,-1,39]],lk:{PLUM:[-3,4,-1.4]},a:{PLUM:'heave14'},f:{PLUM:'firm'},sh:.015,fx:[['towel',.5],['thud',.75],['brake14',.85]]});
 scene('sleep',{PLUM:PL(),FERN:PLF()},{spd:11,tl:-.07,cord:2,ws:1});
-L('FERN',"Excuse me, madam. Have you lost a...",{c:[[-3.0,2.9,8.6,-3.2,2.2,0,38],[-3.0,2.8,8.1,-3.2,2.2,0,38]],to:'PLUM',lk:{FERN:[-3.4,3.8,-1]},f:{FERN:'shock'},g:.2,d:.25});
+L('FERN',"Excuse me, madam. Have you lost a...",{c:[[-3.6,2.9,8.9,-3.7,2.2,0,39],[-3.6,2.8,8.4,-3.7,2.2,0,39]],to:'PLUM',lk:{FERN:[-3.4,3.8,-1]},f:{FERN:'shock'},g:.2,d:.25});
 L('FERN',"Are those your SMALLS?",{c:'cu:FERN',lk:{FERN:[-3.0,3.6,0]},f:{FERN:'shock'},g:.15});
 L('PLUM',"They're small for ME.",{c:'mcu:PLUM',to:'FERN',f:{PLUM:'smug'},g:.2,d:.25});
 L('FERN',"Do you always do your washing on the TRAIN?",{c:'mcu:FERN',to:'PLUM',f:{FERN:'neutral'},g:.05});
-L('PLUM',"When my ears pop, dear. And they've put in this MARVELLOUS rail.",{c:[[-3.4,3.2,7.6,-4.0,2.8,-1,38],[-3.4,3.2,7.2,-4.0,2.8,-1,38]],hide:['FERN'],lk:{PLUM:[-3.6,3.9,-.6]},a:{PLUM:'pointR'},f:{PLUM:'happy'},g:.1});
+L('PLUM',"When my ears pop, dear. And they've put in this MARVELLOUS rail.",{c:[[-4.0,3.2,8.0,-4.4,2.7,-1,38],[-4.0,3.2,7.6,-4.4,2.7,-1,38]],hide:['FERN'],lk:{PLUM:[-3.6,3.9,-.6]},a:{PLUM:'pointR'},f:{PLUM:'happy'},g:.1});
 L('FERN',"But you're on your HOLIDAYS! You sit down. I'll fold those for you!",{c:'mcu:FERN',to:'PLUM',f:{FERN:'joy'},g:.1,d:.1});
-B(1.7,{ws:2,fold:1,cup:0,spd:[11,19],c:[[-3.0,3.0,8.2,-3.4,2.5,-1,38],[-3.0,2.9,7.8,-3.4,2.5,-1,38]],a:{FERN:'blur14'},lk:{PLUM:'FERN'},f:{PLUM:'happy',FERN:'joy'},fx:[['cards10',0],['cards10',.5],['clunk',1.25]]});
+B(1.7,{ws:2,fold:1,cup:0,spd:[11,19],c:[[-3.5,3.0,8.8,-3.7,2.4,-1,39],[-3.5,2.9,8.3,-3.7,2.4,-1,39]],a:{FERN:'blur14'},lk:{PLUM:'FERN'},f:{PLUM:'happy',FERN:'joy'},fx:[['cards10',0],['cards10',.5],['clunk',1.25]]});
 L('PLUM',"What a NICE girl.",{ws:2,c:'cu:PLUM',to:'FERN',f:{PLUM:'soft'},g:.15});
 L('FERN',"Are we going a bit FASTER?",{ws:2,spd:19,c:'mcu:FERN',lk:{FERN:[-2.2,2.6,-3]},f:{FERN:'suspicious'},a:{FERN:'wobble14'},g:.2});
 L('PLUM',"I should HOPE so. At the sea there is only ever one taxi. And it is always MINE.",{ws:2,c:'mcu:PLUM',to:'FERN',f:{PLUM:'firm'},g:.15,d:.2});
@@ -121,7 +121,7 @@ scene('dance',{LEFTY:DL()},{spd:21,crowd:'stand',mb:1});
 L('LEFTY',"Good evening, everybody. Here's a dance you all know.",{c:[[1.2,3.5,11.5,-.4,2.3,-1,40],[1.8,3.3,10.2,.4,2.3,-1,40]],lk:{LEFTY:[-1,2,4]},g:.35});
 L('LEFTY',"'Cause it's the only one we GOT.",{c:'mcu:LEFTY',lk:{LEFTY:[2.6,2.8,6]},f:{LEFTY:'smug'},g:.15,d:.1});
 L('LEFTY',"And... LEAN!",{mu:'lean14',lean:[0,1],crowd:'lean14',roll:.1,c:[[0,3.3,10.8,-.4,2.3,-1,40],[0,3.2,10.2,-.4,2.3,-1,40]],lk:{LEFTY:[-1,2,4]},a:{LEFTY:'lean14'},f:{LEFTY:'joy'},g:.15,d:.9});
-ext(2.5,{spd:21,tl:0,bend:1,leanx:[0,.32],c:[[15,3.6,10,0,2.0,-1,40],[14,3.4,9.4,0,2.0,-1,40]],fx:[['brake14',.3]]});
+ext(2.5,{spd:21,tl:0,bend:1,leanx:[0,.32],c:[[13,4.2,17,-2.5,2.2,-2,40],[12,3.8,16,-2.5,2.2,-2,40]],fx:[['brake14',.3]]});
 scene('dance',{LEFTY:DL(),FERN:DF()},{spd:19,crowd:'sway14',mb:1});
 L('FERN',"Excuse me! Have you lost a HAT?",{c:[[1.8,3.0,8.8,2.2,2.2,-1,38],[1.8,2.9,8.3,2.2,2.2,-1,38]],to:'LEFTY',g:.15});
 L('LEFTY',"A hat? Baby. Look at this HAIR.",{c:'mcu:LEFTY',to:'FERN',f:{LEFTY:'proud'},a:{LEFTY:'hair14'},g:.15,d:.15});
@@ -151,7 +151,7 @@ L('MOSS',"It's getting cold.",{c:'mcu:MOSS',lk:{MOSS:[1.6,1.3,2]},g:.2,d:.4});
 L('FERN',"That's the last coach. There isn't any MORE train.",{mu:'stop',c:'mcu:FERN',lk:{FERN:[1.2,2.0,7]},f:{FERN:'scared'},g:.15,d:.2});
 
 // ===== 6. THIS IS A RECORDING
-L('PLATTR',"Fern! It's Mister Platt! Have you found the DRIVER yet?",{off:1,c:[[-.9,3.4,9.6,-1.0,2.6,-1,39],[-.9,3.4,9.2,-1.0,2.7,-1,39]],lk:{FERN:[0,5.4,-2],MOSS:[0,5.4,-2],GWEN:[0,5.4,-2]},f:{FERN:'shock',GWEN:'angry'},spk:1,g:.45,d:.1,fx:[['bingbong14',0]]});
+L('PLATTR',"Fern! It's Mister Platt! Have you found the DRIVER yet?",{off:1,c:[[-.9,3.4,9.6,-1.0,2.6,-1,39],[-.9,3.4,9.2,-1.0,2.7,-1,39]],lk:{FERN:[0,5.4,-2],MOSS:[0,5.4,-2],GWEN:[0,5.4,-2]},f:{FERN:'shock',GWEN:'angry'},spk:1,g:1.0,d:.1,fx:[['bingbong14',0]]});
 scene('dance',{LEFTY:DL({mood:'neutral'})},{spd:12,crowd:'chairup14',mb:1,tl:.03});
 L('PLATTR',"Whatever you do, don't tell the PASSENGERS!",{off:1,c:[[.2,3.4,11.0,-.2,2.2,-1,40],[.2,3.4,10.5,-.2,2.3,-1,40]],lk:{LEFTY:[2,6,0]},f:{LEFTY:'suspicious'},g:.1});
 scene('sleep',{PLUM:PL({x:-4.2})},{spd:11,cord:2,ws:2,tl:.03});
@@ -170,7 +170,7 @@ scene('quiet',{MOSS:QM(),GWEN:QG(),FERN:QF({act0:'ball14',x:1.6,z:.6})},{spd:6,t
 L('GWEN',"This is STILL the quiet coach.",{mu:'stop',c:'mcu:GWEN',lk:{GWEN:[-3.0,2.2,6]},f:{GWEN:'angry'},g:.2,d:.35});
 
 // ===== 7. THERE WAS A BAG ON IT
-L('MOSS',"You've gone round.",{mu:'quiet14',c:[[.5,2.7,7.6,.4,1.4,0,36],[.5,2.6,7.1,.4,1.4,0,36]],lk:{MOSS:[1.6,.9,.6]},g:.5,d:.15});
+L('MOSS',"You've gone round.",{mu:'quiet14',c:[[.4,2.9,9.0,.3,1.75,0,37],[.4,2.8,8.5,.3,1.7,0,37]],lk:{MOSS:[1.6,.9,.6]},g:.5,d:.15});
 L('FERNB',"I do that. When things go WRONG.",{c:[[1.6,1.5,4.9,1.6,.95,.6,34],[1.6,1.45,4.5,1.6,.95,.6,34]],hide:['MOSS','GWEN'],g:.15});
 L('MOSS',"Okay.",{c:'mcu:MOSS',lk:{MOSS:[1.6,.9,.6]},g:.25,d:.3});
 L('FERNB',"But there MUST be a driver! Somebody drinks that tea every single NIGHT!",{c:[[1.6,1.5,4.5,1.6,.95,.6,34],[1.6,1.4,4.0,1.6,.95,.6,34]],hide:['MOSS','GWEN'],g:.05});
@@ -199,10 +199,14 @@ L('FERN',"WHO has?",{c:'cu:FERN',to:'MOSS',f:{FERN:'suspicious'},g:.05});
 L('MOSS',"The sad one. He gets cross. It goes up.",{c:'mcu:MOSS',lk:{MOSS:[-.4,2.1,6]},g:.15});
 L('FERN',"The stove goes to the ENGINE! And I told him it was LOVELY!",{c:'mcu:FERN',to:'MOSS',f:{FERN:'shock'},g:.05});
 L('MOSS',"The little one says hello. The cows move.",{c:'mcu:MOSS',lk:{MOSS:[-.4,2.1,6]},g:.15});
-L('FERN',"I tied it in a BOW!",{c:'cu:FERN',to:'MOSS',f:{FERN:'scared'},g:.02});
-L('MOSS',"The big one does her washing. It slows down.",{c:'mcu:MOSS',lk:{MOSS:[-.4,2.1,6]},g:.15});
-L('FERN',"I FOLDED it!",{c:'cu:FERN',to:'MOSS',f:{FERN:'scared'},g:.02});
-L('MOSS',"They all lean. It goes round.",{c:'cu:MOSS',lk:{MOSS:[-.4,2.1,6]},f:{MOSS:'soft'},g:.15});
+scene('sleep',{BEAN:BB({mood:'sad'})},{spd:1.5,cord:2,tl:.07});
+L('FERN',"I tied it in a BOW!",{off:1,c:[[3.2,3.5,6.4,2.9,3.0,-1,36],[3.2,3.5,6.0,2.9,3.05,-1,36]],lk:{BEAN:[3.1,4.4,-.3]},g:.02,d:.2});
+scene('quiet',{MOSS:QM(),GWEN:QG(),FERN:QF({x:1.6,z:.6,mood:'scared'})},{spd:1.5,tl:.09});
+L('MOSS',"The big one does her washing. It slows down.",{c:'mcu:MOSS',lk:{MOSS:[-.4,2.1,6]},g:.1});
+scene('sleep',{PLUM:at(-3.1,.1,.2,{mood:'proud'})},{spd:1.5,cord:2,ws:2,tl:.07});
+L('FERN',"I FOLDED it!",{off:1,c:[[-1.5,2.7,5.6,-1.7,2.1,-1,40],[-1.5,2.7,5.2,-1.7,2.1,-1,40]],lk:{PLUM:[-.9,1.9,-2]},g:.02,d:.2});
+scene('quiet',{MOSS:QM(),GWEN:QG(),FERN:QF({x:1.6,z:.6,mood:'scared'})},{spd:1.5,tl:.09});
+L('MOSS',"They all lean. It goes round.",{c:'cu:MOSS',lk:{MOSS:[-.4,2.1,6]},f:{MOSS:'soft'},g:.1});
 L('FERN',"They're doing the CHAIR!",{c:'cu:FERN',lk:{FERN:[1.2,2.2,6]},f:{FERN:'scared'},a:{FERN:'panic'},cup:0,g:.02,d:.15});
 L('FERN',"Nobody's driving the train. EVERYBODY is!",{mu:'hush14',c:'mcu:FERN',lk:{FERN:[1.2,2.0,7]},f:{FERN:'shock'},g:.3,d:.2});
 L('FERN',"And I've helped them all STOP.",{c:'cu:FERN',lk:{FERN:[1.3,1.4,6]},f:{FERN:'sad'},g:.25,d:.35});
@@ -223,7 +227,7 @@ scene('roof',{FERN:at(-5.0,.2,.9,{mood:'scared'}),MOSS:at(-7.4,.1,.9,{mood:'calm
 B(2.6,{mu:'roof14',m:{FERN:{x:-1.2,z:.2,lin:1,ry:.7},MOSS:{x:-3.9,z:.1,lin:1,ry:.7}},c:[[-3.5,3.2,11.5,-2.6,1.9,0,40],[-3.0,3.0,10.5,-2.0,1.9,0,40]],lk:{FERN:[3,1,2],MOSS:[-4,3,8]},a:{FERN:'balance14'},fx:[['wind',0],['slowsteps',.1]]});
 L('FERN',"Don't look DOWN!",{c:'mcu:FERN',to:'MOSS',lk:{FERN:[.4,1.9,5]},f:{FERN:'scared'},g:.05,fx:[['wind',0]]});
 L('MOSS',"It's nice.",{c:'mcu:MOSS',lk:{MOSS:[-2.6,.4,5]},g:.25,d:.25,fx:[['wind',0]]});
-L('FERN',"Mister PLATT?",{p:{PLATT:at(2.7,.1,-.35,{mode:'sit',y:.15,mood:'sad'})},c:[[.9,2.8,8.0,.9,1.5,0,38],[.9,2.7,7.6,.9,1.5,0,38]],hide:['MOSS'],to:'PLATT',f:{FERN:'shock'},case14:1,g:.2,d:.1,fx:[['wind',0]]});
+L('FERN',"Mister PLATT?",{p:{PLATT:at(2.7,.3,-.35,{mode:'sit',y:-.12,mood:'sad'})},c:[[.9,2.8,8.0,.9,1.5,0,38],[.9,2.7,7.6,.9,1.5,0,38]],hide:['MOSS'],to:'PLATT',f:{FERN:'shock'},case14:1,g:.2,d:.1,fx:[['wind',0]]});
 L('PLATT',"I'm leaving. I'm not really Head Guard.",{case14:1,c:'mcu:PLATT',to:'FERN',f:{PLATT:'sad'},g:.15});
 L('FERN',"What ARE you?",{case14:1,c:'mcu:FERN',to:'PLATT',f:{FERN:'shock'},g:.1});
 L('PLATT',"A PASSENGER. Eleven years ago, I asked a man where the toilet was.",{case14:1,c:'mcu:PLATT',lk:{PLATT:[2.3,1.6,6]},f:{PLATT:'sad'},g:.25});
@@ -239,12 +243,12 @@ B(1.2,{spd:-14,case14:1,p:{FERN:at(-2.6,.4,0,{act0:'ball14'}),MOSS:at(-4.1,.1,.9
 B(2.5,{mu:'bowl14',spd:-14,case14:1,rollb:1,a:{MOSS:'bowl14',PLATT:'panic'},m:{FERN:{x:13,z:.3,lin:1,w:.3,slide:1}},c:[[-1.5,2.8,8.6,-1.4,1.3,0,38],[4.5,2.8,8.6,6.0,1.2,0,40]],lk:{MOSS:[6,1,0],PLATT:[8,1,0]},f:{PLATT:'shock'},fx:[['rollball14',.3],['bonk',1.1],['clink',1.2]]});
 
 // ===== 9. THIS IS YOUR DRIVER SPEAKING
-const CM=(o={})=>at(-.95,-.5,.1,{mode:'sit',y:.72,mood:'calm',...o}),CF=(o={})=>at(1.45,.35,-.1,{mood:'worry',...o}),CP=(o={})=>at(-3.5,-.6,.35,{mood:'scared',...o});
+const CM=(o={})=>at(-1.4,-.5,.1,{mode:'sit',y:.72,mood:'calm',...o}),CF=(o={})=>at(1.45,.35,-.1,{mood:'worry',...o}),CP=(o={})=>at(-3.9,-.5,.35,{mood:'scared',...o});
 scene('cabf',{FERN:at(1.45,.35,-.1,{mood:'scared'})},{spd:-15,hatc:1,bag:1,door:1,tl:.06});
 B(1.5,{mu:'stop',c:[[.3,2.9,8.6,.2,1.9,-1,37],[.3,2.8,8.2,.2,1.9,-1,37]],uncurl:1,dropin:1,sh:.03,fx:[['crash',.25],['clink',.5]]});
 L('FERN',"I didn't spill it!",{c:'cu:FERN',lk:{FERN:[1.0,1.5,4]},f:{FERN:'joy'},g:.05,d:.2});
 L('FERN',"My BAG. It was my bag.",{c:[[.5,2.6,6.2,.1,1.6,-.5,36],[.4,2.5,5.6,-.1,1.6,-.5,36]],lk:{FERN:[-.9,1.3,-.3]},f:{FERN:'sad'},g:.15,d:.1,fx:[['quack10',1.7]]});
-scene('cabf',{FERN:CF(),MOSS:at(-1.0,-1.9,.1,{mood:'calm'}),PLATT:CP()},{spd:-15,hatc:1,bag:0,door:1,tl:.06,bagf:1});
+scene('cabf',{FERN:CF(),MOSS:at(-1.5,-1.9,.1,{mood:'calm'}),PLATT:CP()},{spd:-15,hatc:1,bag:0,door:1,tl:.06,bagf:1});
 L('FERN',"It's all yours.",{c:[[.0,3.0,9.0,-.3,1.9,-1,37],[.0,2.9,8.6,-.3,1.9,-1,37]],to:'MOSS',lk:{PLATT:'FERN'},f:{FERN:'soft'},g:.25,d:.2});
 L('MOSS',"Thank you.",{p:{MOSS:CM()},c:'mcu:MOSS',lk:{MOSS:[-.6,2.0,6]},g:.35,d:.3});
 L('FERN',"Hello! Everybody! Please! You've all got to do what you ALWAYS do!",{c:'mcu:FERN',lk:{FERN:[1.1,1.7,5]},a:{FERN:'mic14'},mic:1,cup:0,f:{FERN:'scared'},g:.15,d:.05,fx:[['feedback8',0]]});
@@ -301,7 +305,7 @@ L('FERN',"I'm so SORRY! It really WAS lovely!",{c:'mcu:FERN',lk:{FERN:[2.3,2.2,4
 
 // ===== 11. HELLO, COWS
 scene('cab',{},{spd:26,hatc:0,bag:0,cowsf:[-40,-12]});
-L('PLATT',"COWS!",{off:1,c:[[.2,3.3,5.0,.1,2.3,-3,42],[.2,3.2,4.0,.1,2.3,-3,42]],g:.55,d:.2,fx:[['moo14',.1]]});
+L('PLATT',"COWS!",{off:1,c:[[.2,3.3,5.0,.1,2.3,-3,42],[.2,3.2,4.0,.1,2.3,-3,42]],g:.3,d:1.0,fx:[['moo14',.95]]});
 scene('cabf',{FERN:CF({mood:'shock'}),MOSS:CM(),PLATT:CP()},{...CH,spd:26,tl:0});
 L('FERND',"Bean? Are you AWAKE?",{mu:'d14_2',mic:1,cup:0,a:{FERN:'mic14'},c:'mcu:FERN',lk:{FERN:[1.1,1.9,5]},f:{FERN:'scared'},g:.1});
 scene('sleep',{BEAN:BB({mood:'sad'})},{spd:24,cord:2,tl:0});
@@ -312,9 +316,9 @@ scene('cabf',{FERN:CF({mood:'sad'}),MOSS:CM(),PLATT:CP()},{...CH,spd:24,tl:0});
 L('FERND',"The helpful lady was WRONG. Jump for the end, Bean. That's what a bow is FOR.",{mic:1,cup:0,a:{FERN:'mic14'},c:'mcu:FERN',lk:{FERN:[1.1,1.8,5]},f:{FERN:'firm'},g:.2,d:.1});
 scene('sleep',{BEAN:BB({mood:'firm',mode:'stand'})},{spd:24,cord:2,tl:0});
 B(1.5,{cord:3,jumpb:1,c:[[3.3,3.0,6.6,3.1,2.7,-1,37],[3.3,3.1,6.4,3.1,2.9,-1,37]],lk:{BEAN:[3.5,4.4,-1]},a:{BEAN:'leap14'},f:{BEAN:'firm'},fx:[['boing8',.25],['creakrope14',.6]]});
-L('BEAN',"HELLO, COWS!",{cord:1,pull:1,p:{BEAN:BB({mood:'joy',mode:'stand'})},c:'mcu:BEAN',lk:{BEAN:[3.0,3.2,4]},a:{BEAN:'pull14'},f:{BEAN:'joy'},g:.02,d:.4,fx:[['tootbig14',.35]]});
+L('BEAN',"HELLO, COWS!",{cord:1,pull:2,p:{BEAN:BB({mood:'joy',mode:'stand'})},c:'mcu:BEAN',lk:{BEAN:[3.0,3.2,4]},a:{BEAN:'pullb14'},f:{BEAN:'joy'},g:.02,d:.75,fx:[['tootbig14',1.25]]});
 scene('out',{},{spd:24,tl:0});
-B(2.1,{cows:[17,9.5],cowoff:.25,c:[[13.4,2.4,11.5,8.0,1.7,0,39],[13.0,2.4,11,7.6,1.7,0,39]],fx:[['moo14',.4],['tootbig14',0]]});
+B(2.1,{cows:[17,9.5],cowoff:.25,c:[[13.4,2.4,11.5,8.0,1.7,0,39],[13.0,2.4,11,7.6,1.7,0,39]],fx:[['moo14',.9]]});
 scene('sleep',{BEAN:BB({mood:'joy',mode:'stand'})},{spd:22,cord:1,tl:0});
 L('BEAN',"They KNEW it was me!",{c:'cu:BEAN',lk:{BEAN:[3.0,2.6,5]},f:{BEAN:'joy'},g:.1,d:.2});
 
@@ -331,7 +335,7 @@ L('FERND',"Yes. I'm afraid she's left a MARK.",{mic:1,cup:0,a:{FERN:'mic14'},c:'
 scene('sleep',{PLUM:PL({x:-4.4,mood:'shock'})},{spd:42,cord:1,ws:2,tl:-.09});
 L('PLUM',"A WHAT?",{mu:'stop',c:'cu:PLUM',lk:{PLUM:[-3.4,4.0,3]},f:{PLUM:'shock'},g:.2,d:.1});
 L('FERNR',"On the BIG pair.",{off:1,c:'cu:PLUM',lk:{PLUM:[-3.4,4.0,3]},f:{PLUM:'angry'},g:.1,d:.3});
-L('PLUM',"Wash the LOT! The sheets! The CURTAINS!",{mu:'d14_3',p:{PLUM:PL()},ws:3,hang:1,c:[[-3.2,3.3,9.0,-3.9,2.6,-1,39],[-3.3,3.1,8.4,-3.9,2.6,-1,39]],lk:{PLUM:[-3,4,-1.4]},a:{PLUM:'heave14'},f:{PLUM:'angry'},sh:.02,g:.1,d:.2,fx:[['bigsplash9',0],['towel',.5],['thud',.9],['brake14',1.1]]});
+L('PLUM',"Wash the LOT! The sheets! The CURTAINS!",{mu:'d14_3',p:{PLUM:PL()},ws:3,hang:1,c:[[-4.0,3.3,9.2,-4.3,2.6,-1,39],[-4.1,3.1,8.5,-4.3,2.6,-1,39]],lk:{PLUM:[-3,4,-1.4]},a:{PLUM:'heave14'},f:{PLUM:'angry'},sh:.02,g:.1,d:.2,fx:[['towel',.5],['thud',.85],['brake14',1.7]]});
 scene('out',{},{spd:[42,20],tl:-.27,bighump:1});
 B(2.1,{sparks:1,c:[[7,2.2,14,-1,1.6,0,40],[5,2.4,15,-2,1.8,0,40]],sh:.02,fx:[['brakebig14',0]]});
 
@@ -352,7 +356,7 @@ L('FERND',"Ladies and gentlemen. Your driver would like to DANCE.",{mic:2,cup:0,
 scene('dance',{LEFTY:DL({mood:'joy'})},{spd:24,crowd:'lean14',mb:1,lean:[0,1],roll:.12});
 L('LEFTY',"And... LEAN!",{mu:'d14_4',c:[[0,3.3,10.8,-.4,2.3,-1,40],[0,3.2,10.2,-.4,2.3,-1,40]],lk:{LEFTY:[-1,2,4]},a:{LEFTY:'lean14'},f:{LEFTY:'joy'},g:.05,d:.5});
 scene('out',{},{spd:24,bend:1,leanx:[0,-.34]});
-B(2.1,{c:[[15,2.6,9,0,2.0,-1,42],[13.5,2.4,8.6,0,2.0,-1,42]],sh:.03,sparks:1,fx:[['brakebig14',0],['creak',.4]]});
+B(2.1,{c:[[14,3.0,13.5,-2.0,2.2,-2,42],[12.5,2.8,12.5,-2.0,2.2,-2,42]],sh:.03,sparks:1,fx:[['brakebig14',0],['creak',.4]]});
 scene('cabf',{FERN:CF({mood:'scared'}),MOSS:CM(),PLATT:CP()},{...CH,spd:24,tl:0,roll:-.16});
 L('PLATT',"It's not ENOUGH! We're on two WHEELS!",{c:[[.0,3.0,8.8,-.4,1.9,-1,38],[.0,2.9,8.4,-.4,1.9,-1,38]],a:{PLATT:'panic'},sh:.03,g:.02});
 L('FERND',"EVERYBODY! The whole TRAIN!",{mic:2,cup:0,spoon:2,a:{FERN:'conduct14'},c:'mcu:FERN',lk:{FERN:[1.1,2.0,5]},f:{FERN:'firm'},sh:.02,g:.05,d:.05});
@@ -365,9 +369,9 @@ B(1.5,{mu:'d14_4q',c:'ms:GWEN',lk:{GWEN:[-2.0,2.2,6]},a:{GWEN:'leanslow14'},f:{G
 scene('cabf',{FERN:CF({mood:'joy'}),MOSS:CM(),PLATT:CP({mood:'joy'})},{...CH,spd:24,tl:0,roll:.05});
 B(1.9,{mu:'d14_5',c:[[.0,3.0,9.0,-.3,1.9,-1,38],[.0,2.9,8.4,-.3,1.9,-1,38]],mic:0,cup:3,spoon:2,a:{FERN:'conduct14',PLATT:'lean14',MOSS:'lean14m'},lean:[0,1]});
 scene('out',{},{spd:24,bend:1,leanx:[-.34,0]});
-B(2.3,{c:[[14,2.6,8.8,0,2.0,-1,42],[15.5,3.0,10,0,2.0,-1,42]],thump:1.1,sh:.02,fx:[['thud',1.1],['toot14',1.35]]});
+B(2.3,{c:[[12.5,2.8,12.5,-2.0,2.2,-2,42],[13.5,3.4,15.5,-2.0,2.2,-2,42]],thump:1.1,sh:.02,fx:[['thud',1.1],['toot14',1.35]]});
 scene('cabf',{FERN:CF({mood:'joy'}),MOSS:CM(),PLATT:CP({mood:'joy'})},{...CH,spd:22,tl:0});
-L('PLATT',"You're CONDUCTING!",{c:'mcu:PLATT',to:'FERN',f:{PLATT:'joy'},g:.05});
+L('PLATT',"You're CONDUCTING!",{mu:'d14_0',c:'mcu:PLATT',to:'FERN',f:{PLATT:'joy'},g:.15});
 L('FERN',"I'm a CONDUCTOR!",{spoon:2,cup:0,c:'mcu:FERN',to:'PLATT',a:{FERN:'conduct14'},f:{FERN:'joy'},g:.05});
 L('FERN',"TRAINEE.",{mu:'stop',c:'cu:FERN',to:'PLATT',f:{FERN:'happy'},g:.3,d:.35});
 
@@ -412,37 +416,37 @@ scene('dance',{LEFTY:DL({x:3.4,mood:'angry'})},{spd:[20,12],crowd:'bags14',mb:1,
 B(2.2,{mu:'taxi14',c:[[0,3.7,11.6,-.2,2.2,-1,42],[0,3.3,10.4,-.2,2.2,-1,42]],a:{LEFTY:'flail'},sh:.03,fx:[['stampede',0],['clatter6',.2],['brakebig14',.5]]});
 scene('sleep',{PLUM:PL({x:-3.6,z:1.0,mood:'angry'})},{spd:[12,9],cord:1,ws:3,tod:'dawn'});
 L('PLUM',"MINE! It's MINE! Out of my WAY!",{c:'mcu:PLUM',lk:{PLUM:[-1.6,2.6,5]},a:{PLUM:'flail'},f:{PLUM:'angry'},sh:.03,g:.02,fx:[['stampede',0]]});
-scene('term',{},{spd:0,trn:[-26,-7.5]});
-B(2.4,{sparks:1,c:[[2.5,3.4,15,-4,2.0,-3,42],[5.0,3.0,13,0,2.0,-3,42]],sh:.02,fx:[['brakebig14',0],['gull',1.2]]});
+scene('term',{},{spd:0,trn:[-17,-7.5]});
+B(2.4,{sparks:1,c:[[1.0,3.0,10.5,-4.5,1.6,-3,42],[4.0,2.6,9.0,-1.0,1.4,-3,42]],sh:.02,fx:[['brakebig14',0],['gull',1.2]]});
 scene('cabf',{FERN:CF({mood:'scared'}),MOSS:CM(),PLATT:CP({mood:'scared'})},{...CH,spd:3,tl:0,tod:'dawn'});
 L('PLATT',"Somebody's still sitting DOWN!",{mu:'stop',c:[[.0,3.0,8.8,-.4,1.9,-1,38],[.0,2.9,8.4,-.4,1.9,-1,38]],to:'MOSS',lk:{FERN:[1,2,5],MOSS:[-.6,2.0,6]},f:{PLATT:'shock'},g:.15,d:.15});
 B(1.0,{c:'mcu:FERN',to:'MOSS',lk:{FERN:'MOSS'},f:{FERN:'shock'}});
 L('MOSS',"Oh. This is me.",{c:'mcu:MOSS',lk:{MOSS:[-.5,2.0,6]},g:.45,d:.3});
-B(1.2,{m:{MOSS:{x:-.95,z:.45,y:0,d:.8,slide:1,keep:1}},p:{MOSS:{mode:'stand'}},c:[[-.6,2.9,7.6,-.7,1.8,0,37],[-.6,2.8,7.3,-.7,1.9,0,37]],lk:{MOSS:[-.5,2.2,6],FERN:'MOSS',PLATT:'MOSS'},fx:[['creak',.5]]});
+B(1.2,{m:{MOSS:{x:-1.3,z:.45,y:0,d:.8,slide:1,keep:1}},p:{MOSS:{mode:'stand'}},c:[[-.6,2.9,7.6,-.7,1.8,0,37],[-.6,2.8,7.3,-.7,1.9,0,37]],lk:{MOSS:[-.5,2.2,6],FERN:'MOSS',PLATT:'MOSS'},fx:[['creak',.5]]});
 scene('term',{},{spd:0,trn:[-1.25,0]});
-B(2.9,{c:[[8.2,2.6,7.6,4.7,1.7,-3,36],[8.0,2.4,6.4,4.8,1.6,-3,36]],fx:[['creak',.1],['tink14',1.85],['gull',2.2]]});
+B(2.9,{c:[[6.0,2.4,5.4,4.3,1.1,-3.4,38],[5.8,2.1,4.0,4.3,.9,-3.4,38]],fx:[['creak',.1],['tink14',1.85],['gull',2.2]]});
 
 // ===== 15. VERY SMOOTH TONIGHT
 const TF=(o={})=>at(-.9,1.8,.25,{mood:'happy',...o}),TP=(o={})=>at(-3.4,1.4,.35,{mood:'happy',...o}),TM_=(o={})=>at(-5.9,1.0,.4,{mood:'calm',...o});
 scene('term',{FERN:TF(),PLATT:TP()},{spd:0,trn:0,hath:1,crowd:'rush14'});
 B(2.3,{mu:'dawn14',c:[[-1.0,3.5,12.0,-1.4,1.9,-1,40],[-1.0,3.2,11.0,-1.4,1.9,-1,40]],lk:{FERN:[3,2,3],PLATT:[3,2,3]},f:{FERN:'shock',PLATT:'shock'},fx:[['stampede',0],['bikebell',1.1]]});
-L('PLUM',"Tell the driver it was VERY smooth tonight.",{crowd:null,p:{PLUM:at(2.0,2.0,-.4,{mood:'proud'})},c:[[.6,3.0,8.8,.5,2.2,0,38],[.6,2.9,8.4,.5,2.2,0,38]],to:'FERN',g:.2});
-L('FERN',"I'll TELL her.",{crowd:null,c:'cu:FERN',to:'PLUM',f:{FERN:'joy'},g:.2,d:.3});
-L('AMB',"I burned it ALL. Nineteen years.",{crowd:null,p:{PLUM:null,AMB:at(1.7,1.9,-.35,{mood:'neutral'})},c:'mcu:AMB',to:'FERN',g:.25});
-L('FERN',"Oh, I'm so SORRY.",{crowd:null,c:'mcu:FERN',to:'AMB',f:{FERN:'sad'},g:.1});
-L('AMB',"I feel MARVELLOUS. I've started chapter TWO.",{crowd:null,c:'mcu:AMB',to:'FERN',f:{AMB:'joy'},a:{AMB:'hug14'},sheet:4,g:.2,d:.1});
-L('FERN',"Oh! Is it L...",{crowd:null,c:'mcu:FERN',to:'AMB',f:{FERN:'joy'},g:.1,d:.0});
-B(1.1,{crowd:null,mu:'stop',p:{MOSS:TM_()},c:[[-3.9,2.9,7.4,-4.4,2.0,0,37],[-3.9,2.9,7.2,-4.4,2.0,0,37]],hide:['FERN','AMB'],lk:{MOSS:[0,2,3],PLATT:[0,2,3]},f:{PLATT:'scared'}});
-L('FERN',"It's TERRIBLE.",{crowd:null,c:'cu:FERN',to:'AMB',f:{FERN:'firm'},g:.3,d:.15});
-L('AMB',"THANK you!",{mu:'dawn14',crowd:null,c:'cu:AMB',to:'FERN',f:{AMB:'joy'},g:.15,d:.25});
-L('BEAN',"Are you the DRIVER?",{crowd:null,p:{AMB:null,BEAN:at(1.2,2.2,-.5,{mood:'neutral'})},c:[[.3,2.3,6.6,.2,1.35,1,36],[.3,2.2,6.2,.2,1.35,1,36]],to:'FERN',lk:{FERN:'BEAN'},g:.3});
-L('FERN',"No. I'm only the trainee.",{crowd:null,c:'mcu:FERN',to:'BEAN',f:{FERN:'soft'},g:.25});
-L('BEAN',"Then who IS?",{crowd:null,c:'cu:BEAN',to:'FERN',f:{BEAN:'neutral'},g:.15,d:.15});
-L('FERN',"Well. YOU are. A bit.",{crowd:null,hath:0,hatb:1,c:[[.4,2.0,5.6,.3,1.3,1,36],[.4,1.9,5.1,.3,1.3,1,36]],to:'BEAN',lk:{BEAN:'FERN'},f:{FERN:'soft',BEAN:'shock'},g:.35,d:.3});
-L('BEAN',"I KNEW it.",{crowd:null,hath:0,hatb:1,c:'cu:BEAN',lk:{BEAN:[1.1,1.3,7]},f:{BEAN:'proud'},g:.3,d:.45});
-L('MOSS',"Is that tea?",{crowd:null,p:{BEAN:null,FERN:at(-1.9,1.5,-.3,{mood:'happy'}),MOSS:at(-4.7,1.3,.35,{mood:'calm'}),PLATT:null},c:[[-3.3,2.8,7.8,-3.3,1.8,0,36],[-3.3,2.7,7.3,-3.3,1.8,0,36]],to:'FERN',lk:{FERN:'MOSS'},g:.3,d:.1});
-L('FERN',"It's stone COLD, I'm afraid.",{crowd:null,cup:'MOSS',c:'mcu:FERN',to:'MOSS',f:{FERN:'worry'},g:.1});
-L('MOSS',"It always is.",{crowd:null,cup:'MOSS',a:{MOSS:'sip14'},c:'mcu:MOSS',lk:{MOSS:[-4.3,2.1,6]},f:{MOSS:'soft'},g:.45,d:.6});
+L('PLUM',"Tell the driver it was VERY smooth tonight.",{crowd:'none',p:{PLUM:at(2.0,2.0,-.4,{mood:'proud'})},c:[[.6,3.0,8.8,.5,2.2,0,38],[.6,2.9,8.4,.5,2.2,0,38]],to:'FERN',g:.2});
+L('FERN',"I'll TELL her.",{crowd:'none',c:'cu:FERN',to:'PLUM',f:{FERN:'joy'},g:.2,d:.3});
+L('AMB',"I burned it ALL. Nineteen years.",{crowd:'none',p:{PLUM:null,AMB:at(1.7,1.9,-.35,{mood:'neutral'})},c:'mcu:AMB',to:'FERN',g:.25});
+L('FERN',"Oh, I'm so SORRY.",{crowd:'none',c:'mcu:FERN',to:'AMB',f:{FERN:'sad'},g:.1});
+L('AMB',"I feel MARVELLOUS. I've started chapter TWO.",{crowd:'none',c:'mcu:AMB',to:'FERN',f:{AMB:'joy'},a:{AMB:'hug14'},sheet:4,g:.2,d:.1});
+L('FERN',"Oh! Is it L...",{crowd:'none',c:'mcu:FERN',to:'AMB',f:{FERN:'joy'},g:.1,d:.0});
+B(1.1,{crowd:'none',mu:'stop',p:{MOSS:TM_()},c:[[-3.9,2.9,7.4,-4.4,2.0,0,37],[-3.9,2.9,7.2,-4.4,2.0,0,37]],hide:['FERN','AMB'],lk:{MOSS:[0,2,3],PLATT:[0,2,3]},f:{PLATT:'scared'}});
+L('FERN',"It's TERRIBLE.",{crowd:'none',c:'cu:FERN',to:'AMB',f:{FERN:'firm'},g:.3,d:.15});
+L('AMB',"THANK you!",{mu:'dawn14',crowd:'none',c:'cu:AMB',to:'FERN',f:{AMB:'joy'},g:.15,d:.25});
+L('BEAN',"Are you the DRIVER?",{crowd:'none',p:{AMB:null,BEAN:at(1.2,2.2,-.5,{mood:'neutral'})},c:[[.3,2.3,6.6,.2,1.35,1,36],[.3,2.2,6.2,.2,1.35,1,36]],to:'FERN',lk:{FERN:'BEAN'},g:.3});
+L('FERN',"No. I'm only the trainee.",{crowd:'none',c:'mcu:FERN',to:'BEAN',f:{FERN:'soft'},g:.25});
+L('BEAN',"Then who IS?",{crowd:'none',c:'cu:BEAN',to:'FERN',f:{BEAN:'neutral'},g:.15,d:.15});
+L('FERN',"Well. YOU are. A bit.",{crowd:'none',hath:0,hatb:1,c:[[.4,2.0,5.6,.3,1.3,1,36],[.4,1.9,5.1,.3,1.3,1,36]],to:'BEAN',lk:{BEAN:'FERN'},f:{FERN:'soft',BEAN:'shock'},g:.35,d:.3});
+L('BEAN',"I KNEW it.",{crowd:'none',hath:0,hatb:1,c:'cu:BEAN',lk:{BEAN:[1.1,1.3,7]},f:{BEAN:'proud'},g:.3,d:.45});
+L('MOSS',"Is that tea?",{crowd:'none',p:{BEAN:null,FERN:at(-1.9,1.5,-.3,{mood:'happy'}),MOSS:at(-4.7,1.3,.35,{mood:'calm'}),PLATT:null},c:[[-3.3,2.8,7.8,-3.3,1.8,0,36],[-3.3,2.7,7.3,-3.3,1.8,0,36]],to:'FERN',lk:{FERN:'MOSS'},g:.3,d:.1});
+L('FERN',"It's stone COLD, I'm afraid.",{crowd:'none',cup:'MOSS',c:'mcu:FERN',to:'MOSS',f:{FERN:'worry'},g:.1});
+L('MOSS',"It always is.",{crowd:'none',cup:'MOSS',a:{MOSS:'sip14'},c:'mcu:MOSS',lk:{MOSS:[-4.3,2.1,6]},f:{MOSS:'soft'},g:.45,d:.6});
 
 // ===== 16. THE BOAT
 scene('boat',{PLATT:at(-1.3,.2,.15,{mode:'sit',y:.55,mood:'happy'}),FERN:at(1.2,.2,-.1,{mode:'sit',y:.6,mood:'happy'})},{spd:0});

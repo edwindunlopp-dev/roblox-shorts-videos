@@ -196,9 +196,12 @@ scene('quiet',{MOSS:QM(),GWEN:QG(),FERN:QF({x:1.6,z:.6,mood:'scared'})},{spd:1.5
 L('FERN',"Why are we SLOWING DOWN?",{c:'mcu:FERN',to:'MOSS',a:{FERN:'wobble14'},g:.1});
 L('MOSS',"He's stopped being cross.",{c:'mcu:MOSS',to:'FERN',g:.25});
 L('FERN',"WHO has?",{c:'cu:FERN',to:'MOSS',f:{FERN:'suspicious'},g:.05});
-L('MOSS',"The sad one. He gets cross. It goes up.",{c:'mcu:MOSS',lk:{MOSS:[-.4,2.1,6]},g:.15});
+scene('study',{AMB:SA({x:-2.3,mood:'soft',act0:'hug14'})},{spd:1.5,fire:.03,pages:1,sheet:4,tl:.1});
+L('MOSS',"The sad one. He gets cross. It goes up.",{off:1,c:[[-2.5,2.9,7.2,-3.1,1.9,-1,37],[-2.6,2.8,6.5,-3.1,1.9,-1,37]],lk:{AMB:[-2.0,1.7,5]},sheet:4,g:.15});
+scene('quiet',{MOSS:QM(),GWEN:QG(),FERN:QF({x:1.6,z:.6,mood:'scared'})},{spd:1.5,tl:.09});
 L('FERN',"The stove goes to the ENGINE! And I told him it was LOVELY!",{c:'mcu:FERN',to:'MOSS',f:{FERN:'shock'},g:.05});
-L('MOSS',"The little one says hello. The cows move.",{c:'mcu:MOSS',lk:{MOSS:[-.4,2.1,6]},g:.15});
+scene('out',{},{spd:1.5,tl:.0});
+L('MOSS',"The little one says hello. The cows move.",{off:1,cows:[24,23.5],cowoff:99,c:[[24.6,2.7,10.5,23.6,1.8,0,36],[24.6,2.6,9.4,23.6,1.8,0,36]],g:.15});
 scene('sleep',{BEAN:BB({mood:'sad'})},{spd:1.5,cord:2,tl:.07});
 L('FERN',"I tied it in a BOW!",{off:1,c:[[3.2,3.5,6.4,2.9,3.0,-1,36],[3.2,3.5,6.0,2.9,3.05,-1,36]],lk:{BEAN:[3.1,4.4,-.3]},g:.02,d:.2});
 scene('quiet',{MOSS:QM(),GWEN:QG(),FERN:QF({x:1.6,z:.6,mood:'scared'})},{spd:1.5,tl:.09});
@@ -206,7 +209,9 @@ L('MOSS',"The big one does her washing. It slows down.",{c:'mcu:MOSS',lk:{MOSS:[
 scene('sleep',{PLUM:at(-3.1,.1,.2,{mood:'proud'})},{spd:1.5,cord:2,ws:2,tl:.07});
 L('FERN',"I FOLDED it!",{off:1,c:[[-1.5,2.7,5.6,-1.7,2.1,-1,40],[-1.5,2.7,5.2,-1.7,2.1,-1,40]],lk:{PLUM:[-.9,1.9,-2]},g:.02,d:.2});
 scene('quiet',{MOSS:QM(),GWEN:QG(),FERN:QF({x:1.6,z:.6,mood:'scared'})},{spd:1.5,tl:.09});
-L('MOSS',"They all lean. It goes round.",{c:'cu:MOSS',lk:{MOSS:[-.4,2.1,6]},f:{MOSS:'soft'},g:.1});
+scene('dance',{LEFTY:DL({mood:'soft'})},{spd:1.5,crowd:'chair14',mb:1,tl:.07});
+L('MOSS',"They all lean. It goes round.",{off:1,c:[[.2,3.4,10.8,-.2,2.0,-1,40],[.2,3.2,10.2,-.2,2.0,-1,40]],lk:{LEFTY:[1.6,2.4,5]},f:{LEFTY:'soft'},g:.1});
+scene('quiet',{MOSS:QM(),GWEN:QG(),FERN:QF({x:1.6,z:.6,mood:'scared'})},{spd:1.5,tl:.09});
 L('FERN',"They're doing the CHAIR!",{c:'cu:FERN',lk:{FERN:[1.2,2.2,6]},f:{FERN:'scared'},a:{FERN:'panic'},cup:0,g:.02,d:.15});
 L('FERN',"Nobody's driving the train. EVERYBODY is!",{mu:'hush14',c:'mcu:FERN',lk:{FERN:[1.2,2.0,7]},f:{FERN:'shock'},g:.3,d:.2});
 L('FERN',"And I've helped them all STOP.",{c:'cu:FERN',lk:{FERN:[1.3,1.4,6]},f:{FERN:'sad'},g:.25,d:.35});
@@ -248,7 +253,7 @@ scene('cabf',{FERN:at(1.45,.35,-.1,{mood:'scared'})},{spd:-15,hatc:1,bag:1,door:
 B(1.5,{mu:'stop',c:[[.3,2.9,8.6,.2,1.9,-1,37],[.3,2.8,8.2,.2,1.9,-1,37]],uncurl:1,dropin:1,sh:.03,fx:[['crash',.25],['clink',.5]]});
 L('FERN',"I didn't spill it!",{c:'cu:FERN',lk:{FERN:[1.0,1.5,4]},f:{FERN:'joy'},g:.05,d:.2});
 L('FERN',"My BAG. It was my bag.",{c:[[.5,2.6,6.2,.1,1.6,-.5,36],[.4,2.5,5.6,-.1,1.6,-.5,36]],lk:{FERN:[-.9,1.3,-.3]},f:{FERN:'sad'},g:.15,d:.1,fx:[['quack10',1.7]]});
-scene('cabf',{FERN:CF(),MOSS:at(-1.5,-1.9,.1,{mood:'calm'}),PLATT:CP()},{spd:-15,hatc:1,bag:0,door:1,tl:.06,bagf:1});
+scene('cabf',{FERN:CF(),MOSS:at(.25,-1.75,.15,{mood:'calm'}),PLATT:CP()},{spd:-15,hatc:1,bag:0,door:1,tl:.06,bagf:1});
 L('FERN',"It's all yours.",{c:[[.0,3.0,9.0,-.3,1.9,-1,37],[.0,2.9,8.6,-.3,1.9,-1,37]],to:'MOSS',lk:{PLATT:'FERN'},f:{FERN:'soft'},g:.25,d:.2});
 L('MOSS',"Thank you.",{p:{MOSS:CM()},c:'mcu:MOSS',lk:{MOSS:[-.6,2.0,6]},g:.35,d:.3});
 L('FERN',"Hello! Everybody! Please! You've all got to do what you ALWAYS do!",{c:'mcu:FERN',lk:{FERN:[1.1,1.7,5]},a:{FERN:'mic14'},mic:1,cup:0,f:{FERN:'scared'},g:.15,d:.05,fx:[['feedback8',0]]});

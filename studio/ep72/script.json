@@ -1,0 +1,369 @@
+[
+{
+"id": "rule",
+"who": "FELX",
+"text": "In this town, nobody is allowed to blink.",
+"gap": 0.05
+},
+{
+"id": "h1",
+"who": "TOWN",
+"text": "You'll miss it!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "p1",
+"who": "FELX",
+"text": "At noon, the fire truck comes by with eye drops.",
+"gap": 0.2
+},
+{
+"id": "p2",
+"who": "FELX",
+"text": "We took one school picture.",
+"gap": 0.45
+},
+{
+"id": "p2b",
+"who": "FELX",
+"text": "It's banned in four states.",
+"gap": 0.2
+},
+{
+"id": "p3",
+"who": "FELX",
+"text": "And this is my neighbor.",
+"gap": 0.3
+},
+{
+"id": "p3b",
+"who": "FELX",
+"text": "He's asleep.",
+"gap": 0.5
+},
+{
+"id": "g1",
+"who": "FELX",
+"text": "Nobody remembers who started it.",
+"gap": 0.5
+},
+{
+"id": "n1",
+"who": "FELX",
+"text": "I'm Felix. I'm 34.",
+"gap": 0.25
+},
+{
+"id": "n1b",
+"who": "FELX",
+"text": "I've had an eyelash in my eye since August.",
+"gap": 0.15
+},
+{
+"id": "n2",
+"who": "FELX",
+"text": "I'd just like to blink. Once.",
+"gap": 0.2
+},
+{
+"id": "m1",
+"who": "FELX",
+"text": "This is my daughter, Daisy. She's six.",
+"gap": 0.3
+},
+{
+"id": "w1",
+"who": "MAEK",
+"text": "Dad! Watch this!",
+"gap": 0.15
+},
+{
+"id": "n3",
+"who": "FELX",
+"text": "That's the whole trick.",
+"gap": 0.95
+},
+{
+"id": "a1",
+"who": "FELX",
+"text": "First, I tried one eye at a time.",
+"gap": 0.35
+},
+{
+"id": "a1b",
+"who": "FELX",
+"text": "Turns out, that's a wink.",
+"gap": 0.35
+},
+{
+"id": "a1c",
+"who": "FELX",
+"text": "I'm engaged to four people.",
+"gap": 0.2
+},
+{
+"id": "a2",
+"who": "FELX",
+"text": "So I waited until it was completely dark.",
+"gap": 0.3
+},
+{
+"id": "b1",
+"who": "COPD",
+"text": "We heard that.",
+"gap": 1.15
+},
+{
+"id": "h2",
+"who": "TOWN",
+"text": "You'll miss it!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "a3",
+"who": "FELX",
+"text": "So I hid in the shed, and closed my eyes.",
+"gap": 0.35
+},
+{
+"id": "a3b",
+"who": "FELX",
+"text": "One second.",
+"gap": 0.2
+},
+{
+"id": "w2",
+"who": "MAEK",
+"text": "Dad! I lost a tooth!",
+"gap": 0.3
+},
+{
+"id": "w3",
+"who": "MAEK",
+"text": "You missed it.",
+"gap": 0.8
+},
+{
+"id": "t1",
+"who": "FELX",
+"text": "That night, I couldn't sleep. Nobody can, but still.",
+"gap": 0.6
+},
+{
+"id": "t2",
+"who": "FELX",
+"text": "Mrs. Bell was on her porch. In sunglasses.",
+"gap": 0.25
+},
+{
+"id": "k1",
+"who": "BELL",
+"text": "Hold still.",
+"gap": 0.4
+},
+{
+"id": "k1b",
+"who": "BELL",
+"text": "Got it. Make a wish.",
+"gap": 0.6
+},
+{
+"id": "k2",
+"who": "FELX",
+"text": "You have to close your eyes for that.",
+"gap": 0.3
+},
+{
+"id": "k3",
+"who": "BELL",
+"text": "I know how it works.",
+"gap": 0.25
+},
+{
+"id": "k5",
+"who": "FELX",
+"text": "Who made this rule, anyway?",
+"gap": 0.35
+},
+{
+"id": "k6",
+"who": "BELL",
+"text": "Oh, honey. I did.",
+"gap": 0.4
+},
+{
+"id": "k7",
+"who": "BELL",
+"text": "You'd just brought her home. I leaned over the fence and said, don't blink.",
+"gap": 0.35
+},
+{
+"id": "k8",
+"who": "BELL",
+"text": "It's just something people say.",
+"gap": 0.3
+},
+{
+"id": "k9",
+"who": "FELX",
+"text": "We made a sign.",
+"gap": 0.35
+},
+{
+"id": "k10",
+"who": "BELL",
+"text": "I saw the sign.",
+"gap": 0.3
+},
+{
+"id": "k11",
+"who": "FELX",
+"text": "But it's true. You blink, and they're grown.",
+"gap": 0.45
+},
+{
+"id": "k12",
+"who": "BELL",
+"text": "Mine sells boats.",
+"gap": 0.35
+},
+{
+"id": "k13",
+"who": "FELX",
+"text": "So how do you stand it?",
+"gap": 0.35
+},
+{
+"id": "r1",
+"who": "FELX",
+"text": "She took off the sunglasses.",
+"gap": 0.4
+},
+{
+"id": "r2",
+"who": "FELX",
+"text": "Her eyes were closed.",
+"gap": 0.6
+},
+{
+"id": "k14",
+"who": "BELL",
+"text": "He's four right now. He has soup on his head.",
+"gap": 0.6
+},
+{
+"id": "k15",
+"who": "BELL",
+"text": "You try.",
+"gap": 0.5
+},
+{
+"id": "c1",
+"who": "FELX",
+"text": "So I closed my eyes.",
+"gap": 0.5
+},
+{
+"id": "c2",
+"who": "FELX",
+"text": "And there she was. Cake in her hair.",
+"gap": 0.6
+},
+{
+"id": "k16",
+"who": "BELL",
+"text": "See? That's where you keep it.",
+"gap": 0.5
+},
+{
+"id": "o1",
+"who": "FELX",
+"text": "I opened my eyes. She was still six.",
+"gap": 0.7
+},
+{
+"id": "k17",
+"who": "FELX",
+"text": "I'm sorry I missed your tooth.",
+"gap": 0.4
+},
+{
+"id": "w4",
+"who": "MAEK",
+"text": "It's okay. I have more.",
+"gap": 0.35
+},
+{
+"id": "s1",
+"who": "FELX",
+"text": "So we changed the sign.",
+"gap": 0.6
+},
+{
+"id": "s2",
+"who": "FELX",
+"text": "We took a new school picture. Everybody blinked.",
+"gap": 0.3
+},
+{
+"id": "s3",
+"who": "FELX",
+"text": "The fire truck went back to fires.",
+"gap": 0.25
+},
+{
+"id": "s3b",
+"who": "FELX",
+"text": "There were a lot of fires.",
+"gap": 0.3
+},
+{
+"id": "s4",
+"who": "FELX",
+"text": "And this is my neighbor. He's awake.",
+"gap": 0.3
+},
+{
+"id": "s4b",
+"who": "FELX",
+"text": "He just likes it.",
+"gap": 0.3
+},
+{
+"id": "z1",
+"who": "MAEK",
+"text": "Dad! Watch this!",
+"gap": 0.35
+},
+{
+"id": "h3",
+"who": "TOWN",
+"text": "You missed it!",
+"gap": 0.9,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "z2",
+"who": "FELX",
+"text": "Do it again.",
+"gap": 0.35
+},
+{
+"id": "z3",
+"who": "FELX",
+"text": "She did it four hundred times.",
+"gap": 0.5
+},
+{
+"id": "z4",
+"who": "FELX",
+"text": "I saw most of them.",
+"gap": 0.5,
+"tail": 1.1
+}
+]

@@ -1,0 +1,345 @@
+[
+{
+"id": "rule",
+"who": "PEAR",
+"text": "In this town, nobody is allowed to name anything.",
+"gap": 0.05
+},
+{
+"id": "d1",
+"who": "PEAR",
+"text": "Because if you name it,",
+"gap": 0.15
+},
+{
+"id": "h1",
+"who": "TOWN",
+"text": "You'll get attached!",
+"gap": 0.1,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "p1",
+"who": "PEAR",
+"text": "My neighbor has triplets.",
+"gap": 0.35
+},
+{
+"id": "p1b",
+"who": "PEAR",
+"text": "This one, that one, and the other one.",
+"gap": 0.12
+},
+{
+"id": "p2",
+"who": "PEAR",
+"text": "My doctor says I have something.",
+"gap": 0.3
+},
+{
+"id": "p2b",
+"who": "PEAR",
+"text": "He's not allowed to say what.",
+"gap": 0.25
+},
+{
+"id": "p3",
+"who": "PEAR",
+"text": "And we had a hurricane. Nobody named it.",
+"gap": 0.35
+},
+{
+"id": "p3b",
+"who": "PEAR",
+"text": "It left crying.",
+"gap": 0.45
+},
+{
+"id": "g1",
+"who": "PEAR",
+"text": "There's a sign. Nobody knows which chicken.",
+"gap": 0.45
+},
+{
+"id": "n1",
+"who": "PEAR",
+"text": "Hi. I'm 34.",
+"gap": 0.5
+},
+{
+"id": "n1b",
+"who": "PEAR",
+"text": "That's the whole introduction.",
+"gap": 0.5
+},
+{
+"id": "n2",
+"who": "PEAR",
+"text": "I sell key chains.",
+"gap": 0.35
+},
+{
+"id": "n3",
+"who": "PEAR",
+"text": "Every morning, the egg man leaves me a carton. Pearl brand.",
+"gap": 0.35
+},
+{
+"id": "n4",
+"who": "PEAR",
+"text": "One morning, there was a chicken in it.",
+"gap": 0.3
+},
+{
+"id": "n5",
+"who": "PEAR",
+"text": "And I'd just like to call her something.",
+"gap": 0.35
+},
+{
+"id": "a1",
+"who": "PEAR",
+"text": "So I tried to sneeze it.",
+"gap": 0.35
+},
+{
+"id": "a1b",
+"who": "PEAR",
+"text": "Ah. Ah. Agatha!",
+"gap": 0.3
+},
+{
+"id": "b1",
+"who": "TOWN",
+"text": "Bless you!",
+"gap": 0.15,
+"crowd": 1,
+"shout": 1
+},
+{
+"id": "a1c",
+"who": "PEAR",
+"text": "I got two weeks in a bubble.",
+"gap": 0.35
+},
+{
+"id": "a2",
+"who": "PEAR",
+"text": "So I let her write it down herself.",
+"gap": 0.35
+},
+{
+"id": "a2b",
+"who": "PEAR",
+"text": "Nobody can read it.",
+"gap": 0.5
+},
+{
+"id": "a2c",
+"who": "PEAR",
+"text": "It's chicken scratch.",
+"gap": 0.3
+},
+{
+"id": "a3",
+"who": "PEAR",
+"text": "So I drove nine hours, to a town where it's legal.",
+"gap": 0.4
+},
+{
+"id": "c1",
+"who": "CLKN",
+"text": "Name?",
+"gap": 0.35
+},
+{
+"id": "a3b",
+"who": "PEAR",
+"text": "I said, that's why I'm here.",
+"gap": 0.25
+},
+{
+"id": "c2",
+"who": "CLKN",
+"text": "No, ma'am. Yours.",
+"gap": 0.35
+},
+{
+"id": "a3c",
+"who": "PEAR",
+"text": "It was a long drive home.",
+"gap": 1.1
+},
+{
+"id": "t1",
+"who": "PEAR",
+"text": "He was on my porch, with the eggs.",
+"gap": 0.7
+},
+{
+"id": "q1",
+"who": "PEAR",
+"text": "I said, which chicken?",
+"gap": 0.5
+},
+{
+"id": "k1",
+"who": "EGGM",
+"text": "I had a hen. Eleven years. She rode up front.",
+"gap": 0.6
+},
+{
+"id": "k2",
+"who": "EGGM",
+"text": "I never named her. I thought it would hurt less.",
+"gap": 0.45
+},
+{
+"id": "q2",
+"who": "PEAR",
+"text": "Did it?",
+"gap": 0.6
+},
+{
+"id": "k3",
+"who": "EGGM",
+"text": "No.",
+"gap": 0.7
+},
+{
+"id": "k4",
+"who": "EGGM",
+"text": "I still go out at night to call her in.",
+"gap": 0.8
+},
+{
+"id": "k5",
+"who": "EGGM",
+"text": "And I don't know what to yell.",
+"gap": 0.5
+},
+{
+"id": "k6",
+"who": "EGGM",
+"text": "So I made it a rule. You'll get attached.",
+"gap": 1.3
+},
+{
+"id": "r1",
+"who": "PEAR",
+"text": "I said, well. You named the eggs. Pearl.",
+"gap": 0.7
+},
+{
+"id": "k7",
+"who": "EGGM",
+"text": "That's not the eggs.",
+"gap": 0.7
+},
+{
+"id": "k8",
+"who": "EGGM",
+"text": "That's you.",
+"gap": 0.9
+},
+{
+"id": "r2",
+"who": "PEAR",
+"text": "There was a different name in every carton.",
+"gap": 1.2
+},
+{
+"id": "r3",
+"who": "PEAR",
+"text": "One for every house.",
+"gap": 0.3
+},
+{
+"id": "r4",
+"who": "PEAR",
+"text": "I thought it was a brand.",
+"gap": 0.6
+},
+{
+"id": "r5",
+"who": "PEAR",
+"text": "I said, you got attached.",
+"gap": 0.6
+},
+{
+"id": "k9",
+"who": "EGGM",
+"text": "Terribly.",
+"gap": 0.6
+},
+{
+"id": "s1",
+"who": "PEAR",
+"text": "The next day, he changed the sign.",
+"gap": 0.9
+},
+{
+"id": "s2",
+"who": "PEAR",
+"text": "The triplets picked their own names.",
+"gap": 0.7
+},
+{
+"id": "s2b",
+"who": "PEAR",
+"text": "Truck, Big Truck, and Denise.",
+"gap": 0.15
+},
+{
+"id": "s3",
+"who": "PEAR",
+"text": "The doctor finally told me. Chicken pox.",
+"gap": 0.35
+},
+{
+"id": "s4",
+"who": "PEAR",
+"text": "We named the hurricane Linda.",
+"gap": 0.35
+},
+{
+"id": "s4b",
+"who": "PEAR",
+"text": "She moved in.",
+"gap": 0.3
+},
+{
+"id": "s5",
+"who": "PEAR",
+"text": "And that night, he knew what to yell.",
+"gap": 0.45
+},
+{
+"id": "k10",
+"who": "EGGM",
+"text": "Doris!",
+"gap": 0.6
+},
+{
+"id": "z1",
+"who": "PEAR",
+"text": "So. Hi. I'm Pearl. I'm 34.",
+"gap": 1.6
+},
+{
+"id": "z2",
+"who": "PEAR",
+"text": "And this is. Ah. Ah. Agatha!",
+"gap": 0.35
+},
+{
+"id": "b2",
+"who": "TOWN",
+"text": "Bless you!",
+"gap": 0.12,
+"crowd": 1,
+"shout": 1,
+"tail": 1.6
+}
+]

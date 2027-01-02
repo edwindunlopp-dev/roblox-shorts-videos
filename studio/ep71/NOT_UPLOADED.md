@@ -2,6 +2,8 @@
 
 Finished and checked on 2027-01-01. Windsor.ai refused the upload at 17:00 Mountain: "Windsor's daily YouTube upload capacity is used up. It resets at midnight Pacific Time" (1:00 AM Mountain). It was the 8th upload of that day (7 had gone through, both full-length videos included). The same thing happened to ep66 on 2026-12-31, also at the 8th.
 
+Second run, 2027-01-01 22:23 Mountain: not attempted, because the limit above is in force until 1:00 AM Mountain (still 7 successful uploads that day). The hosted file was downloaded again: link works, size, specs, loudness and contact sheet good, nothing to rebuild (transcript not rerun). The next open slot was 2027-01-02 07:00. First check get_action_history that it is not up yet, then upload.
+
 **Next run after 1:00 AM Mountain: upload this one instead of making a new episode.**
 - The finished file is already hosted, so no rebuild is needed while this link answers (53659687 bytes):
   https://raw.githubusercontent.com/edwindunlopp-dev/roblox-shorts-videos/410cfda68ee8d288f46ae4c46efe55cbc4de0e3c/ep71.mp4

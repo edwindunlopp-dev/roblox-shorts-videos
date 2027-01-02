@@ -1,3 +1,4 @@
+(Numbers so far: STATS.md)
 # How to make a long episode (10-12 min, 1920x1080, 24 fps)
 Read PLAN.md, then ep1/story.js, ep1/sets.js and ep1/film.js in full: ep1 is the model. Never copy its jokes or plot.
 
